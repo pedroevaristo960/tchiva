@@ -1,0 +1,1076 @@
+{
+  "angola_public_services_api_registry": {
+    "metadata": {
+      "registry_name": "Módulo de Serviços Bancários e Fiscais",
+      "version": "3.3.0",
+      "last_updated_global": "2026-02-15",
+      "reference_period": "2026",
+      "base_currency": "Kz (Kwanza)",
+      "language_default": "pt-AO",
+      "data_authority": "Governo da República de Angola - Rede SIAC e Portais Governamentais",
+      "status": "api_ready",
+      "last_updated": "2026-02-15"
+    },
+    "services": [
+      {
+        "id": "AO-SER-003",
+        "service_id_external": "AGT-NIF-SING-2026",
+        "service_name": "Emissão de Cartão de Contribuinte (NIF)",
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        },
+        "service_aliases": [
+          "nif",
+          "contribuinte",
+          "cartão fiscal",
+          "agt"
+        ],
+        "context": {
+          "service_purpose": "Registo fiscal para cidadãos nacionais e estrangeiros.",
+          "category": "Finanças",
+          "service_priority": "Média",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Administração Geral Tributária",
+          "ministry": "Ministério das Finanças",
+          "institution_website": "https://agt.minfin.gov.ao",
+          "institution_email": "apoio.agt@minfin.gov.ao",
+          "email_verified": true,
+          "institution_hours": "Segunda a Sexta: 08:00 - 15:30",
+          "call_center": "+244 923 167 000",
+          "call_center_verified": true
+        },
+        "availability": {
+          "online": {
+            "available": true,
+            "type": "parcial",
+            "notes": "Disponível no Portal do Contribuinte para quem já possui cadastro.",
+            "online_forms": [
+              "https://portaldocontribuinte.minfin.gov.ao/"
+            ]
+          },
+          "jurisdiction": "Nacional",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Repartições fiscais e postos SIAC."
+        },
+        "requirements": {
+          "eligibility_notes": "Qualquer cidadão maior de idade ou menores representados.",
+          "mandatory_documents": [
+            {
+              "name": "Bilhete de Identidade",
+              "documents_format": "original",
+              "note": "Nacionais."
+            },
+            {
+              "name": "Passaporte com visto atualizado",
+              "documents_format": "original",
+              "note": "Estrangeiros não residentes."
+            },
+            {
+              "name": "Cartão de Residente",
+              "documents_format": "original",
+              "note": "Estrangeiros residentes."
+            }
+          ],
+          "optional_documents": [
+            {
+              "name": "Requerimento assinado pelos tutores",
+              "documents_format": "original",
+              "note": "Para menores."
+            }
+          ]
+        },
+        "process": {
+          "service_steps": [
+            "1. Comparência à repartição fiscal.",
+            "2. Apresentação do ID.",
+            "3. Registo de contactos e morada.",
+            "4. Entrega imediata do comprovativo."
+          ],
+          "checklist_summary": [
+            "ID Original",
+            "E-mail activo"
+          ]
+        },
+        "financials": {
+          "cost_kz": 0.0,
+          "currency": "Kz",
+          "payment_method": "Gratuito",
+          "cost_verified": true,
+          "cost_reference_year": 2026,
+          "urgency_details": {
+            "normal": "Gratuito",
+            "urgente": "Não aplicável",
+            "imediato": "Entrega na hora"
+          },
+          "notes": "Serviço sem custos."
+        },
+        "performance": {
+          "average_wait_time_minutes": 15,
+          "processing_time_days": 0,
+          "service_success_rate_percent": 100,
+          "note": "Imediato. Erro comum: Cadastro de menores sem requerimento correto."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.808,
+            "longitude": 13.2367,
+            "note": "Sede AGT: Edifício AGT, Av. 4 de Fevereiro"
+          },
+          "service_centers_referenced": [
+            "SIAC-LUA-01",
+            "AGT-CENTRO-01"
+          ]
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "Central de Apoio AGT",
+            "contact": "923 167 000",
+            "type": "Voz / WhatsApp"
+          },
+          "last_reviewed": "2026-01-10",
+          "last_updated": "2026-01-18"
+        },
+        "legal_basis": {
+          "law_number": "Lei n.º 21/14",
+          "law_name": "Código do Imposto Industrial e Legislação Fiscal",
+          "publication_date": "2014-10-22",
+          "article": "Art. 5.º (Obrigação de NIF)",
+          "url": "https://agt.minfin.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": null,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "NIF é permanente. Cartão pode ser substituído se danificado."
+        },
+        "related_services": [
+          "AO-SER-001",
+          "AO-SER-005",
+          "AO-SER-009"
+        ]
+      },
+      {
+        "id": "AO-SER-005",
+        "service_id_external": "INSS-SEG-2026",
+        "service_name": "Inscrição na Segurança Social (INSS)",
+        "service_aliases": [
+          "seguro social",
+          "inscrição trabalhador",
+          "reforma"
+        ],
+        "context": {
+          "service_purpose": "Registo de trabalhadores para proteção social.",
+          "category": "Segurança Social",
+          "service_priority": "Alta",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Instituto Nacional de Segurança Social",
+          "ministry": "MAPTSS",
+          "institution_website": "https://www.inss.gov.ao",
+          "email_verified": false,
+          "institution_hours": "Segunda a Sexta: 08:00 - 15:30"
+        },
+        "availability": {
+          "online": {
+            "available": true,
+            "type": "parcial",
+            "notes": "Empresas inscrevem via portal; trabalhadores podem consultar.",
+            "online_forms": [
+              "https://www.inss.gov.ao/portal"
+            ]
+          },
+          "jurisdiction": "Nacional",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Agências provinciais e SIAC."
+        },
+        "requirements": {
+          "eligibility_notes": "Trabalhadores ativos.",
+          "mandatory_documents": [
+            {
+              "name": "Bilhete de Identidade original",
+              "documents_format": "original",
+              "note": ""
+            },
+            {
+              "name": "Fotocópia do NIF",
+              "documents_format": "copia",
+              "note": ""
+            },
+            {
+              "name": "Contrato de trabalho ou prova de atividade",
+              "documents_format": "original",
+              "note": "Para conta própria/trabalhador."
+            }
+          ],
+          "optional_documents": [
+            {
+              "name": "Contrato de Trabalho",
+              "documents_format": "original",
+              "note": "Para conta de outrem."
+            }
+          ]
+        },
+        "process": {
+          "service_steps": [
+            "1. Recolha de dados da empresa.",
+            "2. Apresentação no balcão INSS.",
+            "3. Digitação biográfica.",
+            "4. Emissão de número de segurado."
+          ],
+          "checklist_summary": [
+            "BI e NIF",
+            "Dados do empregador"
+          ]
+        },
+        "financials": {
+          "cost_kz": 0.0,
+          "currency": "Kz",
+          "payment_method": "Gratuito",
+          "urgency_details": {
+            "normal": "Gratuito",
+            "urgente": "Não aplicável",
+            "imediato": "Na hora"
+          },
+          "notes": "Inscrição isenta de taxas."
+        },
+        "performance": {
+          "average_wait_time_minutes": 30,
+          "processing_time_days": 2,
+          "service_success_rate_percent": 95,
+          "note": "Atendimento imediato; integração em 48h. Erro comum: Falta de dados dependentes."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.8115,
+            "longitude": 13.2335,
+            "note": "Sede INSS: Av. 4 de Fevereiro"
+          },
+          "service_centers_referenced": [
+            "SIAC-LUA-01",
+            "INSS-AGENCIA"
+          ]
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "Linha INSS",
+            "contact_verified": false,
+            "type": "Voz"
+          },
+          "last_reviewed": "2026-01-10",
+          "last_updated": "2026-01-18"
+        },
+        "legal_basis": {
+          "law_number": "Lei n.º 7/04",
+          "law_name": "Lei de Bases da Protecção Social",
+          "publication_date": "2004-10-15",
+          "article": "Art. 18.º a 25.º",
+          "url": "https://www.inss.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": null,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Número de segurado é vitalício."
+        },
+        "related_services": [
+          "AO-SER-001",
+          "AO-SER-003",
+          "AO-SER-TRB-004"
+        ],
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        }
+      },
+      {
+        "id": "AO-SER-007",
+        "service_id_external": "BANK-BAI-ORDEM-2026",
+        "service_name": "Abertura de Conta Digital (Conta à Ordem) - BAI",
+        "service_aliases": [
+          "abrir conta bai",
+          "bai directo",
+          "conta digital"
+        ],
+        "context": {
+          "service_purpose": "Criação de conta bancária através de canais eletrónicos remotos.",
+          "category": "Bancária",
+          "service_priority": "Alta",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Banco BAI",
+          "ministry": "Setor Privado / BNA",
+          "institution_website": "https://www.bancobai.ao",
+          "email_verified": false,
+          "institution_hours": "App 24h"
+        },
+        "availability": {
+          "online": {
+            "available": true,
+            "type": "total",
+            "notes": "Via App BAI Directo.",
+            "online_forms": [
+              "App BAI Directo"
+            ]
+          },
+          "jurisdiction": "Nacional",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Digital / Manutenção em agências."
+        },
+        "requirements": {
+          "eligibility_notes": "Maiores de 18 anos.",
+          "mandatory_documents": [
+            {
+              "name": "Fotografia digital do rosto (Selfie)",
+              "documents_format": "digital",
+              "note": ""
+            },
+            {
+              "name": "Foto do BI válido",
+              "documents_format": "digital",
+              "note": ""
+            },
+            {
+              "name": "NIF",
+              "documents_format": "digital",
+              "note": ""
+            },
+            {
+              "name": "Comprovativo de rendimentos/matrícula",
+              "documents_format": "digital",
+              "note": "Para manutenção."
+            }
+          ],
+          "optional_documents": []
+        },
+        "process": {
+          "service_steps": [
+            "1. Download App BAI Directo.",
+            "2. Preencher dados e fotos.",
+            "3. Validação em 15 dias no balcão."
+          ],
+          "checklist_summary": [
+            "Smartphone",
+            "BI e NIF",
+            "App instalada"
+          ]
+        },
+        "financials": {
+          "cost_kz": 0.0,
+          "currency": "Kz",
+          "payment_method": "N/A",
+          "urgency_details": {
+            "normal": "Imediato"
+          },
+          "notes": "Isento de taxa de abertura."
+        },
+        "performance": {
+          "average_wait_time_minutes": 10,
+          "processing_time_days": 15,
+          "service_success_rate_percent": 90,
+          "note": "Abertura imediata. Manutenção obrigatória em 15 dias. Erro comum: Fotos de má qualidade."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.8019,
+            "longitude": 13.2411,
+            "note": "Sede Banco BAI: Complexo Gardénia"
+          },
+          "service_centers_referenced": []
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "Apoio BAI",
+            "contact": "www.bancobai.ao",
+            "type": "Digital"
+          },
+          "last_reviewed": "2026-01-25",
+          "last_updated": "2026-01-25"
+        },
+        "legal_basis": {
+          "law_number": "Lei n.º 14/21",
+          "law_name": "Lei de Bases das Instituições Financeiras",
+          "publication_date": "2021-05-19",
+          "article": "Art. 40.º e seguintes",
+          "url": "https://www.bna.ao"
+        },
+        "validity_period": {
+          "duration_years": null,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Conta permanente enquanto activa (pode ser encerrada por inactividade >12 meses)."
+        },
+        "related_services": [
+          "AO-SER-001",
+          "AO-SER-003",
+          "AO-SER-013"
+        ],
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        }
+      },
+      {
+        "id": "AO-SER-008",
+        "service_id_external": "BANK-BPC-BANKITA-2026",
+        "service_name": "Abertura de Conta Bankita - BPC",
+        "service_aliases": [
+          "conta bankita",
+          "bpc simplificado",
+          "bancarização"
+        ],
+        "context": {
+          "service_purpose": "Conta de depósitos com requisitos mínimos e custos reduzidos.",
+          "category": "Bancária",
+          "service_priority": "Alta",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Banco de Poupança e Crédito",
+          "ministry": "Setor Público Empresarial",
+          "institution_website": "https://www.bpc.ao",
+          "email_verified": false,
+          "institution_hours": "08:00 - 15:00"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "nenhuma",
+            "notes": "Presencial.",
+            "online_forms": []
+          },
+          "jurisdiction": "Nacional",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Balcões BPC e SIAC."
+        },
+        "requirements": {
+          "eligibility_notes": "Cidadãos nacionais e estrangeiros residentes.",
+          "mandatory_documents": [
+            {
+              "name": "Bilhete de Identidade ou Cartão de Residente",
+              "documents_format": "original",
+              "note": ""
+            },
+            {
+              "name": "NIF",
+              "documents_format": "original",
+              "note": ""
+            },
+            {
+              "name": "1 Fotografia tipo passe",
+              "documents_format": "fisico",
+              "note": ""
+            },
+            {
+              "name": "Depósito Mínimo",
+              "documents_format": "valor",
+              "note": "5.000 Kz"
+            }
+          ],
+          "optional_documents": [
+            {
+              "name": "Comprovativo rendimentos",
+              "documents_format": "original",
+              "note": "Se aplicável"
+            }
+          ]
+        },
+        "process": {
+          "service_steps": [
+            "1. Ir ao balcão.",
+            "2. Entregar documentos.",
+            "3. Efetuar depósito."
+          ],
+          "checklist_summary": [
+            "BI, NIF, Foto",
+            "5000 Kz"
+          ]
+        },
+        "financials": {
+          "cost_kz": 5000.0,
+          "currency": "Kz",
+          "payment_method": "Depósito",
+          "urgency_details": {
+            "normal": "Imediato"
+          },
+          "notes": "Depósito inicial de 5.000 Kz. Isento de manutenção."
+        },
+        "performance": {
+          "average_wait_time_minutes": 40,
+          "processing_time_days": 0,
+          "service_success_rate_percent": 95,
+          "note": "Imediato. Erro comum: Não levar NIF físico."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.8136,
+            "longitude": 13.2307,
+            "note": "Sede BPC: Av. 4 de Fevereiro"
+          },
+          "service_centers_referenced": [
+            "SIAC-LUA-01"
+          ]
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "Apoio BPC",
+            "contact": "www.bpc.ao",
+            "type": "Digital"
+          },
+          "last_reviewed": "2026-01-25",
+          "last_updated": "2026-01-25"
+        },
+        "legal_basis": {
+          "law_number": "Aviso n.º 14/19 do BNA",
+          "law_name": "Regulamento de Contas de Depósito Simplificadas (Bankita)",
+          "publication_date": "2019-11-14",
+          "article": "Art. 1.º a 10.º",
+          "url": "https://www.bna.ao"
+        },
+        "validity_period": {
+          "duration_years": null,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Conta permanente. Limite de saldo conforme regulamento Bankita."
+        },
+        "related_services": [
+          "AO-SER-001",
+          "AO-SER-003"
+        ],
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        }
+      },
+      {
+        "id": "AO-SER-009",
+        "service_id_external": "AGT-IVM-2026",
+        "service_name": "Pagamento de Imposto sobre Veículos Motorizados (IVM)",
+        "service_aliases": [
+          "ivm",
+          "imposto carro",
+          "selo carro"
+        ],
+        "context": {
+          "service_purpose": "Liquidação anual do imposto obrigatório para proprietários de veículos.",
+          "category": "Fiscal",
+          "service_priority": "Média",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Administração Geral Tributária",
+          "ministry": "Ministério das Finanças",
+          "institution_website": "https://portaldocontribuinte.minfin.gov.ao",
+          "email_verified": false,
+          "institution_hours": "Portal 24h"
+        },
+        "availability": {
+          "online": {
+            "available": true,
+            "type": "total",
+            "notes": "Portal do Contribuinte.",
+            "online_forms": [
+              "https://portaldocontribuinte.minfin.gov.ao"
+            ]
+          },
+          "jurisdiction": "Nacional",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Portal Online e Repartições."
+        },
+        "requirements": {
+          "eligibility_notes": "Proprietários de veículos.",
+          "mandatory_documents": [
+            {
+              "name": "NIF do proprietário",
+              "documents_format": "numero",
+              "note": ""
+            },
+            {
+              "name": "Livrete do veículo",
+              "documents_format": "referencia",
+              "note": "Para conferência."
+            }
+          ],
+          "optional_documents": []
+        },
+        "process": {
+          "service_steps": [
+            "1. Aceder Portal Contribuinte.",
+            "2. Emitir nota de cobrança.",
+            "3. Pagar Multicaixa/RUPE."
+          ],
+          "checklist_summary": [
+            "Livrete",
+            "NIF",
+            "Meio pagamento"
+          ]
+        },
+        "financials": {
+          "cost_kz": 4000.0,
+          "currency": "Kz",
+          "payment_method": "RUPE",
+          "urgency_details": {
+            "normal": "Variável"
+          },
+          "notes": "Variável (Motociclos >1850Kz, Ligeiros >4000Kz). Multa 50% fora prazo."
+        },
+        "performance": {
+          "average_wait_time_minutes": 5,
+          "processing_time_days": 0,
+          "service_success_rate_percent": 98,
+          "note": "Imediato. Erro comum: Não pagar para veículos parados."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.808,
+            "longitude": 13.2367,
+            "note": "Sede AGT: Edifício AGT"
+          },
+          "service_centers_referenced": []
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "AGT",
+            "contact": "portaldocontribuinte.minfin.gov.ao",
+            "type": "Digital"
+          },
+          "last_reviewed": "2026-01-25",
+          "last_updated": "2026-01-25"
+        },
+        "legal_basis": {
+          "law_number": "Lei n.º 24/14",
+          "law_name": "Código do Imposto sobre Veículos Motorizados",
+          "publication_date": "2014-10-22",
+          "article": "Art. 1.º a 15.º",
+          "url": "https://agt.minfin.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": 1,
+          "renewable": true,
+          "renewal_advance_months": 0,
+          "notes": "Pagamento anual obrigatório. Vence a 31 de Março."
+        },
+        "related_services": [
+          "AO-SER-003",
+          "AO-SER-TRP-003"
+        ],
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        }
+      },
+      {
+        "id": "AO-SER-012",
+        "service_id_external": "BANK-STD-CONTA-2026",
+        "service_name": "Abertura de Conta Corrente Standard",
+        "service_aliases": [
+          "abrir conta",
+          "conta à ordem",
+          "bancarização"
+        ],
+        "context": {
+          "service_purpose": "Contrato de depósito à ordem que permite a livre movimentação de fundos através de depósitos, levantamentos, transferências e pagamentos.",
+          "category": "Bancária",
+          "service_priority": "Alta",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Bancos Comerciais (BFA, BAI, BIC, Atlântico, etc.)",
+          "ministry": "Setor Privado / Supervisionado pelo Banco Nacional de Angola",
+          "institution_website": "https://www.bna.ao",
+          "institution_email": "contactos_bancos@bna.ao",
+          "institution_hours": "Geralmente 08:00 - 15:00"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "parcial",
+            "notes": "Pré-abertura disponível em alguns apps, mas validação presencial obrigatória por lei.",
+            "online_forms": []
+          },
+          "jurisdiction": "Nacional",
+          "provinces_served": [
+            "Todas as 18 províncias"
+          ],
+          "coverage_area_notes": "Rede de balcões comerciais em todo o país."
+        },
+        "requirements": {
+          "eligibility_notes": "Maiores de 18 anos ou menores representados. Situação migratória regularizada para estrangeiros.",
+          "mandatory_documents": [
+            {
+              "name": "Bilhete de Identidade ou Passaporte",
+              "documents_format": "original",
+              "note": "Documento válido."
+            },
+            {
+              "name": "NIF",
+              "documents_format": "papel ou cartão",
+              "note": "Se não integrado no BI."
+            },
+            {
+              "name": "Comprovativo de Morada",
+              "documents_format": "papel",
+              "note": "Fatura de água/luz ou Atestado de Residência (< 3 meses)."
+            },
+            {
+              "name": "Comprovativo de Profissão/Rendimentos",
+              "documents_format": "papel",
+              "note": "Declaração de serviço, contrato ou recibos."
+            },
+            {
+              "name": "Fotografia tipo passe",
+              "documents_format": "fisico",
+              "note": "Recente."
+            }
+          ],
+          "optional_documents": []
+        },
+        "process": {
+          "service_steps": [
+            "1. Deslocação ao balcão.",
+            "2. Preenchimento de ficha de abertura e KYC.",
+            "3. Entrega de documentos.",
+            "4. Depósito inicial."
+          ],
+          "checklist_summary": [
+            "BI e NIF",
+            "Comprovativo Morada",
+            "Declaração Trabalho",
+            "Valor depósito"
+          ]
+        },
+        "financials": {
+          "cost_kz": 20000.0,
+          "currency": "Kz",
+          "payment_method": "Numerário",
+          "urgency_details": {
+            "normal": "24 horas"
+          },
+          "notes": "Depósito inicial médio de Kz 20.000 (BFA, Atlântico). Abertura isenta de comissão."
+        },
+        "performance": {
+          "average_wait_time_minutes": 45,
+          "processing_time_days": 1,
+          "service_success_rate_percent": 95,
+          "note": "Ativação em até 24h. Erros comuns: Documentos caducados."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.8399,
+            "longitude": 13.2894,
+            "note": "Referência: Sede BNA (Regulador)"
+          },
+          "service_centers_referenced": []
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "BNA / Bancos",
+            "contact": "servicosclientebancario.bna.ao",
+            "type": "Digital"
+          },
+          "last_reviewed": "2026-01-25",
+          "last_updated": "2026-01-25"
+        },
+        "legal_basis": {
+          "law_number": "Lei n.º 14/21",
+          "law_name": "Lei de Bases das Instituições Financeiras",
+          "publication_date": "2021-05-19",
+          "article": "Art. 40.º a 55.º (KYC/AML)",
+          "url": "https://www.bna.ao"
+        },
+        "validity_period": {
+          "duration_years": null,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Conta permanente enquanto activa."
+        },
+        "related_services": [
+          "AO-SER-001",
+          "AO-SER-003",
+          "AO-SER-013"
+        ],
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        }
+      },
+      {
+        "id": "AO-SER-013",
+        "service_id_external": "BANK-CARD-MULTI-2026",
+        "service_name": "Emissão de Cartão Multicaixa",
+        "service_aliases": [
+          "cartão de débito",
+          "multicaixa",
+          "levantar cartão"
+        ],
+        "context": {
+          "service_purpose": "Meio de pagamento eletrónico para movimentação de fundos em ATM e TPA, essencial para pagamentos de serviços.",
+          "category": "Bancária",
+          "service_priority": "Alta",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Bancos Comerciais / EMIS",
+          "ministry": "Setor Privado",
+          "institution_website": "https://www.emis.co.ao",
+          "email_verified": false,
+          "institution_hours": "08:00 - 15:00"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "nenhuma",
+            "notes": "Pedido presencial no balcão de domiciliação.",
+            "online_forms": []
+          },
+          "jurisdiction": "Nacional",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Rede Multicaixa nacional."
+        },
+        "requirements": {
+          "eligibility_notes": "Titular de conta bancária.",
+          "mandatory_documents": [
+            {
+              "name": "Bilhete de Identidade",
+              "documents_format": "original",
+              "note": "Para identificação."
+            },
+            {
+              "name": "Formulário de requisição",
+              "documents_format": "papel",
+              "note": "Assinado no balcão."
+            }
+          ],
+          "optional_documents": []
+        },
+        "process": {
+          "service_steps": [
+            "1. Solicitação no balcão.",
+            "2. Aguardar emissão (personalização).",
+            "3. Levantamento e ativação no ATM."
+          ],
+          "checklist_summary": [
+            "Ir à agência",
+            "BI original"
+          ]
+        },
+        "financials": {
+          "cost_kz": 0.0,
+          "currency": "Kz",
+          "payment_method": "Débito em conta",
+          "urgency_details": {
+            "express": "Alguns balcões têm emissão na hora"
+          },
+          "notes": "Emissão 1ª via muitas vezes isenta. Anuidade varia (Kz 2.000 - 5.000). 2ª via paga."
+        },
+        "performance": {
+          "average_wait_time_minutes": 20,
+          "processing_time_days": 7,
+          "service_success_rate_percent": 90,
+          "note": "5-10 dias em Luanda, até 15 nas províncias."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.8399,
+            "longitude": 13.2894,
+            "note": "Agências Bancárias"
+          },
+          "service_centers_referenced": []
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "Apoio ao Cliente Banco",
+            "contact": "Canais do Banco",
+            "type": "Presencial/Telefone"
+          },
+          "last_reviewed": "2026-01-25",
+          "last_updated": "2026-01-25"
+        },
+        "legal_basis": {
+          "law_number": "Aviso n.º 02/17 do BNA",
+          "law_name": "Regulamento do Sistema de Pagamentos de Angola",
+          "publication_date": "2017-03-20",
+          "article": "Art. 8.º a 12.º",
+          "url": "https://www.emis.co.ao"
+        },
+        "validity_period": {
+          "duration_years": 3,
+          "renewable": true,
+          "renewal_advance_months": 0,
+          "notes": "Cartão válido 3 anos (data impressa). Renovação automática em alguns bancos."
+        },
+        "related_services": [
+          "AO-SER-012",
+          "AO-SER-007"
+        ],
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        }
+      },
+      {
+        "id": "AO-SER-014",
+        "service_id_external": "BANK-TRANS-INT-2026",
+        "service_name": "Transferências Internacionais (Saúde/Educação)",
+        "service_aliases": [
+          "envio de divisas",
+          "bna saúde",
+          "pagar escola fora"
+        ],
+        "context": {
+          "service_purpose": "Envio de moeda estrangeira para o exterior para fins de ajuda familiar, saúde ou educação.",
+          "category": "Bancária",
+          "service_priority": "Crítica",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Bancos Comerciais",
+          "ministry": "Supervisão Cambial BNA",
+          "institution_website": "https://www.bna.ao",
+          "email_verified": false,
+          "institution_hours": "08:00 - 15:00"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "nenhuma",
+            "notes": "Processo documental rigoroso, geralmente presencial.",
+            "online_forms": []
+          },
+          "jurisdiction": "Internacional",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Dependente de disponibilidade cambial."
+        },
+        "requirements": {
+          "eligibility_notes": "Residentes cambiais com rendimentos comprovados.",
+          "mandatory_documents": [
+            {
+              "name": "Ordem de Transferência",
+              "documents_format": "papel",
+              "note": "Preenchida."
+            },
+            {
+              "name": "Fatura Proforma / Matrícula",
+              "documents_format": "original",
+              "note": "Comprovativo da despesa (Saúde/Educação)."
+            },
+            {
+              "name": "Comprovativo de Rendimentos",
+              "documents_format": "papel",
+              "note": "Origem dos fundos."
+            }
+          ],
+          "optional_documents": []
+        },
+        "process": {
+          "service_steps": [
+            "1. Reunir documentação cambial.",
+            "2. Solicitar operação no balcão.",
+            "3. Validação de Compliance.",
+            "4. Execução Swift."
+          ],
+          "checklist_summary": [
+            "Faturas",
+            "IBAN Internacional",
+            "Swift Code"
+          ]
+        },
+        "financials": {
+          "cost_kz": 0.0,
+          "currency": "EUR/USD",
+          "payment_method": "Débito em conta",
+          "urgency_details": {
+            "normal": "2-5 dias"
+          },
+          "notes": "Comissão ~1% + Swift (35-70 EUR) + Imposto 2.5%."
+        },
+        "performance": {
+          "average_wait_time_minutes": 60,
+          "processing_time_days": 5,
+          "service_success_rate_percent": 80,
+          "note": "2 a 5 dias úteis. Erros comuns: Falta de código Swift ou IBAN."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.8399,
+            "longitude": 13.2894,
+            "note": "Agências Bancárias"
+          },
+          "service_centers_referenced": []
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "Compliance Banco",
+            "contact": "Canais do Banco",
+            "type": "Presencial"
+          },
+          "last_reviewed": "2026-01-25",
+          "last_updated": "2026-01-25"
+        },
+        "legal_basis": {
+          "law_number": "Aviso n.º 13/20 do BNA",
+          "law_name": "Regulamento Cambial",
+          "publication_date": "2020-06-30",
+          "article": "Art. 28.º a 35.º (Saúde/Educação)",
+          "url": "https://www.bna.ao"
+        },
+        "validity_period": {
+          "duration_years": null,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Operação pontual por transacção."
+        },
+        "related_services": [
+          "AO-SER-012",
+          "AO-SER-003"
+        ],
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        }
+      }
+    ]
+  }
+}
