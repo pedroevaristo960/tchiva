@@ -1,0 +1,41 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://tchiva.ao/schemas/quality-report.schema.json",
+  "title": "Tchiva Data Quality Report Schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "generated_at",
+    "source_version",
+    "summary",
+    "by_domain",
+    "by_verification_status",
+    "issues_detected",
+    "quarantine_summary"
+  ],
+  "properties": {
+    "generated_at": { "type": "string", "format": "date-time" },
+    "source_version": { "type": "string" },
+    "summary": {
+      "type": "object",
+      "required": [
+        "total_raw_records",
+        "total_processed_records",
+        "publishable_records",
+        "non_publishable_records",
+        "valid_records",
+        "incomplete_records",
+        "needs_review_records",
+        "duplicate_records",
+        "outdated_records",
+        "quarantined_records",
+        "average_completeness_score",
+        "average_confidence_score"
+      ]
+    },
+    "by_domain": { "type": "object" },
+    "by_verification_status": { "type": "object" },
+    "issues_detected": { "type": "object" },
+    "quarantine_summary": { "type": "array" }
+  }
+}
