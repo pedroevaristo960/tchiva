@@ -1,0 +1,36 @@
+{
+  "name": "tchiva-api",
+  "version": "1.0.0",
+  "description": "API de catálogo, pesquisa e qualidade de serviços públicos em Angola",
+  "main": "src/server.js",
+  "author": "Pedro Tchandjangombe",
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "node --test test/*.test.js",
+    "data:ingest": "node scripts/ingest-and-sanitize.js",
+    "data:validate": "node scripts/validate-data.js",
+    "prisma:generate": "prisma generate"
+  },
+  "keywords": [],
+  "type": "module",
+  "dependencies": {
+    "@prisma/client": "^6.15.0",
+    "ajv": "^8.18.0",
+    "ajv-formats": "^3.0.1",
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.2.1",
+    "fuse.js": "^7.1.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11",
+    "prisma": "^6.15.0",
+    "supertest": "^7.2.2"
+  }
+}
