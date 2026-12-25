@@ -1,0 +1,1178 @@
+{
+  "domain": "education",
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-24T08:32:48.503Z",
+  "source_version": "3.3.0",
+  "total_services": 6,
+  "publishable_services": 6,
+  "services": [
+    {
+      "id": "AO-SER-010",
+      "external_id": "INAAREES-DIPLOMA-2026",
+      "domain": "education",
+      "name": "Homologação de Diplomas do Ensino Superior",
+      "aliases": [
+        "reconhecer curso",
+        "validar diploma",
+        "inaarees"
+      ],
+      "description": "Validação jurídica de graus académicos obtidos em Angola.",
+      "category": "Educação",
+      "subcategory": "Ensino e Formação",
+      "priority": "media",
+      "languages": [
+        "pt-AO"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "pending_validation",
+        "publishable": true,
+        "completeness_score": 92,
+        "confidence_score": 55,
+        "criteria": {
+          "cost_verified": true,
+          "website_verified": true,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "operating_hours_unstructured_or_ambiguous",
+          "coordinates_are_reference_only_not_verified"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "Governo da República de Angola - Rede SIAC e Portais Governamentais",
+        "source_file": "data/raw/services/education.json",
+        "source_url": "https://sepe.gov.ao/inaarees-cursos",
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-01-25",
+        "last_updated_at": "2026-01-25",
+        "last_reviewed_raw": "2026-01-25",
+        "last_verified_at": null,
+        "validation_status": "valid",
+        "change_notes": [
+          "Prioridade normalizada de 'Média' para 'media'.",
+          "Contacto de suporte normalizado de 'www.sepe.gov.ao' para URL 'https://www.sepe.gov.ao'.",
+          "URL online normalizada de 'www.sepe.gov.ao' para 'https://www.sepe.gov.ao'.",
+          "Lista provinces_served normalizada para nomenclatura canónica."
+        ]
+      },
+      "provider": {
+        "name": "Instituto Nacional de Avaliação, Acreditação e Reconhecimento de Estudos do Ensino Superior",
+        "acronym": "INAAREES",
+        "ministry": "Ministério do Ensino Superior, Ciência, Tecnologia e Inovação (MESCTI)",
+        "website": "https://sepe.gov.ao/inaarees-cursos",
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": "https://www.sepe.gov.ao",
+        "channel_name": "INAAREES",
+        "channel_type": "digital"
+      },
+      "operating_hours": {
+        "raw": "08:00 - 15:30",
+        "reliable": false,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": []
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "Online.",
+        "coordinates": {
+          "latitude": -8.8155,
+          "longitude": 13.23,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "Sede MESCTI/INAAREES"
+        },
+        "service_centers_referenced": []
+      },
+      "availability": {
+        "online_available": true,
+        "online_mode": "priority",
+        "online_urls": [
+          "https://www.sepe.gov.ao"
+        ],
+        "app_channels": [],
+        "notes": "Via Portal SEPE."
+      },
+      "requirements": {
+        "eligibility": "Graduados em IES nacionais.",
+        "mandatory_documents": [
+          {
+            "name": "Certificado ou Diploma original",
+            "format": "original",
+            "note": null
+          },
+          {
+            "name": "Cópia do BI",
+            "format": "copy",
+            "note": null
+          },
+          {
+            "name": "Comprovativo pagamento RUPE",
+            "format": "digital",
+            "note": null
+          }
+        ],
+        "optional_documents": []
+      },
+      "process": {
+        "steps": [
+          "1. Submissão no SEPE.",
+          "2. Pagamento.",
+          "3. Validação."
+        ],
+        "checklist": [
+          "Diploma",
+          "BI",
+          "RUPE"
+        ]
+      },
+      "financials": {
+        "cost_kz": 6000,
+        "currency": "Kz",
+        "payment_method": "RUPE",
+        "cost_reference_year": 2026,
+        "urgency_details": {
+          "normal": "6000 Kz / 4000 Kz (Bacharelato)"
+        },
+        "notes": "Valores verificados. 6.000 Kz (Licenciatura, Mestrado, Doutoramento), 4.000 Kz (Bacharelato). Portal: https://sepe.gov.ao/inaarees-cursos"
+      },
+      "performance": {
+        "average_wait_time_minutes": 0,
+        "processing_time_days": 10,
+        "success_rate_percent": 80,
+        "notes": "24h a 10 dias. Erro comum: IES não acreditadas."
+      },
+      "legal_basis": {
+        "law_number": "Decreto Presidencial n.º 191/18",
+        "law_name": "Estatuto do Subsistema do Ensino Superior",
+        "publication_date": "2018-08-08",
+        "article": "Art. 45.º a 52.º",
+        "url": "https://www.mescti.gov.ao"
+      },
+      "validity_period": {
+        "duration_years": null,
+        "renewable": false,
+        "renewal_advance_months": null,
+        "notes": "Homologação permanente. Certificado sem prazo de validade."
+      },
+      "related_services": [
+        "AO-SER-001",
+        "AO-SER-003"
+      ]
+    },
+    {
+      "id": "AO-SER-EDU-002",
+      "external_id": "INAAREES-EQUIV-2026",
+      "domain": "education",
+      "name": "Equivalência de Estudos Estrangeiros",
+      "aliases": [
+        "equivalência diplomas estrangeiros",
+        "reconhecimento estudos",
+        "validar diploma estrangeiro"
+      ],
+      "description": "Reconhecimento e equivalência de graus académicos e diplomas obtidos em instituições de ensino estrangeiras.",
+      "category": "Educação",
+      "subcategory": "Ensino e Formação",
+      "priority": "alta",
+      "languages": [
+        "pt-AO"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": true,
+        "completeness_score": 92,
+        "confidence_score": 30,
+        "criteria": {
+          "cost_verified": false,
+          "website_verified": true,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "operating_hours_unstructured_or_ambiguous",
+          "coordinates_are_reference_only_not_verified",
+          "cost_not_verified"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "Governo da República de Angola - Rede SIAC e Portais Governamentais",
+        "source_file": "data/raw/services/education.json",
+        "source_url": "https://sepe.gov.ao",
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "needs_review",
+        "change_notes": [
+          "URL online normalizada de 'www.sepe.gov.ao' para 'https://www.sepe.gov.ao'."
+        ]
+      },
+      "provider": {
+        "name": "Instituto Nacional de Avaliação, Acreditação e Reconhecimento de Estudos do Ensino Superior",
+        "acronym": "INAAREES",
+        "ministry": "Ministério do Ensino Superior, Ciência, Tecnologia e Inovação (MESCTI)",
+        "website": "https://sepe.gov.ao",
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": "inaarees@mescti.gov.ao",
+        "support_url": null,
+        "channel_name": "INAAREES",
+        "channel_type": "email"
+      },
+      "operating_hours": {
+        "raw": "08:00 - 15:30",
+        "reliable": false,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": []
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "provincial",
+        "provinces": [
+          "Luanda"
+        ],
+        "province": "Luanda",
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "Processo centralizado no INAAREES em Luanda.",
+        "coordinates": {
+          "latitude": -8.838,
+          "longitude": 13.2345,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "INAAREES Sede, Luanda"
+        },
+        "service_centers_referenced": [
+          "INAAREES-SEDE-01"
+        ]
+      },
+      "availability": {
+        "online_available": true,
+        "online_mode": "mixed",
+        "online_urls": [
+          "https://www.sepe.gov.ao"
+        ],
+        "app_channels": [],
+        "notes": "Pedido via Portal SEPE, entrega presencial de originais."
+      },
+      "requirements": {
+        "eligibility": "Titulares de diplomas emitidos por instituições de ensino estrangeiras reconhecidas.",
+        "mandatory_documents": [
+          {
+            "name": "Bilhete de Identidade ou Passaporte",
+            "format": "original",
+            "note": "Válido."
+          },
+          {
+            "name": "Diploma original",
+            "format": "original",
+            "note": "Autenticado pela embaixada ou apostilha de Haia."
+          },
+          {
+            "name": "Histórico escolar / suplemento ao diploma",
+            "format": "original",
+            "note": "Com tradução oficial se não em português."
+          },
+          {
+            "name": "Declaração de autenticidade do diploma",
+            "format": "original",
+            "note": "Emitida pela instituição de origem."
+          },
+          {
+            "name": "Fotografias tipo passe",
+            "format": "physical",
+            "note": "2 unidades, fundo branco."
+          }
+        ],
+        "optional_documents": [
+          {
+            "name": "Tradução juramentada",
+            "format": "unspecified",
+            "note": "Obrigatória se documentos em língua diferente do português."
+          }
+        ]
+      },
+      "process": {
+        "steps": [
+          "1. Submeter pedido online via Portal SEPE.",
+          "2. Entregar documentos originais no INAAREES.",
+          "3. Análise curricular e comparação com sistema angolano.",
+          "4. Parecer técnico e despacho.",
+          "5. Emissão de certificado de equivalência.",
+          "6. Levantamento presencial ou envio por correio registado."
+        ],
+        "checklist": [
+          "BI/Passaporte válido",
+          "Diploma apostilado",
+          "Histórico escolar traduzido",
+          "Taxa paga"
+        ]
+      },
+      "financials": {
+        "cost_kz": 15000,
+        "currency": "Kz",
+        "payment_method": "RUPE",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Taxa varia conforme nível do grau académico."
+      },
+      "performance": {
+        "average_wait_time_minutes": 30,
+        "processing_time_days": 45,
+        "success_rate_percent": 75,
+        "notes": "Prazo pode estender-se se forem necessárias verificações internacionais."
+      },
+      "legal_basis": {
+        "law_number": "Decreto Presidencial n.º 191/18",
+        "law_name": "Estatuto do Subsistema do Ensino Superior",
+        "publication_date": "2018-08-08",
+        "article": "Art. 53.º a 60.º (Equivalências)",
+        "url": "https://www.mescti.gov.ao"
+      },
+      "validity_period": {
+        "duration_years": null,
+        "renewable": false,
+        "renewal_advance_months": null,
+        "notes": "Equivalência permanente após emissão."
+      },
+      "related_services": [
+        "AO-SER-010",
+        "AO-SER-001"
+      ]
+    },
+    {
+      "id": "AO-SER-EDU-003",
+      "external_id": "INAGBE-BOLSA-2026",
+      "domain": "education",
+      "name": "Candidatura a Bolsas de Estudo Externas (INAGBE)",
+      "aliases": [
+        "bolsa de estudo",
+        "INAGBE",
+        "bolsa exterior",
+        "estudar fora"
+      ],
+      "description": "Candidatura a bolsas de estudo para formação no exterior, geridas pelo INAGBE.",
+      "category": "Educação",
+      "subcategory": "Ensino e Formação",
+      "priority": "alta",
+      "languages": [
+        "pt-AO"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "pending_validation",
+        "publishable": true,
+        "completeness_score": 92,
+        "confidence_score": 55,
+        "criteria": {
+          "cost_verified": true,
+          "website_verified": true,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "operating_hours_unstructured_or_ambiguous",
+          "coordinates_are_reference_only_not_verified"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "Governo da República de Angola - Rede SIAC e Portais Governamentais",
+        "source_file": "data/raw/services/education.json",
+        "source_url": "https://www.inagbe.gov.ao",
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "valid",
+        "change_notes": [
+          "URL online normalizada de 'www.inagbe.gov.ao' para 'https://www.inagbe.gov.ao'.",
+          "Lista provinces_served normalizada para nomenclatura canónica."
+        ]
+      },
+      "provider": {
+        "name": "Instituto Nacional de Gestão de Bolsas de Estudo",
+        "acronym": "INAGBE",
+        "ministry": "Ministério do Ensino Superior, Ciência, Tecnologia e Inovação (MESCTI)",
+        "website": "https://www.inagbe.gov.ao",
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": "info@inagbe.gov.ao",
+        "support_url": null,
+        "channel_name": "Portal INAGBE",
+        "channel_type": "misto"
+      },
+      "operating_hours": {
+        "raw": "08:00 - 15:30",
+        "reliable": false,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": []
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "Candidaturas de todas as províncias via portal.",
+        "coordinates": {
+          "latitude": -8.839,
+          "longitude": 13.2295,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "INAGBE Sede, Luanda"
+        },
+        "service_centers_referenced": [
+          "INAGBE-SEDE-01"
+        ]
+      },
+      "availability": {
+        "online_available": true,
+        "online_mode": "total",
+        "online_urls": [
+          "https://www.inagbe.gov.ao"
+        ],
+        "app_channels": [],
+        "notes": "Candidatura exclusivamente via portal INAGBE."
+      },
+      "requirements": {
+        "eligibility": "Cidadãos angolanos com qualificação académica mínima exigida pelo programa de bolsa.",
+        "mandatory_documents": [
+          {
+            "name": "Bilhete de Identidade",
+            "format": "certified_copy",
+            "note": "Válido."
+          },
+          {
+            "name": "Passaporte",
+            "format": "original",
+            "note": "Com validade mínima de 12 meses."
+          },
+          {
+            "name": "Certificado de Habilitações",
+            "format": "original",
+            "note": "Ensino médio ou superior conforme programa."
+          },
+          {
+            "name": "Carta de aceitação da universidade",
+            "format": "original",
+            "note": "Da instituição estrangeira."
+          },
+          {
+            "name": "Atestado médico",
+            "format": "original",
+            "note": "Emitido nos últimos 3 meses."
+          },
+          {
+            "name": "Registo Criminal",
+            "format": "original",
+            "note": "Emitido nos últimos 90 dias."
+          }
+        ],
+        "optional_documents": [
+          {
+            "name": "Certificado de proficiência linguística",
+            "format": "unspecified",
+            "note": "IELTS, TOEFL, DELF conforme país de destino."
+          }
+        ]
+      },
+      "process": {
+        "steps": [
+          "1. Consultar edital de bolsas no portal INAGBE.",
+          "2. Candidatar-se online dentro do prazo do edital.",
+          "3. Upload de toda a documentação digitalizada.",
+          "4. Entrevista / teste de selecção (conforme edital).",
+          "5. Publicação de resultados no portal.",
+          "6. Formalização do contrato de bolsa.",
+          "7. Início do processo de visto e viagem."
+        ],
+        "checklist": [
+          "BI válido",
+          "Passaporte válido",
+          "Carta de aceitação",
+          "Certificados académicos",
+          "Atestado médico",
+          "Registo criminal"
+        ]
+      },
+      "financials": {
+        "cost_kz": 0,
+        "currency": "Kz",
+        "payment_method": "N/A",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Candidatura gratuita. Bolsa cobre propinas, alojamento e subsistência."
+      },
+      "performance": {
+        "average_wait_time_minutes": null,
+        "processing_time_days": 90,
+        "success_rate_percent": 30,
+        "notes": "Processo competitivo com taxa de aprovação de ~30%. Prazos dependem do edital."
+      },
+      "legal_basis": {
+        "law_number": "Decreto Presidencial n.º 281/20",
+        "law_name": "Estatuto Orgânico do INAGBE",
+        "publication_date": "2020-11-02",
+        "article": "Art. 3.º a 12.º",
+        "url": "https://www.inagbe.gov.ao"
+      },
+      "validity_period": {
+        "duration_years": null,
+        "renewable": false,
+        "renewal_advance_months": null,
+        "notes": "Bolsa válida pela duração do curso. Contrato anual renovável."
+      },
+      "related_services": [
+        "AO-SER-002",
+        "AO-SER-016",
+        "AO-SER-HLT-001",
+        "AO-SER-014"
+      ]
+    },
+    {
+      "id": "AO-SER-EDU-004",
+      "external_id": "MESCTI-CERTIF-2026",
+      "domain": "education",
+      "name": "Emissão de Certificado de Habilitações Académicas",
+      "aliases": [
+        "certificado de notas",
+        "certificado habilitações",
+        "declaração de notas"
+      ],
+      "description": "Emissão de certificado oficial que comprova o grau académico e as classificações obtidas.",
+      "category": "Educação",
+      "subcategory": "Ensino e Formação",
+      "priority": "media",
+      "languages": [
+        "pt-AO"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": true,
+        "completeness_score": 77,
+        "confidence_score": 10,
+        "criteria": {
+          "cost_verified": false,
+          "website_verified": false,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "operating_hours_unstructured_or_ambiguous",
+          "coordinates_are_reference_only_not_verified",
+          "cost_not_verified",
+          "missing_official_website",
+          "missing_direct_contact"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "Governo da República de Angola - Rede SIAC e Portais Governamentais",
+        "source_file": "data/raw/services/education.json",
+        "source_url": null,
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "needs_review",
+        "change_notes": [
+          "Prioridade normalizada de 'Média' para 'media'.",
+          "Lista provinces_served normalizada para nomenclatura canónica."
+        ]
+      },
+      "provider": {
+        "name": "Instituição de Ensino de Origem",
+        "acronym": null,
+        "ministry": "Ministério do Ensino Superior / Ministério da Educação",
+        "website": null,
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": null,
+        "channel_name": "Secretaria da Instituição",
+        "channel_type": "presencial"
+      },
+      "operating_hours": {
+        "raw": "08:00 - 15:30",
+        "reliable": false,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": []
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "Cada instituição de ensino emite os seus certificados.",
+        "coordinates": {
+          "latitude": -8.838,
+          "longitude": 13.234,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "Universidade Agostinho Neto (referência)"
+        },
+        "service_centers_referenced": [
+          "UAN-SEDE-01"
+        ]
+      },
+      "availability": {
+        "online_available": false,
+        "online_mode": "none",
+        "online_urls": [],
+        "app_channels": [],
+        "notes": "Pedido presencial na secretaria da instituição."
+      },
+      "requirements": {
+        "eligibility": "Alunos ou ex-alunos da instituição de ensino.",
+        "mandatory_documents": [
+          {
+            "name": "Bilhete de Identidade",
+            "format": "original",
+            "note": "Válido."
+          },
+          {
+            "name": "Requerimento dirigido ao director",
+            "format": "original",
+            "note": "Com motivo do pedido."
+          },
+          {
+            "name": "Comprovativo de pagamento",
+            "format": "original",
+            "note": "Taxa de emolumentos."
+          }
+        ],
+        "optional_documents": []
+      },
+      "process": {
+        "steps": [
+          "1. Dirigir-se à secretaria da instituição de ensino.",
+          "2. Preencher requerimento de pedido de certificado.",
+          "3. Efectuar pagamento da taxa.",
+          "4. Aguardar elaboração do certificado.",
+          "5. Levantamento na secretaria."
+        ],
+        "checklist": [
+          "BI válido",
+          "Requerimento preenchido",
+          "Taxa paga"
+        ]
+      },
+      "financials": {
+        "cost_kz": 3000,
+        "currency": "Kz",
+        "payment_method": "Depósito/Pagamento directo",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Valor varia por instituição (3.000 a 10.000 Kz)."
+      },
+      "performance": {
+        "average_wait_time_minutes": 20,
+        "processing_time_days": 10,
+        "success_rate_percent": 95,
+        "notes": "Prazo pode ser superior em instituições com elevada procura."
+      },
+      "legal_basis": {
+        "law_number": "Decreto Presidencial n.º 191/18",
+        "law_name": "Estatuto do Subsistema do Ensino Superior",
+        "publication_date": "2018-08-08",
+        "article": "Art. 38.º a 42.º",
+        "url": "https://www.mescti.gov.ao"
+      },
+      "validity_period": {
+        "duration_years": null,
+        "renewable": false,
+        "renewal_advance_months": null,
+        "notes": "Certificado permanente. Certidões de notas podem ter validade limitada."
+      },
+      "related_services": [
+        "AO-SER-010",
+        "AO-SER-TRB-001"
+      ]
+    },
+    {
+      "id": "AO-SER-EDU-005",
+      "external_id": "MED-REG-ESTAB-2026",
+      "domain": "education",
+      "name": "Registo de Estabelecimento de Ensino Privado",
+      "aliases": [
+        "abrir escola",
+        "licença escola",
+        "registo colégio",
+        "autorização ensino"
+      ],
+      "description": "Autorização e registo oficial para funcionamento de estabelecimentos de ensino privado em Angola.",
+      "category": "Educação",
+      "subcategory": "Ensino e Formação",
+      "priority": "media",
+      "languages": [
+        "pt-AO"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": true,
+        "completeness_score": 77,
+        "confidence_score": 10,
+        "criteria": {
+          "cost_verified": false,
+          "website_verified": false,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "operating_hours_unstructured_or_ambiguous",
+          "coordinates_are_reference_only_not_verified",
+          "cost_not_verified",
+          "missing_official_website",
+          "missing_direct_contact"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "Governo da República de Angola - Rede SIAC e Portais Governamentais",
+        "source_file": "data/raw/services/education.json",
+        "source_url": null,
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "needs_review",
+        "change_notes": [
+          "Prioridade normalizada de 'Média' para 'media'.",
+          "Lista provinces_served normalizada para nomenclatura canónica."
+        ]
+      },
+      "provider": {
+        "name": "Ministério da Educação",
+        "acronym": "MED",
+        "ministry": "Ministério da Educação",
+        "website": null,
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": null,
+        "channel_name": "Direcção Provincial da Educação",
+        "channel_type": "presencial"
+      },
+      "operating_hours": {
+        "raw": "08:00 - 15:30",
+        "reliable": false,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": []
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "Processo na Direcção Provincial da Educação da zona de implantação.",
+        "coordinates": {
+          "latitude": -8.839,
+          "longitude": 13.234,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "MED Sede, Luanda"
+        },
+        "service_centers_referenced": [
+          "MED-SEDE-01"
+        ]
+      },
+      "availability": {
+        "online_available": false,
+        "online_mode": "none",
+        "online_urls": [],
+        "app_channels": [],
+        "notes": "Pedido presencial na Direcção Provincial da Educação."
+      },
+      "requirements": {
+        "eligibility": "Pessoa singular ou colectiva com projecto educativo aprovado.",
+        "mandatory_documents": [
+          {
+            "name": "Requerimento ao Director Provincial",
+            "format": "original",
+            "note": "Dirigido ao Governador Provincial (ensino secundário) ou Director Provincial (primário)."
+          },
+          {
+            "name": "Projecto educativo e pedagógico",
+            "format": "original",
+            "note": "Com plano curricular e corpo docente."
+          },
+          {
+            "name": "Prova de idoneidade do requerente",
+            "format": "original",
+            "note": "Registo criminal do promotor."
+          },
+          {
+            "name": "Planta do edifício",
+            "format": "original",
+            "note": "Aprovada pelo organismo competente."
+          },
+          {
+            "name": "Alvará comercial",
+            "format": "certified_copy",
+            "note": "Da entidade promotora."
+          },
+          {
+            "name": "NIF da entidade",
+            "format": "copy",
+            "note": "Número de contribuinte."
+          }
+        ],
+        "optional_documents": [
+          {
+            "name": "Convénio com entidade parceira",
+            "format": "unspecified",
+            "note": "Se ensino técnico-profissional."
+          }
+        ]
+      },
+      "process": {
+        "steps": [
+          "1. Preparar projecto educativo completo.",
+          "2. Entregar requerimento na Direcção Provincial da Educação.",
+          "3. Inspecção do espaço físico pela comissão de vistoria.",
+          "4. Análise do projecto pedagógico e corpo docente.",
+          "5. Parecer técnico e despacho do Director Provincial.",
+          "6. Emissão do Alvará de funcionamento.",
+          "7. Início das actividades lectivas."
+        ],
+        "checklist": [
+          "Projecto educativo",
+          "Planta aprovada",
+          "Alvará comercial",
+          "NIF",
+          "Registo criminal do promotor"
+        ]
+      },
+      "financials": {
+        "cost_kz": 50000,
+        "currency": "Kz",
+        "payment_method": "RUPE",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Taxa varia conforme nível de ensino e dimensão do estabelecimento."
+      },
+      "performance": {
+        "average_wait_time_minutes": 60,
+        "processing_time_days": 90,
+        "success_rate_percent": 65,
+        "notes": "Processo complexo com vistoria obrigatória."
+      },
+      "legal_basis": {
+        "law_number": "Lei n.º 17/16",
+        "law_name": "Lei de Bases do Sistema de Educação e Ensino",
+        "publication_date": "2016-10-07",
+        "article": "Art. 25.º a 35.º",
+        "url": "https://www.med.gov.ao"
+      },
+      "validity_period": {
+        "duration_years": 5,
+        "renewable": true,
+        "renewal_advance_months": 6,
+        "notes": "Alvará válido 5 anos, sujeito a renovação com vistoria."
+      },
+      "related_services": [
+        "AO-SER-003",
+        "AO-SER-016",
+        "AO-SER-HAB-004"
+      ]
+    },
+    {
+      "id": "AO-SER-EDU-006",
+      "external_id": "MED-TRANSF-2026",
+      "domain": "education",
+      "name": "Transferência de Matrícula Escolar",
+      "aliases": [
+        "transferir escola",
+        "transferência aluno",
+        "mudar de escola",
+        "matrícula nova escola"
+      ],
+      "description": "Transferência de matrícula de aluno entre estabelecimentos de ensino dentro de Angola.",
+      "category": "Educação",
+      "subcategory": "Ensino e Formação",
+      "priority": "media",
+      "languages": [
+        "pt-AO"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": true,
+        "completeness_score": 77,
+        "confidence_score": 35,
+        "criteria": {
+          "cost_verified": true,
+          "website_verified": false,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "operating_hours_unstructured_or_ambiguous",
+          "coordinates_are_reference_only_not_verified",
+          "missing_official_website",
+          "missing_direct_contact"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "Governo da República de Angola - Rede SIAC e Portais Governamentais",
+        "source_file": "data/raw/services/education.json",
+        "source_url": null,
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "needs_review",
+        "change_notes": [
+          "Prioridade normalizada de 'Média' para 'media'.",
+          "Lista provinces_served normalizada para nomenclatura canónica."
+        ]
+      },
+      "provider": {
+        "name": "Estabelecimento de Ensino de Origem e Destino",
+        "acronym": null,
+        "ministry": "Ministério da Educação",
+        "website": null,
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": null,
+        "channel_name": "Escola de destino",
+        "channel_type": "presencial"
+      },
+      "operating_hours": {
+        "raw": "08:00 - 15:30",
+        "reliable": false,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": []
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "Aplicável a todos os níveis de ensino (primário, secundário, superior).",
+        "coordinates": {
+          "latitude": -8.839,
+          "longitude": 13.234,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "MED referência"
+        },
+        "service_centers_referenced": [
+          "MED-SEDE-01"
+        ]
+      },
+      "availability": {
+        "online_available": false,
+        "online_mode": "none",
+        "online_urls": [],
+        "app_channels": [],
+        "notes": "Pedido presencial nas secretarias das escolas de origem e destino."
+      },
+      "requirements": {
+        "eligibility": "Alunos matriculados que necessitem mudar de estabelecimento por motivos familiares, profissionais ou outros.",
+        "mandatory_documents": [
+          {
+            "name": "Requerimento de transferência",
+            "format": "original",
+            "note": "Assinado pelo encarregado de educação (menores) ou pelo próprio."
+          },
+          {
+            "name": "Declaração de transferência da escola de origem",
+            "format": "original",
+            "note": "Com notas e situação escolar actualizada."
+          },
+          {
+            "name": "Bilhete de Identidade do aluno",
+            "format": "copy",
+            "note": "Ou cédula pessoal para menores."
+          },
+          {
+            "name": "Bilhete de Identidade do encarregado",
+            "format": "copy",
+            "note": "Se aluno menor."
+          },
+          {
+            "name": "Boletim de matrícula anterior",
+            "format": "original",
+            "note": "Emitido pela escola de origem."
+          }
+        ],
+        "optional_documents": [
+          {
+            "name": "Comprovativo de residência",
+            "format": "unspecified",
+            "note": "Na zona da nova escola."
+          }
+        ]
+      },
+      "process": {
+        "steps": [
+          "1. Solicitar declaração de transferência na escola de origem.",
+          "2. Obter notas e processo individual do aluno.",
+          "3. Dirigir-se à escola de destino com documentação completa.",
+          "4. Formalizar matrícula na escola de destino.",
+          "5. Receber confirmação de transferência."
+        ],
+        "checklist": [
+          "Declaração de transferência",
+          "Notas actualizadas",
+          "BI do aluno",
+          "BI do encarregado (menores)"
+        ]
+      },
+      "financials": {
+        "cost_kz": 0,
+        "currency": "Kz",
+        "payment_method": "N/A",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Transferência gratuita no ensino público. Escolas privadas podem cobrar taxa de matrícula."
+      },
+      "performance": {
+        "average_wait_time_minutes": 30,
+        "processing_time_days": 5,
+        "success_rate_percent": 95,
+        "notes": "Processo geralmente rápido. Transferências interprovinciais podem demorar mais."
+      },
+      "legal_basis": {
+        "law_number": "Lei n.º 17/16",
+        "law_name": "Lei de Bases do Sistema de Educação e Ensino",
+        "publication_date": "2016-10-07",
+        "article": "Art. 18.º a 22.º",
+        "url": "https://www.med.gov.ao"
+      },
+      "validity_period": {
+        "duration_years": null,
+        "renewable": false,
+        "renewal_advance_months": null,
+        "notes": "Transferência definitiva. Matrícula permanente na nova escola."
+      },
+      "related_services": [
+        "AO-SER-EDU-004",
+        "AO-SER-001"
+      ]
+    }
+  ]
+}
