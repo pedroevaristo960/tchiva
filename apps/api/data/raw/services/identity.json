@@ -1,0 +1,1024 @@
+{
+  "angola_public_services_api_registry": {
+    "metadata": {
+      "registry_name": "Módulo de Identificação Civil e Notariado",
+      "version": "3.3.0",
+      "last_updated_global": "2026-02-15",
+      "reference_period": "2026",
+      "base_currency": "Kz (Kwanza)",
+      "language_default": "pt-AO",
+      "data_authority": "Governo da República de Angola - Rede SIAC e Portais Governamentais",
+      "status": "api_ready",
+      "last_updated": "2026-02-15"
+    },
+    "services": [
+      {
+        "id": "AO-SER-001",
+        "service_id_external": "DNIRN-BI-RENOV-2026",
+        "service_name": "Renovação de Bilhete de Identidade (BI)",
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        },
+        "service_aliases": [
+          "segunda via bi",
+          "atualizar identidade",
+          "bilhete perdido",
+          "renovar bi"
+        ],
+        "context": {
+          "service_purpose": "Emissão de novo exemplar do documento de identidade civil nacional em substituição de um caducado ou perdido.",
+          "category": "Identificação Civil",
+          "service_priority": "Alta",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Direcção Nacional de Identificação, Registos e Notariado",
+          "ministry": "Ministério da Justiça e dos Direitos Humanos",
+          "institution_website": "https://www.siac.gv.ao",
+          "email_verified": false,
+          "institution_hours": "Segunda a Sexta: 08:00 - 15:30 | Sábado: 08:00 - 13:00"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "nenhuma",
+            "notes": "Requer presença física obrigatória para recolha de dados biométricos. Sem formulários online disponíveis."
+          },
+          "jurisdiction": "Nacional",
+          "provinces_served": [
+            "Todas as 18 províncias"
+          ],
+          "coverage_area_notes": "Disponível em todos os postos SIAC e Conservatórias de Identificação."
+        },
+        "requirements": {
+          "eligibility_notes": "Cidadãos angolanos com documento caducado ou perdido.",
+          "mandatory_documents": [
+            {
+              "name": "BI original",
+              "documents_format": "original",
+              "note": "Em caso de renovação."
+            },
+            {
+              "name": "Assento de Nascimento original",
+              "documents_format": "original",
+              "note": "Se houver alteração de dados."
+            },
+            {
+              "name": "Participação Policial",
+              "documents_format": "original",
+              "note": "Em caso de perda ou extravio."
+            },
+            {
+              "name": "Cópia integral do assento de nascimento",
+              "documents_format": "copia",
+              "note": "Em caso de averbamento."
+            }
+          ],
+          "optional_documents": [
+            {
+              "name": "Assento de Nascimento / Certidão",
+              "documents_format": "copia",
+              "note": "Necessário se houver alteração de filiação ou dados de nascimento."
+            }
+          ]
+        },
+        "process": {
+          "service_steps": [
+            "1. Agendamento ou comparência ao posto de atendimento.",
+            "2. Apresentação da documentação e triagem.",
+            "3. Recolha de fotografia, impressões digitais e assinatura (Biometria).",
+            "4. Pagamento da taxa via RUPE no multicaixa local.",
+            "5. Levantamento do documento no prazo estipulado."
+          ],
+          "checklist_summary": [
+            "BI antigo ou participação policial em mãos",
+            "NIF regularizado",
+            "Valor da taxa disponível no cartão multicaixa"
+          ]
+        },
+        "financials": {
+          "cost_kz": 5828.0,
+          "currency": "Kz",
+          "payment_method": "RUPE (Multicaixa / Internet Banking)",
+          "cost_verified": true,
+          "cost_reference_year": 2026,
+          "urgency_details": {
+            "normal": "5828.00 Kz (30 dias úteis)",
+            "urgente": "Não disponível oficialmente",
+            "imediato": "Não disponível"
+          },
+          "notes": "Valor verificado. 5.828,00 Kz (taxa de segunda via). Primeiras emissões para menores de 6 anos são isentas."
+        },
+        "performance": {
+          "average_wait_time_minutes": 45,
+          "processing_time_days": 30,
+          "service_success_rate_percent": 92,
+          "note": "30 dias úteis (prazo médio). Erros comuns: Certidões ilegíveis, falta de participação policial."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.9186,
+            "longitude": 13.1815,
+            "note": "Coordenadas base: SIAC Talatona, Luanda"
+          },
+          "service_centers_referenced": [
+            "SIAC-LUA-01",
+            "SIAC-LUA-02",
+            "SIAC-LUA-03"
+          ]
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "Linha de Apoio SIAC",
+            "contact": "222 691 900",
+            "type": "Voz / Presencial"
+          },
+          "last_reviewed": "2026-01-10",
+          "last_updated": "2026-01-18"
+        },
+        "legal_basis": {
+          "law_number": "Lei n.º 10/15",
+          "law_name": "Lei do Registo Civil",
+          "publication_date": "2015-06-17",
+          "article": "Art. 45.º e seguintes",
+          "url": "https://www.governo.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": 10,
+          "renewable": true,
+          "renewal_advance_months": 6,
+          "notes": "Validade de 10 anos. Menores de 12 anos: 5 anos."
+        },
+        "related_services": [
+          "AO-SER-015",
+          "AO-SER-016",
+          "AO-SER-003"
+        ]
+      },
+      {
+        "id": "AO-SER-002",
+        "service_id_external": "SME-PASS-ORD-2026",
+        "service_name": "Passaporte Ordinário",
+        "service_aliases": [
+          "passaporte angolano",
+          "documento de viagem",
+          "pedir passaporte"
+        ],
+        "context": {
+          "service_purpose": "Documento de viagem oficial para cidadãos angolanos circularem internacionalmente.",
+          "category": "Migratório",
+          "service_priority": "Alta",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Serviço de Migração e Estrangeiros",
+          "ministry": "Ministério do Interior",
+          "institution_website": "https://www.sme.gov.ao",
+          "email_verified": false,
+          "institution_hours": "Segunda a Sexta: 08:00 - 15:30"
+        },
+        "availability": {
+          "online": {
+            "available": true,
+            "type": "parcial",
+            "notes": "Permite agendamento online e consulta de estado; biometria presencial.",
+            "online_forms": [
+              "https://www.sme.gov.ao/agendamento"
+            ]
+          },
+          "jurisdiction": "Nacional e Consular",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Emitido na Sede Maianga e Direcções Provinciais."
+        },
+        "requirements": {
+          "eligibility_notes": "Cidadãos angolanos com Bilhete de Identidade válido.",
+          "mandatory_documents": [
+            {
+              "name": "Fotocópia do BI válido",
+              "documents_format": "copia",
+              "note": "Original deve ser apresentado."
+            },
+            {
+              "name": "Atestado de residência actualizado ou Cartão de Munícipe",
+              "documents_format": "original",
+              "note": ""
+            },
+            {
+              "name": "1 fotografia tipo passe 4x5cm recente e colorida",
+              "documents_format": "fisico",
+              "note": "Fundo branco."
+            },
+            {
+              "name": "Comprovativo de agendamento online",
+              "documents_format": "impresso",
+              "note": ""
+            },
+            {
+              "name": "Termo de Responsabilidade",
+              "documents_format": "legal",
+              "note": "Para menores de 18 anos."
+            }
+          ],
+          "optional_documents": [
+            {
+              "name": "Termo de Responsabilidade",
+              "documents_format": "autenticado",
+              "note": "Obrigatório para menores de 18 anos."
+            }
+          ]
+        },
+        "process": {
+          "service_steps": [
+            "1. Agendamento no portal do SME.",
+            "2. Preparação do dossiê documental.",
+            "3. Atendimento presencial para biometria.",
+            "4. Pagamento da taxa via RUPE.",
+            "5. Levantamento conforme prontidão."
+          ],
+          "checklist_summary": [
+            "BI válido",
+            "Comprovativo de agendamento",
+            "Atestado de residência atualizado"
+          ]
+        },
+        "financials": {
+          "cost_kz": 30500.0,
+          "currency": "Kz",
+          "payment_method": "RUPE",
+          "cost_verified": true,
+          "cost_reference_year": 2026,
+          "urgency_details": {
+            "normal": "30500.00 Kz (15 a 30 dias)",
+            "urgente": "Não disponível oficialmente",
+            "imediato": "Não disponível"
+          },
+          "notes": "Valor verificado. 30.500,00 Kz (taxa estadual). Portal: https://www.sme.gov.ao"
+        },
+        "performance": {
+          "average_wait_time_minutes": 60,
+          "processing_time_days": 30,
+          "service_success_rate_percent": 85,
+          "note": "15 a 30 dias no território nacional. Não há urgência oficial no exterior. Erro comum: Fotos sem especificações biométricas (496x381 px)."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.8294,
+            "longitude": 13.2306,
+            "note": "Sede SME Maianga"
+          },
+          "service_centers_referenced": [
+            "SIAC-LUA-01",
+            "SME-MAI-01"
+          ]
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "Portal de Reclamações SME",
+            "contact": "https://www.sme.gov.ao/contactos",
+            "type": "Digital"
+          },
+          "last_reviewed": "2026-01-05",
+          "last_updated": "2026-01-18"
+        },
+        "legal_basis": {
+          "law_number": "Lei n.º 2/07",
+          "law_name": "Lei dos Estrangeiros (Passaportes e Documentos de Viagem)",
+          "publication_date": "2007-08-31",
+          "article": "Art. 16.º",
+          "url": "https://www.sme.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": 5,
+          "renewable": true,
+          "renewal_advance_months": 6,
+          "notes": "5 anos para adultos."
+        },
+        "related_services": [
+          "AO-SER-001",
+          "AO-SER-HLT-002",
+          "AO-SER-016"
+        ],
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        }
+      },
+      {
+        "id": "AO-SER-015",
+        "service_id_external": "DNIRN-NASC-2026",
+        "service_name": "Registo de Nascimento",
+        "service_aliases": [
+          "assento de nascimento",
+          "cédula",
+          "registar filho"
+        ],
+        "context": {
+          "service_purpose": "Registo do nascimento e reconhecimento da personalidade jurídica. Assegura cidadania.",
+          "category": "Registo Civil",
+          "service_priority": "Critica",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Conservatórias de Registo Civil",
+          "ministry": "Ministério da Justiça e dos Direitos Humanos",
+          "institution_hours": "Segunda a Sexta: 08:00 - 15:30"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "nenhuma",
+            "notes": "Presencial. Em 2026 existe integração com maternidades.",
+            "online_forms": []
+          },
+          "jurisdiction": "Nacional",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Conservatórias, maternidades e postos SIAC."
+        },
+        "requirements": {
+          "eligibility_notes": "Recém-nascidos (0-5 anos) e registo tardio.",
+          "mandatory_documents": [
+            {
+              "name": "BI dos pais",
+              "documents_format": "original",
+              "note": "Se casados, basta um com BI do outro."
+            },
+            {
+              "name": "Declaração de nascimento",
+              "documents_format": "original",
+              "note": "Emitida pela unidade de saúde"
+            },
+            {
+              "name": "Duas testemunhas",
+              "documents_format": "presencial",
+              "note": "Com BI válido (obrigatório para pais não casados ou registo tardio)"
+            }
+          ],
+          "optional_documents": []
+        },
+        "financials": {
+          "cost_kz": 0.0,
+          "currency": "Kz",
+          "payment_method": "Isento",
+          "urgency_details": {
+            "normal": "Gratuito"
+          },
+          "notes": "Isento para o primeiro assento e primeira certidão até aos 5 anos. Registo tardio isento de multa em 2026."
+        },
+        "performance": {
+          "average_wait_time_minutes": 40,
+          "processing_time_days": 1,
+          "service_success_rate_percent": 90,
+          "note": "Entrega imediata ou 72h. SIAC Talatona limita registo a menores de 11 anos."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.8383,
+            "longitude": 13.2344,
+            "note": "Exemplo: Conservatória Luanda"
+          },
+          "service_centers_referenced": [
+            "SIAC-LUA-01",
+            "MATERNIDADE-LC"
+          ]
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "Balcão",
+            "contact": "Presencial",
+            "type": "Presencial"
+          },
+          "last_reviewed": "2026-01-26",
+          "last_updated": "2026-01-26"
+        },
+        "legal_basis": {
+          "law_number": "Lei n.º 10/15",
+          "law_name": "Lei do Registo Civil",
+          "publication_date": "2015-06-17",
+          "article": "Art. 1.º a 30.º",
+          "url": "https://www.governo.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": null,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Registo permanente. Certidões emitidas têm validade de 12 meses."
+        },
+        "related_services": [
+          "AO-SER-001",
+          "AO-SER-017"
+        ],
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        }
+      },
+      {
+        "id": "AO-SER-016",
+        "service_id_external": "DNIRN-CRIM-2026",
+        "service_name": "Certificado de Registo Criminal",
+        "service_aliases": [
+          "registo criminal",
+          "antecedentes",
+          "certificado criminal"
+        ],
+        "context": {
+          "service_purpose": "Atestar a situação criminal para fins laborais ou de viagem.",
+          "category": "Identificação Civil",
+          "service_priority": "Alta",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Direcção Nacional de Identificação, Registos e Notariado",
+          "ministry": "Ministério da Justiça",
+          "institution_hours": "Segunda a Sexta: 08:00 - 15:30"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "nenhuma",
+            "notes": "Presencial obrigatório (salvo procuração específica).",
+            "online_forms": []
+          },
+          "jurisdiction": "Nacional",
+          "provinces_served": [
+            "Todas"
+          ]
+        },
+        "requirements": {
+          "eligibility_notes": "Maiores de 16 anos.",
+          "mandatory_documents": [
+            {
+              "name": "BI ou Passaporte",
+              "documents_format": "original",
+              "note": "Válido. Cópia também necessária."
+            }
+          ],
+          "optional_documents": []
+        },
+        "financials": {
+          "cost_kz": 7480.0,
+          "currency": "Kz",
+          "payment_method": "RUPE",
+          "urgency_details": {
+            "normal": "7.480 Kz",
+            "siac_fee": "+2.000 Kz"
+          },
+          "notes": "Custo base 7.480 Kz. No SIAC totaliza aprox. 9.480 Kz."
+        },
+        "performance": {
+          "average_wait_time_minutes": 30,
+          "processing_time_days": 3,
+          "service_success_rate_percent": 95,
+          "note": "24 a 72 horas úteis. Validade do documento: 90 dias."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.814,
+            "longitude": 13.23
+          },
+          "service_centers_referenced": [
+            "SIAC-LUA-01",
+            "DNIRN-SEDE"
+          ]
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "SIAC",
+            "contact": "222 691 900",
+            "type": "Voz"
+          },
+          "last_reviewed": "2026-01-26",
+          "last_updated": "2026-01-26"
+        },
+        "legal_basis": {
+          "law_number": "Lei n.º 36/11",
+          "law_name": "Lei da Identificação e Registo Criminal",
+          "publication_date": "2011-12-21",
+          "article": "Art. 3.º a 8.º",
+          "url": "https://www.governo.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": 0,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Validade de 90 dias. Renova-se com novo pedido."
+        },
+        "related_services": [
+          "AO-SER-001",
+          "AO-SER-002"
+        ],
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        }
+      },
+      {
+        "id": "AO-SER-017",
+        "service_id_external": "DNIRN-OBITO-2026",
+        "service_name": "Registo de Óbito",
+        "service_aliases": [
+          "assento de óbito",
+          "declarar óbito",
+          "falecimento"
+        ],
+        "context": {
+          "service_purpose": "Registo oficial de falecimento e cancelamento de identificação civil.",
+          "category": "Registo Civil",
+          "service_priority": "Media",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Conservatória do Registo Civil",
+          "ministry": "Ministério da Justiça"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "nenhuma"
+          },
+          "jurisdiction": "Nacional"
+        },
+        "requirements": {
+          "eligibility_notes": "Declarado por familiar ou agência funerária.",
+          "mandatory_documents": [
+            {
+              "name": "Certificado de óbito",
+              "documents_format": "original",
+              "note": "Emitido por médico"
+            },
+            {
+              "name": "BI do falecido",
+              "documents_format": "original",
+              "note": ""
+            },
+            {
+              "name": "BI do declarante",
+              "documents_format": "original",
+              "note": ""
+            }
+          ]
+        },
+        "financials": {
+          "cost_kz": 475.0,
+          "currency": "Kz",
+          "notes": "Isento 0-5 anos. 475 Kz (>6 anos). Com multa (após 72h): 1.425 Kz. Com inventário de bens: ~18.980 Kz."
+        },
+        "performance": {
+          "processing_time_days": 1,
+          "note": "Prazo legal para declarar: 72 horas."
+        },
+        "logistics": {
+          "gps": {},
+          "service_centers_referenced": []
+        },
+        "feedback_and_updates": {
+          "last_reviewed": "2026-01-26",
+          "last_updated": "2026-01-26"
+        },
+        "legal_basis": {
+          "law_number": "Lei n.º 10/15",
+          "law_name": "Lei do Registo Civil",
+          "publication_date": "2015-06-17",
+          "article": "Art. 119.º a 135.º",
+          "url": "https://www.governo.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": null,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Registo permanente."
+        },
+        "related_services": [
+          "AO-SER-015",
+          "AO-SER-018"
+        ],
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        }
+      },
+      {
+        "id": "AO-SER-006",
+        "service_id_external": "NOTARY-ASSINATURA-2026",
+        "service_name": "Reconhecimento de Assinatura (Presencial)",
+        "service_aliases": [
+          "reconhecer firma",
+          "notariado",
+          "autenticar assinatura"
+        ],
+        "context": {
+          "service_purpose": "Ato notarial de certificação da assinatura aposta num documento na presença do notário.",
+          "category": "Notariado",
+          "service_priority": "Média",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Cartório Notarial",
+          "ministry": "Ministério da Justiça e Direitos Humanos",
+          "institution_website": "https://www.sepe.gov.ao",
+          "email_verified": false,
+          "institution_hours": "Segunda a Sexta: 08:00 - 15:30"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "nenhuma",
+            "notes": "Presencial obrigatório.",
+            "online_forms": []
+          },
+          "jurisdiction": "Nacional",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Cartórios e SIAC."
+        },
+        "requirements": {
+          "eligibility_notes": "Cidadão nacional ou estrangeiro residente.",
+          "mandatory_documents": [
+            {
+              "name": "BI original",
+              "documents_format": "original",
+              "note": "Nacionais"
+            },
+            {
+              "name": "Passaporte original",
+              "documents_format": "original",
+              "note": "Estrangeiros"
+            },
+            {
+              "name": "Cartão de Abertura de Sinal",
+              "documents_format": "original",
+              "note": "Do respetivo cartório"
+            }
+          ],
+          "optional_documents": []
+        },
+        "process": {
+          "service_steps": [
+            "1. Comparecer ao cartório.",
+            "2. Assinar documento na frente do funcionário.",
+            "3. Pagar emolumentos."
+          ],
+          "checklist_summary": [
+            "BI/Passaporte",
+            "Documento não assinado préviamente",
+            "Sinal aberto"
+          ]
+        },
+        "financials": {
+          "cost_kz": 750.0,
+          "currency": "Kz",
+          "payment_method": "Presencial",
+          "urgency_details": {
+            "normal": "Imediato"
+          },
+          "notes": "750 Kz por assinatura."
+        },
+        "performance": {
+          "average_wait_time_minutes": 15,
+          "processing_time_days": 0,
+          "service_success_rate_percent": 99,
+          "note": "Imediato. Erro comum: Assinar antes de chegar ao balcão."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.8122,
+            "longitude": 13.2325,
+            "note": "2º Cartório Notarial de Luanda/Loja dos Registos"
+          },
+          "service_centers_referenced": [
+            "SIAC-LUA-03"
+          ]
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "Portal SEPE",
+            "contact": "www.sepe.gov.ao",
+            "type": "Digital"
+          },
+          "last_reviewed": "2026-01-25",
+          "last_updated": "2026-01-25"
+        },
+        "legal_basis": {
+          "law_number": "Código do Notariado",
+          "law_name": "Código do Notariado de Angola",
+          "publication_date": "2015-11-23",
+          "article": "Art. 153.º e seguintes",
+          "url": "https://www.governo.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": null,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Validade conforme documento assinado. Reconhecimento em si não caduca."
+        },
+        "related_services": [
+          "AO-SER-018",
+          "AO-SER-TRP-004",
+          "AO-SER-HAB-006"
+        ],
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        }
+      },
+      {
+        "id": "AO-SER-018",
+        "service_id_external": "DNIRN-CASAM-2026",
+        "service_name": "Processo de Casamento Civil",
+        "service_aliases": [
+          "casamento civil",
+          "registo de casamento",
+          "casar no civil"
+        ],
+        "context": {
+          "service_purpose": "Oficialização da união conjugal entre cidadãos.",
+          "category": "Registo Civil",
+          "service_priority": "Media",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Conservatórias do Registo Civil",
+          "ministry": "Ministério da Justiça",
+          "institution_hours": "Segunda a Sexta: 08:00 - 15:30"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "nenhuma"
+          },
+          "jurisdiction": "Nacional",
+          "provinces_served": [
+            "Todas"
+          ]
+        },
+        "requirements": {
+          "eligibility_notes": "Cidadãos maiores de idade (ou emancipados) sem impedimentos.",
+          "mandatory_documents": [
+            {
+              "name": "BI atualizado",
+              "documents_format": "original",
+              "note": "Ambos os nubentes"
+            },
+            {
+              "name": "Certidão de Nascimento narrativa completa",
+              "documents_format": "original",
+              "note": "Para fins de casamento"
+            },
+            {
+              "name": "Atestado de Residência",
+              "documents_format": "original",
+              "note": ""
+            }
+          ],
+          "optional_documents": [
+            {
+              "name": "Passaporte/Visto",
+              "documents_format": "original",
+              "note": "Para estrangeiros"
+            },
+            {
+              "name": "Capacidade Matrimonial",
+              "documents_format": "original",
+              "note": "Para estrangeiros"
+            }
+          ]
+        },
+        "financials": {
+          "cost_kz": 475.0,
+          "currency": "Kz",
+          "notes": "475 Kz (Taxa de averbamento). O processo de casamento tem emolumentos variáveis conforme tabela do Ministério."
+        },
+        "performance": {
+          "processing_time_days": 15,
+          "note": "Requer processo preliminar de publicações (editais)."
+        },
+        "feedback_and_updates": {
+          "last_reviewed": "2026-01-26",
+          "last_updated": "2026-01-26"
+        },
+        "legal_basis": {
+          "law_number": "Lei n.º 10/15 e Código da Família",
+          "law_name": "Lei do Registo Civil e Código da Família (Lei n.º 1/88)",
+          "publication_date": "2015-06-17",
+          "article": "Art. 136.º a 168.º (RC) e Art. 20.º e seg. (CF)",
+          "url": "https://www.governo.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": null,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Registo permanente até dissolução."
+        },
+        "related_services": [
+          "AO-SER-015",
+          "AO-SER-001",
+          "AO-SER-019"
+        ],
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        }
+      },
+      {
+        "id": "AO-SER-019",
+        "service_id_external": "DNIRN-DIV-CONS-2026",
+        "service_name": "Divórcio por Mútuo Consentimento",
+        "service_aliases": [
+          "divórcio na conservatória",
+          "separação amigável"
+        ],
+        "context": {
+          "service_purpose": "Dissolução do casamento por mútuo acordo diretamente na Conservatória.",
+          "category": "Registo Civil",
+          "service_priority": "Media",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Conservatória do Registo Civil"
+        },
+        "availability": {
+          "online": {
+            "available": false
+          },
+          "jurisdiction": "Nacional"
+        },
+        "requirements": {
+          "eligibility_notes": "Casados há mais de 3 anos, maiores de 21 anos, acordo total.",
+          "mandatory_documents": [
+            {
+              "name": "Requerimento assinado",
+              "documents_format": "original",
+              "note": "Por ambos"
+            },
+            {
+              "name": "Certidão de Casamento",
+              "documents_format": "original",
+              "note": ""
+            },
+            {
+              "name": "Relação de bens",
+              "documents_format": "original",
+              "note": "Acordo de partilha"
+            },
+            {
+              "name": "Acordo de pensão/poder paternal",
+              "documents_format": "legal",
+              "note": "Se aplicável (sentença judicial prévia para menores)"
+            }
+          ]
+        },
+        "financials": {
+          "cost_kz": 0.0,
+          "currency": "Kz",
+          "notes": "Custos processuais definidos em tabela de custas."
+        },
+        "feedback_and_updates": {
+          "last_reviewed": "2026-01-26",
+          "last_updated": "2026-01-26"
+        },
+        "legal_basis": {
+          "law_number": "Código da Família (Lei n.º 1/88)",
+          "law_name": "Código da Família",
+          "publication_date": "1988-02-20",
+          "article": "Art. 71.º a 80.º",
+          "url": "https://www.governo.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": null,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Registo permanente. Irrevogável após homologação."
+        },
+        "related_services": [
+          "AO-SER-018",
+          "AO-SER-006"
+        ],
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        },
+        "performance": {
+          "average_wait_time_minutes": 30,
+          "processing_time_days": 90,
+          "service_success_rate_percent": 95,
+          "note": "Processo judicial. Prazo médio de 60 a 90 dias após entrada do requerimento conjunto no tribunal."
+        }
+      },
+      {
+        "id": "AO-SER-020",
+        "service_id_external": "MIREX-CONSULAR-2026",
+        "service_name": "Inscrição Consular",
+        "service_aliases": [
+          "cartão consular",
+          "registro no consulado"
+        ],
+        "context": {
+          "service_purpose": "Registo de cidadão angolano residente no estrangeiro.",
+          "category": "Consular",
+          "service_priority": "Alta",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Consulados Gerais de Angola",
+          "ministry": "Ministério das Relações Exteriores",
+          "institution_website": "https://www.mirex.gov.ao"
+        },
+        "availability": {
+          "online": {
+            "available": true,
+            "type": "agendamento"
+          },
+          "jurisdiction": "Internacional",
+          "coverage_area_notes": "Diáspora"
+        },
+        "requirements": {
+          "eligibility_notes": "Cidadãos residentes no exterior.",
+          "mandatory_documents": [
+            {
+              "name": "Cópia de BI/Nascimento",
+              "documents_format": "copia",
+              "note": ""
+            },
+            {
+              "name": "Passaporte",
+              "documents_format": "copia",
+              "note": ""
+            },
+            {
+              "name": "Comprovativo de morada",
+              "documents_format": "original",
+              "note": "No país de acolhimento"
+            }
+          ]
+        },
+        "financials": {
+          "cost_kz": 12000.0,
+          "currency": "Kz",
+          "notes": "Europa: 10€ - 13€. UK: £5-£8. Pagamentos em moeda local."
+        },
+        "performance": {
+          "service_success_rate_percent": 100,
+          "note": "Entrega geralmente no próprio dia."
+        },
+        "feedback_and_updates": {
+          "last_reviewed": "2026-01-26",
+          "last_updated": "2026-01-26"
+        },
+        "legal_basis": {
+          "law_number": "Lei n.º 2/07",
+          "law_name": "Regulamento Consular (Decreto n.º 40/12)",
+          "publication_date": "2012-09-10",
+          "article": "Art. 3.º a 12.º",
+          "url": "https://www.mirex.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": 2,
+          "renewable": true,
+          "renewal_advance_months": 1,
+          "notes": "Cartão consular válido por 2 anos."
+        },
+        "related_services": [
+          "AO-SER-001",
+          "AO-SER-002"
+        ],
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        }
+      }
+    ]
+  }
+}
