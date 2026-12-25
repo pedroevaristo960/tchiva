@@ -1,0 +1,135 @@
+{
+  "generated_at": "2026-12-24T08:32:48.503Z",
+  "source_version": "3.3.0",
+  "summary": {
+    "total_raw_records": 72,
+    "total_processed_records": 72,
+    "publishable_records": 69,
+    "non_publishable_records": 3,
+    "valid_records": 5,
+    "incomplete_records": 33,
+    "needs_review_records": 67,
+    "duplicate_records": 2,
+    "outdated_records": 1,
+    "quarantined_records": 3,
+    "quarantined_fields": 41,
+    "average_completeness_score": 81,
+    "average_confidence_score": 21
+  },
+  "by_domain": {
+    "education": {
+      "total": 6,
+      "publishable": 6,
+      "non_publishable": 0,
+      "pending_validation": 2,
+      "needs_review": 4,
+      "verified": 0
+    },
+    "employment": {
+      "total": 11,
+      "publishable": 10,
+      "non_publishable": 1,
+      "pending_validation": 0,
+      "needs_review": 11,
+      "verified": 0
+    },
+    "finance": {
+      "total": 8,
+      "publishable": 8,
+      "non_publishable": 0,
+      "pending_validation": 1,
+      "needs_review": 7,
+      "verified": 0
+    },
+    "health": {
+      "total": 8,
+      "publishable": 7,
+      "non_publishable": 1,
+      "pending_validation": 0,
+      "needs_review": 8,
+      "verified": 0
+    },
+    "housing": {
+      "total": 10,
+      "publishable": 10,
+      "non_publishable": 0,
+      "pending_validation": 0,
+      "needs_review": 10,
+      "verified": 0
+    },
+    "identity": {
+      "total": 9,
+      "publishable": 9,
+      "non_publishable": 0,
+      "pending_validation": 2,
+      "needs_review": 7,
+      "verified": 0
+    },
+    "migration": {
+      "total": 12,
+      "publishable": 11,
+      "non_publishable": 1,
+      "pending_validation": 0,
+      "needs_review": 12,
+      "verified": 0
+    },
+    "transport": {
+      "total": 8,
+      "publishable": 8,
+      "non_publishable": 0,
+      "pending_validation": 0,
+      "needs_review": 8,
+      "verified": 0
+    }
+  },
+  "by_verification_status": {
+    "verified": 0,
+    "pending_validation": 5,
+    "needs_review": 67,
+    "rejected": 0,
+    "unverified": 0
+  },
+  "issues_detected": {
+    "operating_hours_unstructured_or_ambiguous": 13,
+    "coordinates_are_reference_only_not_verified": 59,
+    "cost_not_verified": 57,
+    "missing_official_website": 45,
+    "missing_direct_contact": 50,
+    "website_not_verified": 24,
+    "potential_semantic_overlap": 2,
+    "corrupted_validity_period_quarantined": 22,
+    "duplicate_candidate": 2,
+    "corrupted_legal_basis_quarantined": 19,
+    "missing_gps_coordinates": 12,
+    "never_editorially_reviewed": 8,
+    "missing_operating_hours": 7,
+    "outdated_service_possibly_discontinued": 1,
+    "missing_process_steps": 6
+  },
+  "quarantine_summary": [
+    {
+      "id": "AO-SER-TRB-003",
+      "domain": "employment",
+      "name": "Inscrição no INSS (Primeiro Emprego)",
+      "category": "duplicate",
+      "canonical_id": "AO-SER-005",
+      "reason": "Sobreposição direta com AO-SER-005 (Inscrição na Segurança Social - INSS). Além disso, apresenta validity_period copiado incorretamente de subsídio de desemprego."
+    },
+    {
+      "id": "AO-SER-HLT-003",
+      "domain": "health",
+      "name": "Certificado Digital COVID-19",
+      "category": "outdated",
+      "canonical_id": null,
+      "reason": "Serviço sinalizado na fonte original como possivelmente descontinuado pós-pandemia e com portal inoperacional."
+    },
+    {
+      "id": "AO-SER-MIG-011",
+      "domain": "migration",
+      "name": "Certificado de Registo Consular",
+      "category": "duplicate",
+      "canonical_id": "AO-SER-020",
+      "reason": "Duplicado semântico de AO-SER-020 (Inscrição Consular / MIREX), com taxas divergentes (15.000 Kz vs 12.000 Kz) e base legal/validade corrompidas da Lei da Nacionalidade."
+    }
+  ]
+}
