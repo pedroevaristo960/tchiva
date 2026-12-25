@@ -1,0 +1,534 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://tchiva.ao/schemas/service.schema.json",
+  "title": "Tchiva Normalized Service Schema",
+  "description": "Schema canónico para serviços catalogados na plataforma Tchiva",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "external_id",
+    "domain",
+    "name",
+    "aliases",
+    "description",
+    "category",
+    "subcategory",
+    "priority",
+    "languages",
+    "activity_status",
+    "status_details",
+    "verification",
+    "provenance",
+    "provider",
+    "contacts",
+    "operating_hours",
+    "location",
+    "availability",
+    "requirements",
+    "process",
+    "financials",
+    "performance",
+    "legal_basis",
+    "validity_period",
+    "related_services"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^AO-SER-([A-Z]{2,4}-)?[0-9]{3}$"
+    },
+    "external_id": {
+      "type": ["string", "null"],
+      "minLength": 2
+    },
+    "domain": {
+      "type": "string",
+      "enum": [
+        "identity",
+        "finance",
+        "health",
+        "education",
+        "transport",
+        "housing",
+        "employment",
+        "migration"
+      ]
+    },
+    "name": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 200
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "description": {
+      "type": "string",
+      "minLength": 10
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "Identificação e Registo Civil",
+        "Finanças e Banca",
+        "Saúde",
+        "Educação",
+        "Transportes e Trânsito",
+        "Habitação e Propriedade",
+        "Trabalho e Emprego",
+        "Migração e Fronteiras"
+      ]
+    },
+    "subcategory": {
+      "type": ["string", "null"]
+    },
+    "priority": {
+      "type": ["string", "null"],
+      "enum": ["critica", "alta", "media", "baixa", null]
+    },
+    "languages": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 2
+      }
+    },
+    "activity_status": {
+      "type": "string",
+      "enum": ["active", "inactive", "suspended", "deprecated"]
+    },
+    "status_details": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["suspended_until", "deprecation_date", "note"],
+      "properties": {
+        "suspended_until": { "type": ["string", "null"] },
+        "deprecation_date": { "type": ["string", "null"] },
+        "note": { "type": ["string", "null"] }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "publishable",
+        "completeness_score",
+        "confidence_score",
+        "criteria",
+        "verified_at",
+        "review_reasons",
+        "duplicate_of",
+        "potential_overlap_with"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "verified",
+            "pending_validation",
+            "needs_review",
+            "rejected",
+            "unverified"
+          ]
+        },
+        "publishable": { "type": "boolean" },
+        "completeness_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "confidence_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "criteria": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "cost_verified",
+            "website_verified",
+            "email_verified",
+            "phone_verified",
+            "hours_verified",
+            "location_verified",
+            "legal_basis_verified"
+          ],
+          "properties": {
+            "cost_verified": { "type": "boolean" },
+            "website_verified": { "type": "boolean" },
+            "email_verified": { "type": "boolean" },
+            "phone_verified": { "type": "boolean" },
+            "hours_verified": { "type": "boolean" },
+            "location_verified": { "type": "boolean" },
+            "legal_basis_verified": { "type": "boolean" }
+          }
+        },
+        "verified_at": {
+          "type": ["string", "null"],
+          "format": "date"
+        },
+        "review_reasons": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "duplicate_of": {
+          "type": ["string", "null"]
+        },
+        "potential_overlap_with": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_name",
+        "source_file",
+        "source_url",
+        "collection_method",
+        "collected_at",
+        "last_updated_at",
+        "last_reviewed_raw",
+        "last_verified_at",
+        "validation_status",
+        "change_notes"
+      ],
+      "properties": {
+        "source_name": { "type": "string", "minLength": 1 },
+        "source_file": { "type": "string", "minLength": 1 },
+        "source_url": {
+          "type": ["string", "null"],
+          "format": "uri"
+        },
+        "collection_method": { "type": "string", "minLength": 1 },
+        "collected_at": {
+          "type": ["string", "null"],
+          "format": "date"
+        },
+        "last_updated_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "last_reviewed_raw": {
+          "type": ["string", "null"],
+          "format": "date"
+        },
+        "last_verified_at": {
+          "type": ["string", "null"],
+          "format": "date"
+        },
+        "validation_status": {
+          "type": "string",
+          "enum": ["valid", "incomplete", "needs_review", "quarantined"]
+        },
+        "change_notes": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "provider": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "acronym", "ministry", "website", "notes"],
+      "properties": {
+        "name": { "type": "string", "minLength": 2 },
+        "acronym": { "type": ["string", "null"] },
+        "ministry": { "type": ["string", "null"] },
+        "website": {
+          "type": ["string", "null"],
+          "format": "uri"
+        },
+        "notes": { "type": ["string", "null"] }
+      }
+    },
+    "contacts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["phone", "email", "support_url", "channel_name", "channel_type"],
+      "properties": {
+        "phone": {
+          "type": ["string", "null"],
+          "pattern": "^\\+244[0-9]{9}$"
+        },
+        "email": {
+          "type": ["string", "null"],
+          "format": "email"
+        },
+        "support_url": {
+          "type": ["string", "null"],
+          "format": "uri"
+        },
+        "channel_name": { "type": ["string", "null"] },
+        "channel_type": {
+          "type": "string",
+          "enum": ["presencial", "digital", "telefone", "email", "misto", "unknown"]
+        }
+      }
+    },
+    "operating_hours": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["raw", "reliable", "is_24h", "timezone", "schedule"],
+      "properties": {
+        "raw": { "type": ["string", "null"] },
+        "reliable": { "type": "boolean" },
+        "is_24h": { "type": "boolean" },
+        "timezone": { "type": "string" },
+        "schedule": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["days", "opens", "closes"],
+            "properties": {
+              "days": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "string",
+                  "enum": ["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"]
+                }
+              },
+              "opens": {
+                "type": "string",
+                "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$"
+              },
+              "closes": {
+                "type": "string",
+                "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$"
+              }
+            }
+          }
+        }
+      }
+    },
+    "location": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "country",
+        "coverage_scope",
+        "provinces",
+        "province",
+        "municipality",
+        "district",
+        "address",
+        "coverage_notes",
+        "coordinates",
+        "service_centers_referenced"
+      ],
+      "properties": {
+        "country": { "type": "string", "minLength": 2 },
+        "coverage_scope": {
+          "type": "string",
+          "enum": ["national", "provincial", "international"]
+        },
+        "provinces": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "province": { "type": ["string", "null"] },
+        "municipality": { "type": ["string", "null"] },
+        "district": { "type": ["string", "null"] },
+        "address": { "type": ["string", "null"] },
+        "coverage_notes": { "type": ["string", "null"] },
+        "coordinates": {
+          "type": ["object", "null"],
+          "additionalProperties": false,
+          "required": ["latitude", "longitude", "precision", "verified", "note"],
+          "properties": {
+            "latitude": { "type": "number", "minimum": -18.5, "maximum": -4.3 },
+            "longitude": { "type": "number", "minimum": 11.5, "maximum": 24.5 },
+            "precision": {
+              "type": "string",
+              "enum": ["exact", "approximate", "reference_only"]
+            },
+            "verified": { "type": "boolean" },
+            "note": { "type": ["string", "null"] }
+          }
+        },
+        "service_centers_referenced": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "availability": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["online_available", "online_mode", "online_urls", "app_channels", "notes"],
+      "properties": {
+        "online_available": { "type": "boolean" },
+        "online_mode": {
+          "type": "string",
+          "enum": ["total", "partial", "priority", "mixed", "scheduling", "none"]
+        },
+        "online_urls": {
+          "type": "array",
+          "items": { "type": "string", "format": "uri" }
+        },
+        "app_channels": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "notes": { "type": ["string", "null"] }
+      }
+    },
+    "requirements": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["eligibility", "mandatory_documents", "optional_documents"],
+      "properties": {
+        "eligibility": { "type": ["string", "null"] },
+        "mandatory_documents": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "format", "note"],
+            "properties": {
+              "name": { "type": "string", "minLength": 1 },
+              "format": {
+                "type": "string",
+                "enum": [
+                  "original",
+                  "copy",
+                  "certified_copy",
+                  "digital",
+                  "physical",
+                  "printed",
+                  "legal_document",
+                  "reference",
+                  "in_person",
+                  "receipt",
+                  "unspecified"
+                ]
+              },
+              "note": { "type": ["string", "null"] }
+            }
+          }
+        },
+        "optional_documents": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "format", "note"],
+            "properties": {
+              "name": { "type": "string", "minLength": 1 },
+              "format": {
+                "type": "string",
+                "enum": [
+                  "original",
+                  "copy",
+                  "certified_copy",
+                  "digital",
+                  "physical",
+                  "printed",
+                  "legal_document",
+                  "reference",
+                  "in_person",
+                  "receipt",
+                  "unspecified"
+                ]
+              },
+              "note": { "type": ["string", "null"] }
+            }
+          }
+        }
+      }
+    },
+    "process": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["steps", "checklist"],
+      "properties": {
+        "steps": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "checklist": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "financials": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "cost_kz",
+        "currency",
+        "payment_method",
+        "cost_reference_year",
+        "urgency_details",
+        "notes"
+      ],
+      "properties": {
+        "cost_kz": { "type": ["number", "null"], "minimum": 0 },
+        "currency": { "type": "string", "minLength": 1 },
+        "payment_method": { "type": ["string", "null"] },
+        "cost_reference_year": { "type": ["integer", "null"] },
+        "urgency_details": { "type": ["object", "null"] },
+        "notes": { "type": ["string", "null"] }
+      }
+    },
+    "performance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "average_wait_time_minutes",
+        "processing_time_days",
+        "success_rate_percent",
+        "notes"
+      ],
+      "properties": {
+        "average_wait_time_minutes": { "type": ["number", "null"], "minimum": 0 },
+        "processing_time_days": { "type": ["number", "null"], "minimum": 0 },
+        "success_rate_percent": { "type": ["number", "null"], "minimum": 0, "maximum": 100 },
+        "notes": { "type": ["string", "null"] }
+      }
+    },
+    "legal_basis": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["law_number", "law_name", "publication_date", "article", "url"],
+      "properties": {
+        "law_number": { "type": "string" },
+        "law_name": { "type": "string" },
+        "publication_date": { "type": ["string", "null"] },
+        "article": { "type": ["string", "null"] },
+        "url": { "type": ["string", "null"], "format": "uri" }
+      }
+    },
+    "validity_period": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["duration_years", "renewable", "renewal_advance_months", "notes"],
+      "properties": {
+        "duration_years": { "type": ["number", "null"], "minimum": 0 },
+        "renewable": { "type": "boolean" },
+        "renewal_advance_months": { "type": ["number", "null"], "minimum": 0 },
+        "notes": { "type": ["string", "null"] }
+      }
+    },
+    "related_services": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^AO-SER-([A-Z]{2,4}-)?[0-9]{3}$"
+      }
+    }
+  }
+}
