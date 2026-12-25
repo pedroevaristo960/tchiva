@@ -1,0 +1,36 @@
+{
+  "name": "tchiva",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Interface de pesquisa e descoberta de serviços públicos em Angola",
+  "author": "Pedro Tchandjangombe",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "types:api": "json2ts -i ../api/schemas/service.schema.json -o lib/api/service.gen.ts --additionalProperties false",
+    "test": "node --test \"tests/unit/*.test.ts\"",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "lucide-react": "^1.96.0",
+    "next": "16.2.3",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.3",
+    "json-schema-to-typescript": "^16.0.0",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
