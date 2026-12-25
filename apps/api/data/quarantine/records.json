@@ -1,0 +1,1130 @@
+{
+  "generated_at": "2026-12-24T08:32:48.503Z",
+  "policy": "Registos com problemas graves, duplicados ou desatualizados não são eliminados silenciosamente; são isolados da publicação pública e preservados para auditoria/reconciliação.",
+  "service_quarantines": [
+    {
+      "id": "AO-SER-TRB-003",
+      "domain": "employment",
+      "name": "Inscrição no INSS (Primeiro Emprego)",
+      "category": "duplicate",
+      "canonical_id": "AO-SER-005",
+      "publishable": false,
+      "reason": "Sobreposição direta com AO-SER-005 (Inscrição na Segurança Social - INSS). Além disso, apresenta validity_period copiado incorretamente de subsídio de desemprego.",
+      "preserved_record": {
+        "id": "AO-SER-TRB-003",
+        "external_id": "INSS-INSCRICAO-2026",
+        "domain": "employment",
+        "name": "Inscrição no INSS (Primeiro Emprego)",
+        "aliases": [
+          "inscrição segurança social",
+          "número INSS",
+          "cartão beneficiário",
+          "primeiro emprego INSS"
+        ],
+        "description": "Inscrição obrigatória do trabalhador no sistema de Segurança Social para efeitos de protecção social (doença, maternidade, velhice, morte). Conforme Lei de Bases da Protecção Social (Lei n.º 7/04).",
+        "category": "Trabalho e Emprego",
+        "subcategory": "Trabalho e Emprego",
+        "priority": "alta",
+        "languages": [
+          "pt-AO"
+        ],
+        "activity_status": "active",
+        "status_details": {
+          "suspended_until": null,
+          "deprecation_date": null,
+          "note": null
+        },
+        "verification": {
+          "status": "needs_review",
+          "publishable": false,
+          "completeness_score": 77,
+          "confidence_score": 45,
+          "criteria": {
+            "cost_verified": true,
+            "website_verified": false,
+            "email_verified": false,
+            "phone_verified": false,
+            "hours_verified": false,
+            "location_verified": false,
+            "legal_basis_verified": false
+          },
+          "verified_at": null,
+          "review_reasons": [
+            "coordinates_are_reference_only_not_verified",
+            "corrupted_validity_period_quarantined",
+            "missing_official_website",
+            "missing_direct_contact",
+            "duplicate_candidate"
+          ],
+          "duplicate_of": "AO-SER-005",
+          "potential_overlap_with": []
+        },
+        "provenance": {
+          "source_name": "MAPTSS, INSS, IGT",
+          "source_file": "data/raw/services/employment.json",
+          "source_url": null,
+          "collection_method": "curated_raw_json_import",
+          "collected_at": "2026-02-15",
+          "last_updated_at": "2026-02-15",
+          "last_reviewed_raw": "2026-02-15",
+          "last_verified_at": null,
+          "validation_status": "quarantined",
+          "change_notes": [
+            "Lista provinces_served normalizada para nomenclatura canónica.",
+            "Período de validade desalinhado removido da publicação e movido para quarentena."
+          ]
+        },
+        "provider": {
+          "name": "Instituto Nacional de Segurança Social",
+          "acronym": "INSS",
+          "ministry": "MAPTSS",
+          "website": null,
+          "notes": null
+        },
+        "contacts": {
+          "phone": null,
+          "email": null,
+          "support_url": null,
+          "channel_name": "Balcão INSS",
+          "channel_type": "presencial"
+        },
+        "operating_hours": {
+          "raw": "Segunda a Sexta: 08:00 - 15:30",
+          "reliable": true,
+          "is_24h": false,
+          "timezone": "Africa/Luanda",
+          "schedule": [
+            {
+              "days": [
+                "MON",
+                "TUE",
+                "WED",
+                "THU",
+                "FRI"
+              ],
+              "opens": "08:00",
+              "closes": "15:30"
+            }
+          ]
+        },
+        "location": {
+          "country": "AO",
+          "coverage_scope": "national",
+          "provinces": [
+            "ALL"
+          ],
+          "province": null,
+          "municipality": null,
+          "district": null,
+          "address": null,
+          "coverage_notes": "Delegações do INSS em todas as províncias. Também disponível em alguns SIAC.",
+          "coordinates": {
+            "latitude": -8.835,
+            "longitude": 13.234,
+            "precision": "reference_only",
+            "verified": false,
+            "note": "INSS Sede, Luanda"
+          },
+          "service_centers_referenced": [
+            "INSS-SEDE-01"
+          ]
+        },
+        "availability": {
+          "online_available": false,
+          "online_mode": "none",
+          "online_urls": [],
+          "app_channels": [],
+          "notes": "Inscrição presencial nas delegações do INSS. A entidade empregadora é responsável pela inscrição."
+        },
+        "requirements": {
+          "eligibility": "Todos os trabalhadores por conta de outrem. A inscrição é obrigação da entidade empregadora nos 15 dias após início do contrato.",
+          "mandatory_documents": [
+            {
+              "name": "Bilhete de Identidade",
+              "format": "copy",
+              "note": "Do trabalhador."
+            },
+            {
+              "name": "Contrato de Trabalho",
+              "format": "copy",
+              "note": "Ou declaração da entidade empregadora."
+            },
+            {
+              "name": "Formulário de Inscrição INSS",
+              "format": "original",
+              "note": "Preenchido pela entidade empregadora."
+            },
+            {
+              "name": "NIF do trabalhador",
+              "format": "copy",
+              "note": null
+            }
+          ],
+          "optional_documents": []
+        },
+        "process": {
+          "steps": [
+            "1. Entidade empregadora preenche formulário de inscrição do trabalhador.",
+            "2. Entrega da documentação na delegação do INSS.",
+            "3. Registo no sistema e atribuição de número de beneficiário.",
+            "4. Emissão do cartão de beneficiário INSS."
+          ],
+          "checklist": [
+            "BI e NIF do trabalhador",
+            "Contrato de trabalho",
+            "Formulário de inscrição preenchido",
+            "Dados da entidade empregadora"
+          ]
+        },
+        "financials": {
+          "cost_kz": 0,
+          "currency": "Kz",
+          "payment_method": "Gratuito",
+          "cost_reference_year": 2026,
+          "urgency_details": null,
+          "notes": "Inscrição gratuita. As contribuições mensais são: 8% a cargo da entidade empregadora e 3% do trabalhador."
+        },
+        "performance": {
+          "average_wait_time_minutes": 45,
+          "processing_time_days": 15,
+          "success_rate_percent": 85,
+          "notes": "Cartão de beneficiário emitido em 10 a 15 dias úteis."
+        },
+        "legal_basis": {
+          "law_number": "Decreto Presidencial n.º 227/18",
+          "law_name": "Regulamento do Regime Jurídico da Protecção Social de Base",
+          "publication_date": "2018-09-27",
+          "article": "Art. 15.º a 22.º",
+          "url": "https://www.inss.gov.ao"
+        },
+        "validity_period": null,
+        "related_services": [
+          "AO-SER-005",
+          "AO-SER-TRB-001"
+        ]
+      }
+    },
+    {
+      "id": "AO-SER-HLT-003",
+      "domain": "health",
+      "name": "Certificado Digital COVID-19",
+      "category": "outdated",
+      "canonical_id": null,
+      "publishable": false,
+      "reason": "Serviço sinalizado na fonte original como possivelmente descontinuado pós-pandemia e com portal inoperacional.",
+      "preserved_record": {
+        "id": "AO-SER-HLT-003",
+        "external_id": "MINSA-COVID-DIGITAL",
+        "domain": "health",
+        "name": "Certificado Digital COVID-19",
+        "aliases": [
+          "certificado vacina covid"
+        ],
+        "description": "Emissão de comprovativo eletrónico de imunização contra o vírus SARS-CoV-2.",
+        "category": "Saúde",
+        "subcategory": "Saúde Digital",
+        "priority": "baixa",
+        "languages": [
+          "pt-AO"
+        ],
+        "activity_status": "deprecated",
+        "status_details": {
+          "suspended_until": null,
+          "deprecation_date": null,
+          "note": "Serviço pode estar descontinuado ou com disponibilidade reduzida pós-pandemia. Verificar junto ao MINSA."
+        },
+        "verification": {
+          "status": "needs_review",
+          "publishable": false,
+          "completeness_score": 77,
+          "confidence_score": 10,
+          "criteria": {
+            "cost_verified": false,
+            "website_verified": false,
+            "email_verified": false,
+            "phone_verified": false,
+            "hours_verified": false,
+            "location_verified": false,
+            "legal_basis_verified": false
+          },
+          "verified_at": null,
+          "review_reasons": [
+            "outdated_service_possibly_discontinued",
+            "missing_operating_hours",
+            "missing_gps_coordinates",
+            "cost_not_verified",
+            "website_not_verified",
+            "missing_direct_contact",
+            "never_editorially_reviewed"
+          ],
+          "duplicate_of": null,
+          "potential_overlap_with": []
+        },
+        "provenance": {
+          "source_name": "Ministério da Saúde (MINSA) e Rede SIAC",
+          "source_file": "data/raw/services/health.json",
+          "source_url": "https://www.minsa.gov.ao",
+          "collection_method": "curated_raw_json_import",
+          "collected_at": "2026-02-15",
+          "last_updated_at": "2026-02-15",
+          "last_reviewed_raw": null,
+          "last_verified_at": null,
+          "validation_status": "quarantined",
+          "change_notes": [
+            "Marcado como 'deprecated' e não publicável devido a nota de descontinuação pós-pandemia."
+          ]
+        },
+        "provider": {
+          "name": "Ministério da Saúde",
+          "acronym": null,
+          "ministry": null,
+          "website": "https://www.minsa.gov.ao",
+          "notes": "Portal vacina.gov.ao pode não estar operacional"
+        },
+        "contacts": {
+          "phone": null,
+          "email": null,
+          "support_url": null,
+          "channel_name": null,
+          "channel_type": "unknown"
+        },
+        "operating_hours": {
+          "raw": null,
+          "reliable": false,
+          "is_24h": false,
+          "timezone": "Africa/Luanda",
+          "schedule": []
+        },
+        "location": {
+          "country": "AO",
+          "coverage_scope": "national",
+          "provinces": [],
+          "province": null,
+          "municipality": null,
+          "district": null,
+          "address": null,
+          "coverage_notes": null,
+          "coordinates": null,
+          "service_centers_referenced": []
+        },
+        "availability": {
+          "online_available": true,
+          "online_mode": "total",
+          "online_urls": [
+            "https://www.vacina.gov.ao"
+          ],
+          "app_channels": [],
+          "notes": null
+        },
+        "requirements": {
+          "eligibility": null,
+          "mandatory_documents": [
+            {
+              "name": "Documento de Identificação",
+              "format": "reference",
+              "note": "O mesmo usado no registo da vacina."
+            }
+          ],
+          "optional_documents": []
+        },
+        "process": {
+          "steps": [
+            "1. Aceder ao portal vacina.gov.ao.",
+            "2. Inserir o número do documento.",
+            "3. Validar código SMS.",
+            "4. Descarregar PDF."
+          ],
+          "checklist": [
+            "Número do BI"
+          ]
+        },
+        "financials": {
+          "cost_kz": 0,
+          "currency": "Kz",
+          "payment_method": "Gratuito",
+          "cost_reference_year": null,
+          "urgency_details": null,
+          "notes": "Serviço Gratuito."
+        },
+        "performance": {
+          "average_wait_time_minutes": null,
+          "processing_time_days": 0,
+          "success_rate_percent": null,
+          "notes": "Imediato."
+        },
+        "legal_basis": {
+          "law_number": "Decreto Presidencial n.º 142/20",
+          "law_name": "Medidas de Prevenção e Controlo da COVID-19",
+          "publication_date": "2020-05-25",
+          "article": "Art. 3.º",
+          "url": "https://www.minsa.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": 1,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Validade variável conforme regulamentação vigente. Serviço pode estar descontinuado."
+        },
+        "related_services": [
+          "AO-SER-001",
+          "AO-SER-HLT-002"
+        ]
+      }
+    },
+    {
+      "id": "AO-SER-MIG-011",
+      "domain": "migration",
+      "name": "Certificado de Registo Consular",
+      "category": "duplicate",
+      "canonical_id": "AO-SER-020",
+      "publishable": false,
+      "reason": "Duplicado semântico de AO-SER-020 (Inscrição Consular / MIREX), com taxas divergentes (15.000 Kz vs 12.000 Kz) e base legal/validade corrompidas da Lei da Nacionalidade.",
+      "preserved_record": {
+        "id": "AO-SER-MIG-011",
+        "external_id": "MIREX-REGISTO-CONSULAR-2026",
+        "domain": "migration",
+        "name": "Certificado de Registo Consular",
+        "aliases": [
+          "registo consular",
+          "inscrição consular",
+          "matrícula consular",
+          "registo na embaixada"
+        ],
+        "description": "Inscrição de cidadão angolano no consulado/embaixada do país onde reside, para efeitos de protecção e assistência consular. Regulamentado pelo Decreto n.º 36/00.",
+        "category": "Migração e Fronteiras",
+        "subcategory": "Serviços Migratórios",
+        "priority": "media",
+        "languages": [
+          "pt-AO"
+        ],
+        "activity_status": "active",
+        "status_details": {
+          "suspended_until": null,
+          "deprecation_date": null,
+          "note": null
+        },
+        "verification": {
+          "status": "needs_review",
+          "publishable": false,
+          "completeness_score": 62,
+          "confidence_score": 0,
+          "criteria": {
+            "cost_verified": false,
+            "website_verified": false,
+            "email_verified": false,
+            "phone_verified": false,
+            "hours_verified": false,
+            "location_verified": false,
+            "legal_basis_verified": false
+          },
+          "verified_at": null,
+          "review_reasons": [
+            "operating_hours_unstructured_or_ambiguous",
+            "coordinates_are_reference_only_not_verified",
+            "corrupted_legal_basis_quarantined",
+            "corrupted_validity_period_quarantined",
+            "cost_not_verified",
+            "missing_official_website",
+            "missing_direct_contact",
+            "duplicate_candidate"
+          ],
+          "duplicate_of": "AO-SER-020",
+          "potential_overlap_with": []
+        },
+        "provenance": {
+          "source_name": "SME - Serviço de Migração e Estrangeiros",
+          "source_file": "data/raw/services/migration.json",
+          "source_url": null,
+          "collection_method": "curated_raw_json_import",
+          "collected_at": "2026-02-15",
+          "last_updated_at": "2026-02-15",
+          "last_reviewed_raw": "2026-02-15",
+          "last_verified_at": null,
+          "validation_status": "quarantined",
+          "change_notes": [
+            "Prioridade normalizada de 'Média' para 'media'.",
+            "Base legal desalinhada removida da publicação e movida para quarentena.",
+            "Período de validade desalinhado removido da publicação e movido para quarentena."
+          ]
+        },
+        "provider": {
+          "name": "Ministério das Relações Exteriores",
+          "acronym": "MIREX",
+          "ministry": "MIREX",
+          "website": null,
+          "notes": null
+        },
+        "contacts": {
+          "phone": null,
+          "email": null,
+          "support_url": null,
+          "channel_name": "Embaixada/Consulado",
+          "channel_type": "presencial"
+        },
+        "operating_hours": {
+          "raw": "Conforme horário do consulado/embaixada",
+          "reliable": false,
+          "is_24h": false,
+          "timezone": "Africa/Luanda",
+          "schedule": []
+        },
+        "location": {
+          "country": "AO",
+          "coverage_scope": "international",
+          "provinces": [],
+          "province": null,
+          "municipality": null,
+          "district": null,
+          "address": null,
+          "coverage_notes": "Embaixadas e consulados de Angola no estrangeiro.",
+          "coordinates": {
+            "latitude": -8.8147,
+            "longitude": 13.2302,
+            "precision": "reference_only",
+            "verified": false,
+            "note": "MIREX Sede, Luanda (referência central)"
+          },
+          "service_centers_referenced": []
+        },
+        "availability": {
+          "online_available": false,
+          "online_mode": "none",
+          "online_urls": [],
+          "app_channels": [],
+          "notes": "Registo presencial na embaixada ou consulado angolano do país de residência."
+        },
+        "requirements": {
+          "eligibility": "Cidadãos angolanos residentes no estrangeiro. Recomendado para acesso a serviços consulares e assistência.",
+          "mandatory_documents": [
+            {
+              "name": "Passaporte angolano",
+              "format": "original",
+              "note": "Válido."
+            },
+            {
+              "name": "Bilhete de Identidade",
+              "format": "copy",
+              "note": null
+            },
+            {
+              "name": "Comprovativo de residência no estrangeiro",
+              "format": "original",
+              "note": "Autorização de residência ou contrato de arrendamento."
+            },
+            {
+              "name": "Fotografias tipo passe",
+              "format": "physical",
+              "note": "2 unidades."
+            }
+          ],
+          "optional_documents": [
+            {
+              "name": "Certidão de nascimento",
+              "format": "copy",
+              "note": "Para registo de filhos nascidos no estrangeiro."
+            }
+          ]
+        },
+        "process": {
+          "steps": [
+            "1. Dirigir-se à embaixada ou consulado angolano.",
+            "2. Preencher ficha de inscrição consular.",
+            "3. Entregar documentação e fotografias.",
+            "4. Pagamento da taxa consular.",
+            "5. Emissão do certificado de registo consular."
+          ],
+          "checklist": [
+            "Passaporte angolano válido",
+            "BI (cópia)",
+            "Prova de residência no estrangeiro",
+            "Fotografias"
+          ]
+        },
+        "financials": {
+          "cost_kz": 15000,
+          "currency": "Kz",
+          "payment_method": "Pagamento consular (moeda local ou USD)",
+          "cost_reference_year": 2026,
+          "urgency_details": null,
+          "notes": "Equivalente a ~50-60 USD. Valor pode variar conforme o consulado."
+        },
+        "performance": {
+          "average_wait_time_minutes": 30,
+          "processing_time_days": 5,
+          "success_rate_percent": 90,
+          "notes": "Emissão em 3 a 5 dias úteis na maioria dos consulados."
+        },
+        "legal_basis": null,
+        "validity_period": null,
+        "related_services": [
+          "AO-SER-001",
+          "AO-SER-015",
+          "AO-SER-016"
+        ]
+      }
+    }
+  ],
+  "field_quarantines": [
+    {
+      "service_id": "AO-SER-TRB-003",
+      "domain": "employment",
+      "service_name": "Inscrição no INSS (Primeiro Emprego)",
+      "field": "validity_period",
+      "reason": "Validade refere 'Benefício por período determinado (até 12 meses máx.)' (copiado de subsídio de desemprego).",
+      "quarantined_value": {
+        "duration_years": 0,
+        "renewable": false,
+        "renewal_advance_months": null,
+        "notes": "Benefício por período determinado (até 12 meses máx.)."
+      }
+    },
+    {
+      "service_id": "AO-SER-TRB-005",
+      "domain": "employment",
+      "service_name": "Declaração de Situação Contributiva",
+      "field": "validity_period",
+      "reason": "Validade refere 'Inscrição permanente. Número de segurado vitalício' para uma declaração pontual de situação contributiva.",
+      "quarantined_value": {
+        "duration_years": null,
+        "renewable": false,
+        "renewal_advance_months": null,
+        "notes": "Inscrição permanente. Número de segurado vitalício."
+      }
+    },
+    {
+      "service_id": "AO-SER-TRB-006",
+      "domain": "employment",
+      "service_name": "Subsídio de Desemprego",
+      "field": "legal_basis",
+      "reason": "Base legal refere 'Sistema Nacional de Qualificações (Decreto Presidencial 6/16)' em vez de proteção no desemprego.",
+      "quarantined_value": {
+        "law_number": "Decreto Presidencial n.º 6/16",
+        "law_name": "Sistema Nacional de Qualificações",
+        "publication_date": "2016-01-08",
+        "article": "Art. 8.º a 15.º",
+        "url": "https://www.governo.gov.ao"
+      }
+    },
+    {
+      "service_id": "AO-SER-TRB-006",
+      "domain": "employment",
+      "service_name": "Subsídio de Desemprego",
+      "field": "validity_period",
+      "reason": "Validade refere 'Certificado válido 5 anos. Pode exigir reciclagem' (copiado de certificação profissional).",
+      "quarantined_value": {
+        "duration_years": 5,
+        "renewable": true,
+        "renewal_advance_months": 3,
+        "notes": "Certificado válido 5 anos. Pode exigir reciclagem."
+      }
+    },
+    {
+      "service_id": "AO-SER-TRB-007",
+      "domain": "employment",
+      "service_name": "Subsídio de Maternidade / Paternidade",
+      "field": "legal_basis",
+      "reason": "Base legal refere 'Lei Sindical (Lei 21-C/92)' em vez de subsídio de maternidade/paternidade.",
+      "quarantined_value": {
+        "law_number": "Lei n.º 21-C/92",
+        "law_name": "Lei Sindical",
+        "publication_date": "1992-08-28",
+        "article": "Art. 5.º a 18.º",
+        "url": "https://www.governo.gov.ao"
+      }
+    },
+    {
+      "service_id": "AO-SER-TRB-007",
+      "domain": "employment",
+      "service_name": "Subsídio de Maternidade / Paternidade",
+      "field": "validity_period",
+      "reason": "Validade refere 'Registo permanente enquanto sindicato activo' (copiado de registo sindical).",
+      "quarantined_value": {
+        "duration_years": null,
+        "renewable": false,
+        "renewal_advance_months": null,
+        "notes": "Registo permanente enquanto sindicato activo."
+      }
+    },
+    {
+      "service_id": "AO-SER-TRB-008",
+      "domain": "employment",
+      "service_name": "Licença de Actividade Comercial Ambulante",
+      "field": "legal_basis",
+      "reason": "Base legal cita genericamente 'Lei Geral do Trabalho Art. 264 a 280' para licenciamento comercial municipal.",
+      "quarantined_value": {
+        "law_number": "Lei n.º 7/15",
+        "law_name": "Lei Geral do Trabalho",
+        "publication_date": "2015-06-15",
+        "article": "Art. 264.º a 280.º",
+        "url": "https://www.governo.gov.ao"
+      }
+    },
+    {
+      "service_id": "AO-SER-TRB-008",
+      "domain": "employment",
+      "service_name": "Licença de Actividade Comercial Ambulante",
+      "field": "validity_period",
+      "reason": "Validade refere 'Vigência conforme acordo colectivo' (copiado de acordo colectivo).",
+      "quarantined_value": {
+        "duration_years": 2,
+        "renewable": true,
+        "renewal_advance_months": 3,
+        "notes": "Vigência conforme acordo colectivo (geralmente 2 anos)."
+      }
+    },
+    {
+      "service_id": "AO-SER-TRB-009",
+      "domain": "employment",
+      "service_name": "Certificação de Competências Profissionais",
+      "field": "legal_basis",
+      "reason": "Base legal cita 'Lei Geral do Trabalho Art. 281 a 295' (conflitos laborais) para certificação INEFOP.",
+      "quarantined_value": {
+        "law_number": "Lei n.º 7/15",
+        "law_name": "Lei Geral do Trabalho",
+        "publication_date": "2015-06-15",
+        "article": "Art. 281.º a 295.º",
+        "url": "https://www.governo.gov.ao"
+      }
+    },
+    {
+      "service_id": "AO-SER-TRB-009",
+      "domain": "employment",
+      "service_name": "Certificação de Competências Profissionais",
+      "field": "validity_period",
+      "reason": "Validade refere 'Processo pontual até resolução do conflito' (copiado de mediação laboral).",
+      "quarantined_value": {
+        "duration_years": 0,
+        "renewable": false,
+        "renewal_advance_months": null,
+        "notes": "Processo pontual até resolução do conflito."
+      }
+    },
+    {
+      "service_id": "AO-SER-TRB-010",
+      "domain": "employment",
+      "service_name": "Registo de Entidades Empregadoras",
+      "field": "legal_basis",
+      "reason": "Base legal refere 'Licenciamento de Agências de Emprego (Decreto Presidencial 52/13)' em vez de registo de empregador no INSS.",
+      "quarantined_value": {
+        "law_number": "Decreto Presidencial n.º 52/13",
+        "law_name": "Regulamento de Licenciamento de Agências de Emprego",
+        "publication_date": "2013-06-06",
+        "article": "Art. 1.º a 12.º",
+        "url": "https://www.governo.gov.ao"
+      }
+    },
+    {
+      "service_id": "AO-SER-TRB-010",
+      "domain": "employment",
+      "service_name": "Registo de Entidades Empregadoras",
+      "field": "validity_period",
+      "reason": "Validade refere 'Licença válida 5 anos, renovável' (copiado de agência de emprego).",
+      "quarantined_value": {
+        "duration_years": 5,
+        "renewable": true,
+        "renewal_advance_months": 3,
+        "notes": "Licença válida 5 anos, renovável."
+      }
+    },
+    {
+      "service_id": "AO-SER-TRB-011",
+      "domain": "employment",
+      "service_name": "Inquérito Laboral / Denúncia de Violação Laboral",
+      "field": "legal_basis",
+      "reason": "Base legal refere 'Regulamento de Estágios Profissionais (Decreto Presidencial 106/14)' em vez de inspeção/denúncia laboral.",
+      "quarantined_value": {
+        "law_number": "Decreto Presidencial n.º 106/14",
+        "law_name": "Regulamento de Estágios Profissionais",
+        "publication_date": "2014-05-22",
+        "article": "Art. 1.º a 18.º",
+        "url": "https://www.inefop.gov.ao"
+      }
+    },
+    {
+      "service_id": "AO-SER-TRB-011",
+      "domain": "employment",
+      "service_name": "Inquérito Laboral / Denúncia de Violação Laboral",
+      "field": "validity_period",
+      "reason": "Validade refere 'Estágio de 6 a 12 meses, não renovável' (copiado de estágios profissionais).",
+      "quarantined_value": {
+        "duration_years": 1,
+        "renewable": false,
+        "renewal_advance_months": null,
+        "notes": "Estágio de 6 a 12 meses, não renovável."
+      }
+    },
+    {
+      "service_id": "AO-SER-HAB-004",
+      "domain": "housing",
+      "service_name": "Certidão de Teor / Matrícula Predial",
+      "field": "legal_basis",
+      "reason": "Base legal refere 'Regulamento de Licenciamento de Obras (DP 59/07)' em vez de Certidão de Teor/Registo Predial.",
+      "quarantined_value": {
+        "law_number": "Decreto Presidencial n.º 59/07",
+        "law_name": "Regulamento de Licenciamento de Obras",
+        "publication_date": "2007-07-13",
+        "article": "Art. 25.º a 30.º",
+        "url": "https://www.governo.gov.ao"
+      }
+    },
+    {
+      "service_id": "AO-SER-HAB-004",
+      "domain": "housing",
+      "service_name": "Certidão de Teor / Matrícula Predial",
+      "field": "validity_period",
+      "reason": "Validade refere 'Licença permanente para o imóvel' (copiado de habitabilidade).",
+      "quarantined_value": {
+        "duration_years": null,
+        "renewable": false,
+        "renewal_advance_months": null,
+        "notes": "Licença permanente para o imóvel."
+      }
+    },
+    {
+      "service_id": "AO-SER-HAB-005",
+      "domain": "housing",
+      "service_name": "Licença de Habitabilidade / Utilização",
+      "field": "legal_basis",
+      "reason": "Base legal refere 'Código do Registo Predial' em vez de licença municipal de habitabilidade/obras.",
+      "quarantined_value": {
+        "law_number": "Código do Registo Predial",
+        "law_name": "Código do Registo Predial",
+        "publication_date": "2015-03-18",
+        "article": "Art. 60.º a 75.º",
+        "url": "https://www.governo.gov.ao"
+      }
+    },
+    {
+      "service_id": "AO-SER-HAB-005",
+      "domain": "housing",
+      "service_name": "Licença de Habitabilidade / Utilização",
+      "field": "validity_period",
+      "reason": "Validade refere 'Certidão válida 6 meses para efeitos legais' (copiado de certidão de teor).",
+      "quarantined_value": {
+        "duration_years": 0,
+        "renewable": false,
+        "renewal_advance_months": null,
+        "notes": "Certidão válida 6 meses para efeitos legais."
+      }
+    },
+    {
+      "service_id": "AO-SER-HAB-006",
+      "domain": "housing",
+      "service_name": "Atestado de Residência",
+      "field": "legal_basis",
+      "reason": "Base legal refere 'Código do Notariado' em vez de Atestado de Residência administrativo.",
+      "quarantined_value": {
+        "law_number": "Código do Notariado",
+        "law_name": "Código do Notariado de Angola",
+        "publication_date": "2015-11-23",
+        "article": "Art. 80.º a 100.º",
+        "url": "https://www.governo.gov.ao"
+      }
+    },
+    {
+      "service_id": "AO-SER-HAB-006",
+      "domain": "housing",
+      "service_name": "Atestado de Residência",
+      "field": "validity_period",
+      "reason": "Validade refere 'Escritura permanente. Documento original guardado no cartório' (copiado de escritura pública).",
+      "quarantined_value": {
+        "duration_years": null,
+        "renewable": false,
+        "renewal_advance_months": null,
+        "notes": "Escritura permanente. Documento original guardado no cartório."
+      }
+    },
+    {
+      "service_id": "AO-SER-HAB-007",
+      "domain": "housing",
+      "service_name": "Arrendamento Social / Habitação IMOGESTIN",
+      "field": "validity_period",
+      "reason": "Validade refere 'Relatório de avaliação válido por 1 ano' (copiado de avaliação patrimonial).",
+      "quarantined_value": {
+        "duration_years": 1,
+        "renewable": false,
+        "renewal_advance_months": null,
+        "notes": "Relatório de avaliação válido por 1 ano."
+      }
+    },
+    {
+      "service_id": "AO-SER-HAB-008",
+      "domain": "housing",
+      "service_name": "Pedido de Terreno Urbano",
+      "field": "legal_basis",
+      "reason": "Base legal refere 'Regulamento do Programa de Habitação Social (DP 236/11)' quando o propósito cita Lei de Terras 9/04 e Decreto 58/07.",
+      "quarantined_value": {
+        "law_number": "Decreto Presidencial n.º 236/11",
+        "law_name": "Regulamento do Programa de Habitação Social",
+        "publication_date": "2011-09-05",
+        "article": "Art. 1.º a 15.º",
+        "url": "https://www.governo.gov.ao"
+      }
+    },
+    {
+      "service_id": "AO-SER-HAB-008",
+      "domain": "housing",
+      "service_name": "Pedido de Terreno Urbano",
+      "field": "validity_period",
+      "reason": "Validade refere 'Atribuição permanente conforme programa' (copiado de programa habitacional).",
+      "quarantined_value": {
+        "duration_years": null,
+        "renewable": false,
+        "renewal_advance_months": null,
+        "notes": "Atribuição permanente conforme programa."
+      }
+    },
+    {
+      "service_id": "AO-SER-HAB-009",
+      "domain": "housing",
+      "service_name": "Regularização Fundiária (Reconversão Urbana)",
+      "field": "legal_basis",
+      "reason": "Base legal refere 'Regulamento de Licenciamento de Obras Art. 35-40' para regularização fundiária.",
+      "quarantined_value": {
+        "law_number": "Decreto Presidencial n.º 59/07",
+        "law_name": "Regulamento de Licenciamento de Obras",
+        "publication_date": "2007-07-13",
+        "article": "Art. 35.º a 40.º",
+        "url": "https://www.governo.gov.ao"
+      }
+    },
+    {
+      "service_id": "AO-SER-HAB-009",
+      "domain": "housing",
+      "service_name": "Regularização Fundiária (Reconversão Urbana)",
+      "field": "validity_period",
+      "reason": "Validade refere 'Licença válida 1 ano. Caduca se demolição não iniciar' (copiado de licença de demolição).",
+      "quarantined_value": {
+        "duration_years": 1,
+        "renewable": true,
+        "renewal_advance_months": 1,
+        "notes": "Licença válida 1 ano. Caduca se demolição não iniciar."
+      }
+    },
+    {
+      "service_id": "AO-SER-HAB-010",
+      "domain": "housing",
+      "service_name": "Certidão de Não Oneração do Imóvel",
+      "field": "legal_basis",
+      "reason": "Base legal refere 'Regulamento de Licenciamento de Obras Art. 28-33' para certidão predial de não oneração.",
+      "quarantined_value": {
+        "law_number": "Decreto Presidencial n.º 59/07",
+        "law_name": "Regulamento de Licenciamento de Obras",
+        "publication_date": "2007-07-13",
+        "article": "Art. 28.º a 33.º",
+        "url": "https://www.governo.gov.ao"
+      }
+    },
+    {
+      "service_id": "AO-SER-HAB-010",
+      "domain": "housing",
+      "service_name": "Certidão de Não Oneração do Imóvel",
+      "field": "validity_period",
+      "reason": "Validade refere 'Relatório pontual. Validade definida caso a caso' (copiado de vistoria técnica).",
+      "quarantined_value": {
+        "duration_years": 0,
+        "renewable": false,
+        "renewal_advance_months": null,
+        "notes": "Relatório pontual. Validade definida caso a caso."
+      }
+    },
+    {
+      "service_id": "AO-SER-MIG-005",
+      "domain": "migration",
+      "service_name": "Visto de Estudo",
+      "field": "legal_basis",
+      "reason": "Artigo da base legal refere 'Art. 63 (Autorização de Saída)' em vez de Visto de Estudo (Art. 24).",
+      "quarantined_value": {
+        "law_number": "Lei n.º 2/07",
+        "law_name": "Regime Jurídico dos Estrangeiros",
+        "publication_date": "2007-08-31",
+        "article": "Art. 63.º (Autorização de Saída)",
+        "url": "https://www.sme.gov.ao"
+      }
+    },
+    {
+      "service_id": "AO-SER-MIG-005",
+      "domain": "migration",
+      "service_name": "Visto de Estudo",
+      "field": "validity_period",
+      "reason": "Validade refere 'Autorização pontual para cada saída' (copiado de autorização de saída).",
+      "quarantined_value": {
+        "duration_years": 0,
+        "renewable": false,
+        "renewal_advance_months": null,
+        "notes": "Autorização pontual para cada saída."
+      }
+    },
+    {
+      "service_id": "AO-SER-MIG-006",
+      "domain": "migration",
+      "service_name": "Visto de Negócios",
+      "field": "legal_basis",
+      "reason": "Base legal refere 'Regulamento Consular (Decreto 40/12)' em vez de Visto de Negócios.",
+      "quarantined_value": {
+        "law_number": "Decreto n.º 40/12",
+        "law_name": "Regulamento Consular",
+        "publication_date": "2012-09-10",
+        "article": "Art. 3.º a 12.º",
+        "url": "https://www.mirex.gov.ao"
+      }
+    },
+    {
+      "service_id": "AO-SER-MIG-006",
+      "domain": "migration",
+      "service_name": "Visto de Negócios",
+      "field": "validity_period",
+      "reason": "Validade refere 'Cartão consular válido 2 anos' (copiado de registo consular).",
+      "quarantined_value": {
+        "duration_years": 2,
+        "renewable": true,
+        "renewal_advance_months": 1,
+        "notes": "Cartão consular válido 2 anos."
+      }
+    },
+    {
+      "service_id": "AO-SER-MIG-007",
+      "domain": "migration",
+      "service_name": "Visto de Tratamento Médico",
+      "field": "legal_basis",
+      "reason": "Base legal refere 'Lei do Direito de Asilo e Estatuto do Refugiado (Lei 10/15)' em vez de Visto de Tratamento Médico.",
+      "quarantined_value": {
+        "law_number": "Lei n.º 10/15 (Direito de Asilo)",
+        "law_name": "Lei do Direito de Asilo e do Estatuto do Refugiado",
+        "publication_date": "2015-06-17",
+        "article": "Art. 1.º a 25.º",
+        "url": "https://www.governo.gov.ao"
+      }
+    },
+    {
+      "service_id": "AO-SER-MIG-007",
+      "domain": "migration",
+      "service_name": "Visto de Tratamento Médico",
+      "field": "validity_period",
+      "reason": "Validade refere 'Estatuto de refugiado revisto a cada 5 anos' (copiado de pedido de asilo).",
+      "quarantined_value": {
+        "duration_years": 5,
+        "renewable": true,
+        "renewal_advance_months": 3,
+        "notes": "Estatuto de refugiado revisto a cada 5 anos."
+      }
+    },
+    {
+      "service_id": "AO-SER-MIG-009",
+      "domain": "migration",
+      "service_name": "Pedido de Naturalização",
+      "field": "legal_basis",
+      "reason": "Base legal refere 'Visto de Estudo (Art. 26)' em vez da Lei da Nacionalidade (Lei 1/05).",
+      "quarantined_value": {
+        "law_number": "Lei n.º 2/07 e Decreto n.º 108/11",
+        "law_name": "Regime Jurídico dos Estrangeiros",
+        "publication_date": "2007-08-31",
+        "article": "Art. 26.º (Visto de Estudo)",
+        "url": "https://www.sme.gov.ao"
+      }
+    },
+    {
+      "service_id": "AO-SER-MIG-009",
+      "domain": "migration",
+      "service_name": "Pedido de Naturalização",
+      "field": "validity_period",
+      "reason": "Validade refere 'Validade conforme duração do curso (renova anualmente)' (copiado de visto de estudo).",
+      "quarantined_value": {
+        "duration_years": 1,
+        "renewable": true,
+        "renewal_advance_months": 1,
+        "notes": "Validade conforme duração do curso (renova anualmente)."
+      }
+    },
+    {
+      "service_id": "AO-SER-MIG-010",
+      "domain": "migration",
+      "service_name": "Declaração de Entrada e Saída",
+      "field": "legal_basis",
+      "reason": "Base legal refere 'Art. 27 (Visto de Negócios)' em vez de controlo fronteiriço/declaração de entrada e saída.",
+      "quarantined_value": {
+        "law_number": "Lei n.º 2/07 e Decreto n.º 108/11",
+        "law_name": "Regime Jurídico dos Estrangeiros",
+        "publication_date": "2007-08-31",
+        "article": "Art. 27.º (Visto de Negócios)",
+        "url": "https://www.sme.gov.ao"
+      }
+    },
+    {
+      "service_id": "AO-SER-MIG-010",
+      "domain": "migration",
+      "service_name": "Declaração de Entrada e Saída",
+      "field": "validity_period",
+      "reason": "Validade refere 'Visto de entrada múltipla válido 90 dias' (copiado de visto de negócios).",
+      "quarantined_value": {
+        "duration_years": 0,
+        "renewable": false,
+        "renewal_advance_months": null,
+        "notes": "Visto de entrada múltipla válido 90 dias."
+      }
+    },
+    {
+      "service_id": "AO-SER-MIG-011",
+      "domain": "migration",
+      "service_name": "Certificado de Registo Consular",
+      "field": "legal_basis",
+      "reason": "Base legal refere 'Lei da Nacionalidade (Naturalização)' em vez de Registo Consular.",
+      "quarantined_value": {
+        "law_number": "Lei da Nacionalidade (Lei n.º 1/05)",
+        "law_name": "Lei da Nacionalidade",
+        "publication_date": "2005-07-01",
+        "article": "Art. 8.º a 15.º (Naturalização)",
+        "url": "https://www.governo.gov.ao"
+      }
+    },
+    {
+      "service_id": "AO-SER-MIG-011",
+      "domain": "migration",
+      "service_name": "Certificado de Registo Consular",
+      "field": "validity_period",
+      "reason": "Validade refere 'Nacionalidade é permanente e irrevogável após naturalização' (copiado de naturalização).",
+      "quarantined_value": {
+        "duration_years": null,
+        "renewable": false,
+        "renewal_advance_months": null,
+        "notes": "Nacionalidade é permanente e irrevogável após naturalização."
+      }
+    },
+    {
+      "service_id": "AO-SER-MIG-012",
+      "domain": "migration",
+      "service_name": "Visto de Investidor (AIPEX)",
+      "field": "legal_basis",
+      "reason": "Base legal refere 'Lei do Direito de Asilo (Documentos de Viagem para Refugiados)' em vez de Visto de Investidor / Lei 10/18.",
+      "quarantined_value": {
+        "law_number": "Lei n.º 10/15 (Direito de Asilo)",
+        "law_name": "Lei do Direito de Asilo e do Estatuto do Refugiado",
+        "publication_date": "2015-06-17",
+        "article": "Art. 30.º a 38.º (Documentos de Viagem)",
+        "url": "https://www.governo.gov.ao"
+      }
+    },
+    {
+      "service_id": "AO-SER-MIG-012",
+      "domain": "migration",
+      "service_name": "Visto de Investidor (AIPEX)",
+      "field": "validity_period",
+      "reason": "Validade refere 'Documento de viagem para refugiados válido 2 anos' (copiado de documento de viagem para refugiados).",
+      "quarantined_value": {
+        "duration_years": 2,
+        "renewable": true,
+        "renewal_advance_months": 2,
+        "notes": "Documento de viagem para refugiados válido 2 anos."
+      }
+    }
+  ],
+  "overlap_candidates": [
+    {
+      "services": [
+        "AO-SER-TRB-002",
+        "AO-SER-MIG-002"
+      ],
+      "reason": "Autorização de Trabalho (MAPTSS/SME) e Visto de Trabalho (SME) partilham o mesmo custo estimado (150.000 Kz) e entidade (SME), exigindo clarificação editorial da fronteira do fluxo."
+    }
+  ]
+}
