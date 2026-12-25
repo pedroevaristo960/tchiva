@@ -1,0 +1,90 @@
+{
+  "name": "Tchiva Services Data Catalog",
+  "version": "1.0.0",
+  "source_dataset_version": "3.3.0",
+  "generated_at": "2026-12-24T08:32:48.503Z",
+  "total_services": 72,
+  "publishable_services": 69,
+  "domains": [
+    {
+      "id": "education",
+      "file": "services/education.json",
+      "total": 6,
+      "publishable": 6,
+      "non_publishable": 0,
+      "pending_validation": 2,
+      "needs_review": 4,
+      "verified": 0
+    },
+    {
+      "id": "employment",
+      "file": "services/employment.json",
+      "total": 11,
+      "publishable": 10,
+      "non_publishable": 1,
+      "pending_validation": 0,
+      "needs_review": 11,
+      "verified": 0
+    },
+    {
+      "id": "finance",
+      "file": "services/finance.json",
+      "total": 8,
+      "publishable": 8,
+      "non_publishable": 0,
+      "pending_validation": 1,
+      "needs_review": 7,
+      "verified": 0
+    },
+    {
+      "id": "health",
+      "file": "services/health.json",
+      "total": 8,
+      "publishable": 7,
+      "non_publishable": 1,
+      "pending_validation": 0,
+      "needs_review": 8,
+      "verified": 0
+    },
+    {
+      "id": "housing",
+      "file": "services/housing.json",
+      "total": 10,
+      "publishable": 10,
+      "non_publishable": 0,
+      "pending_validation": 0,
+      "needs_review": 10,
+      "verified": 0
+    },
+    {
+      "id": "identity",
+      "file": "services/identity.json",
+      "total": 9,
+      "publishable": 9,
+      "non_publishable": 0,
+      "pending_validation": 2,
+      "needs_review": 7,
+      "verified": 0
+    },
+    {
+      "id": "migration",
+      "file": "services/migration.json",
+      "total": 12,
+      "publishable": 11,
+      "non_publishable": 1,
+      "pending_validation": 0,
+      "needs_review": 12,
+      "verified": 0
+    },
+    {
+      "id": "transport",
+      "file": "services/transport.json",
+      "total": 8,
+      "publishable": 8,
+      "non_publishable": 0,
+      "pending_validation": 0,
+      "needs_review": 8,
+      "verified": 0
+    }
+  ]
+}
