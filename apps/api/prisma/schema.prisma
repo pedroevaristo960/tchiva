@@ -1,0 +1,97 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+enum Plan {
+  FREE
+  PRO
+  PREMIUM
+  ADMIN
+}
+
+enum AppStatus {
+  ACTIVE
+  SUSPENDED
+  REVOKED
+}
+
+enum ApiKeyStatus {
+  ACTIVE
+  REVOKED
+}
+
+model User {
+  id        String   @id @default(uuid())
+  name      String
+  email     String   @unique
+  password  String
+  plan      Plan     @default(FREE)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  apps App[]
+}
+
+model App {
+  id               String    @id @default(uuid())
+  name             String
+  clientId         String    @unique
+  clientSecretHash String
+  scopes           String[]
+  status           AppStatus @default(ACTIVE)
+  plan             Plan      @default(FREE)
+  userId           String
+  createdAt        DateTime  @default(now())
+  updatedAt        DateTime  @updatedAt
+
+  user      User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  apiKeys   ApiKey[]
+  usageLogs UsageLog[]
+
+  @@index([userId])
+}
+
+model ApiKey {
+  id        String       @id @default(uuid())
+  keyHash   String       @unique
+  keyPrefix String
+  status    ApiKeyStatus @default(ACTIVE)
+  appId     String
+  createdAt DateTime     @default(now())
+  revokedAt DateTime?
+
+  app App @relation(fields: [appId], references: [id], onDelete: Cascade)
+
+  @@index([appId])
+}
+
+model PlanPolicy {
+  id                String   @id @default(uuid())
+  plan              Plan     @unique
+  requestsPerMinute Int
+  scopes            String[]
+  isActive          Boolean  @default(true)
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+}
+
+model UsageLog {
+  id         String   @id @default(uuid())
+  appId      String
+  endpoint   String
+  method     String
+  statusCode Int
+  ipAddress  String?
+  createdAt  DateTime @default(now())
+
+  app App @relation(fields: [appId], references: [id], onDelete: Cascade)
+
+  @@index([appId, createdAt])
+  @@index([endpoint])
+}
