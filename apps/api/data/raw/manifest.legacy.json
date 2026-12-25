@@ -1,0 +1,158 @@
+{
+  "api_manifest": {
+    "name": "Angola Public Services API",
+    "short_name": "Tchiva API",
+    "version": "3.3.0",
+    "description": "API de registo de serviços públicos angolanos - Rede SIAC e Portais Governamentais",
+    "author": "Governo da República de Angola",
+    "license": "Proprietary",
+    "last_updated": "2026-02-15",
+    "status": "active",
+    "modules": [
+      {
+        "id": "identity",
+        "name": "Identificação Civil e Notariado",
+        "file": "services/identity.json",
+        "services_count": 9,
+        "last_updated": "2026-02-15",
+        "status": "active"
+      },
+      {
+        "id": "finance",
+        "name": "Serviços Bancários e Fiscais",
+        "file": "services/finance.json",
+        "services_count": 8,
+        "last_updated": "2026-02-15",
+        "status": "active"
+      },
+      {
+        "id": "health",
+        "name": "Saúde Pública",
+        "file": "services/health.json",
+        "services_count": 8,
+        "last_updated": "2026-02-15",
+        "status": "active"
+      },
+      {
+        "id": "education",
+        "name": "Educação",
+        "file": "services/education.json",
+        "services_count": 6,
+        "last_updated": "2026-02-15",
+        "status": "active"
+      },
+      {
+        "id": "transport",
+        "name": "Transportes e Segurança Rodoviária",
+        "file": "services/transport.json",
+        "services_count": 8,
+        "last_updated": "2026-02-15",
+        "status": "active"
+      },
+      {
+        "id": "housing",
+        "name": "Habitação e Propriedade",
+        "file": "services/housing.json",
+        "services_count": 10,
+        "last_updated": "2026-02-15",
+        "status": "active"
+      },
+      {
+        "id": "employment",
+        "name": "Trabalho e Emprego",
+        "file": "services/employment.json",
+        "services_count": 11,
+        "last_updated": "2026-02-15",
+        "status": "active"
+      },
+      {
+        "id": "migration",
+        "name": "Migração e Fronteiras",
+        "file": "services/migration.json",
+        "services_count": 12,
+        "last_updated": "2026-02-15",
+        "status": "active"
+      }
+    ],
+    "endpoints": {
+      "base_url": "https://api.siac.gov.ao/v3",
+      "services": "/services",
+      "services_by_module": "/services/{module_id}",
+      "service_detail": "/services/{service_id}",
+      "centers": "/centers",
+      "center_detail": "/centers/{center_id}",
+      "search": "/search",
+      "appointments": "/appointments"
+    },
+    "documentation": {
+      "readme": "docs/README.md",
+      "api_reference": "docs/API_REFERENCE.md",
+      "changelog": "docs/CHANGELOG.md",
+      "contributing": "docs/CONTRIBUTING.md"
+    },
+    "changelog": [
+      {
+        "version": "3.0.0",
+        "date": "2026-01-25",
+        "type": "major",
+        "changes": [
+          "Versão inicial da API v3",
+          "Estrutura modular de serviços",
+          "Suporte a múltiplos módulos (identity, finance, health, education, transport)"
+        ]
+      },
+      {
+        "version": "3.0.1",
+        "date": "2026-01-29",
+        "type": "patch",
+        "changes": [
+          "Corrigido typo documents_formmat → documents_format",
+          "Padronizado 'Closed' → 'Fechado'",
+          "Adicionado campo service_status",
+          "Adicionado campo accuracy no GPS"
+        ]
+      },
+      {
+        "version": "3.1.0",
+        "date": "2026-02-02",
+        "type": "minor",
+        "changes": [
+          "Reorganização completa da estrutura de ficheiros",
+          "Criação de manifest.json central",
+          "Adicionados schemas de validação",
+          "Criados módulos common/, config/, i18n/",
+          "Adicionados novos módulos: housing, employment, migration"
+        ]
+      },
+      {
+        "version": "3.2.0",
+        "date": "2026-02-15",
+        "type": "minor",
+        "changes": [
+          "Módulo Habitação completo: 10 serviços (api_ready)",
+          "Módulo Trabalho completo: 11 serviços (api_ready)",
+          "Módulo Migração completo: 12 serviços (api_ready)",
+          "Todos os 8 módulos agora activos com 59 serviços no total",
+          "Adicionados campos: process, logistics, feedback_and_updates em todos os serviços",
+          "Documentação actualizada para reflectir estado actual"
+        ]
+      },
+      {
+        "version": "3.3.0",
+        "date": "2026-02-15",
+        "type": "minor",
+        "changes": [
+          "Adicionado campo legal_basis em todos os 71 serviços (base legal: Lei/Decreto)",
+          "Adicionado campo validity_period em todos os 71 serviços (validade do documento emitido)",
+          "Adicionado campo related_services em todos os 71 serviços (pré-requisitos e serviços relacionados)",
+          "Expandido módulo Educação: 1 → 6 serviços (Equivalência, Bolsas INAGBE, Certificado Habilitações, Registo Escola, Transferência)",
+          "Expandido módulo Saúde: 4 → 8 serviços (Atestado Médico, Licença Farmácia, Declaração Nascimento, Carteira Profissional)",
+          "Expandido módulo Transportes: 4 → 8 serviços (Exame Condução, Licença Táxi, IPO, Seguro Obrigatório)",
+          "Padronizados IDs de centros SIAC (SIAC-TAL-01→LUA-01, SIAC-ZAN-02→LUA-02, SIAC-CAC-03→LUA-03)",
+          "Adicionado campo accuracy em coordenadas GPS de todos os 16 centros SIAC",
+          "Total de serviços: 72 em 8 módulos (todos api_ready)"
+        ]
+      }
+    ]
+  }
+}
