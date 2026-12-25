@@ -1,0 +1,1388 @@
+{
+  "angola_public_services_api_registry": {
+    "metadata": {
+      "registry_name": "Módulo de Habitação e Propriedade",
+      "version": "3.3.0",
+      "last_updated_global": "2026-02-15",
+      "reference_period": "2026",
+      "base_currency": "Kz (Kwanza)",
+      "language_default": "pt-AO",
+      "data_authority": "IPGUL, Conservatórias de Registo Predial, Administrações Municipais",
+      "status": "api_ready",
+      "last_updated": "2026-02-15"
+    },
+    "services": [
+      {
+        "id": "AO-SER-HAB-001",
+        "service_id_external": "IPGUL-TITULO-2026",
+        "service_name": "Emissão de Título de Propriedade",
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        },
+        "service_aliases": [
+          "título de terra",
+          "propriedade imobiliária",
+          "registo de terreno",
+          "direito de superfície"
+        ],
+        "context": {
+          "service_purpose": "Regularização e emissão de título de propriedade de terrenos urbanos ou rurais, ao abrigo da Lei de Terras (Lei n.º 9/04).",
+          "category": "Habitação",
+          "service_priority": "Alta",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Instituto de Planeamento e Gestão Urbana de Luanda",
+          "acronym": "IPGUL",
+          "ministry": "Ministério do Urbanismo e Habitação",
+          "institution_hours": "Segunda a Sexta: 08:00 - 15:30"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "presencial",
+            "notes": "Processo requer verificação física e documental no local."
+          },
+          "jurisdiction": "Provincial",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Serviço prestado pelas administrações municipais e IPGUL em cada província."
+        },
+        "requirements": {
+          "eligibility_notes": "Cidadãos angolanos ou empresas com direito de ocupação comprovado conforme Lei de Terras.",
+          "mandatory_documents": [
+            {
+              "name": "Bilhete de Identidade",
+              "documents_format": "original",
+              "note": "Titular do pedido."
+            },
+            {
+              "name": "Comprovativo de Ocupação",
+              "documents_format": "original",
+              "note": "Documento emitido pela administração local ou soba."
+            },
+            {
+              "name": "Planta de Localização",
+              "documents_format": "original",
+              "note": "Emitida por técnico credenciado ou topógrafo."
+            },
+            {
+              "name": "NIF do requerente",
+              "documents_format": "copia",
+              "note": "Número de Identificação Fiscal válido."
+            }
+          ],
+          "optional_documents": [
+            {
+              "name": "Parecer da Administração Municipal",
+              "documents_format": "original",
+              "note": "Quando exigido pela complexidade do processo."
+            }
+          ]
+        },
+        "process": {
+          "service_steps": [
+            "1. Dirigir-se à administração municipal ou IPGUL com documentação.",
+            "2. Preencher requerimento de pedido de título.",
+            "3. Vistoria técnica ao terreno por topógrafo credenciado.",
+            "4. Análise documental e parecer técnico.",
+            "5. Pagamento das taxas via RUPE.",
+            "6. Emissão e entrega do título de propriedade."
+          ],
+          "checklist_summary": [
+            "BI válido e NIF",
+            "Comprovativo de ocupação do terreno",
+            "Planta de localização actualizada",
+            "Valor da taxa disponível"
+          ]
+        },
+        "financials": {
+          "cost_kz": 50000.0,
+          "currency": "Kz",
+          "payment_method": "RUPE",
+          "cost_verified": false,
+          "cost_reference_year": 2026,
+          "notes": "Valores variam conforme dimensão e localização do terreno. Terrenos rurais podem ter taxas diferentes."
+        },
+        "performance": {
+          "average_wait_time_minutes": 60,
+          "processing_time_days": 90,
+          "service_success_rate_percent": 70,
+          "note": "Prazo pode variar conforme complexidade. Documentação incompleta é a principal causa de atraso."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.8383,
+            "longitude": 13.2344,
+            "note": "IPGUL Sede, Luanda"
+          },
+          "service_centers_referenced": [
+            "IPGUL-SEDE-01"
+          ]
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "Atendimento IPGUL",
+            "contact": "Presencial",
+            "type": "Presencial"
+          },
+          "last_reviewed": "2026-02-15",
+          "last_updated": "2026-02-15"
+        },
+        "legal_basis": {
+          "law_number": "Lei n.º 9/04",
+          "law_name": "Lei de Terras",
+          "publication_date": "2004-11-09",
+          "article": "Art. 35.º a 48.º",
+          "url": "https://www.governo.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": null,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Título permanente. Direito de superfície: 60 anos renováveis."
+        },
+        "related_services": [
+          "AO-SER-001",
+          "AO-SER-003",
+          "AO-SER-HAB-003"
+        ]
+      },
+      {
+        "id": "AO-SER-HAB-002",
+        "service_id_external": "MINUH-LICENCA-2026",
+        "service_name": "Licença de Construção",
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        },
+        "service_aliases": [
+          "alvará de construção",
+          "licença para construir",
+          "autorização de obra"
+        ],
+        "context": {
+          "service_purpose": "Autorização oficial para construção de edificações, obrigatória para qualquer obra nova ou remodelação significativa.",
+          "category": "Habitação",
+          "service_priority": "Alta",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Administração Municipal / IPGUL",
+          "ministry": "Ministério do Urbanismo e Habitação",
+          "institution_hours": "Segunda a Sexta: 08:00 - 15:30"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "presencial",
+            "notes": "Requer submissão presencial de projecto técnico para análise."
+          },
+          "jurisdiction": "Municipal",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Administrações municipais e gabinetes técnicos provinciais."
+        },
+        "requirements": {
+          "eligibility_notes": "Proprietários de terrenos com título válido ou direito de superfície.",
+          "mandatory_documents": [
+            {
+              "name": "Título de Propriedade ou Direito de Superfície",
+              "documents_format": "original",
+              "note": "Documento que comprova a titularidade do terreno."
+            },
+            {
+              "name": "Projecto de Arquitectura",
+              "documents_format": "original",
+              "note": "Assinado por arquitecto inscrito na Ordem dos Arquitectos de Angola."
+            },
+            {
+              "name": "Projecto de Especialidades",
+              "documents_format": "original",
+              "note": "Estruturas, electricidade, águas e esgotos."
+            },
+            {
+              "name": "Bilhete de Identidade do Proprietário",
+              "documents_format": "copia",
+              "note": ""
+            },
+            {
+              "name": "NIF do proprietário",
+              "documents_format": "copia",
+              "note": ""
+            }
+          ],
+          "optional_documents": [
+            {
+              "name": "Estudo de Impacto Ambiental",
+              "documents_format": "original",
+              "note": "Exigido para obras de grande dimensão."
+            }
+          ]
+        },
+        "process": {
+          "service_steps": [
+            "1. Contratação de arquitecto credenciado para elaboração do projecto.",
+            "2. Submissão do projecto na administração municipal.",
+            "3. Análise técnica e parecer urbanístico.",
+            "4. Pagamento das taxas de licenciamento via RUPE.",
+            "5. Emissão da licença de construção.",
+            "6. Fiscalização durante a execução da obra."
+          ],
+          "checklist_summary": [
+            "Título de propriedade do terreno",
+            "Projecto de arquitectura aprovado",
+            "Projectos de especialidades",
+            "Taxa de licenciamento paga"
+          ]
+        },
+        "financials": {
+          "cost_kz": 100000.0,
+          "currency": "Kz",
+          "payment_method": "RUPE",
+          "cost_verified": false,
+          "cost_reference_year": 2026,
+          "notes": "Valor varia conforme área de construção e localização. Obras de grande porte têm taxas superiores."
+        },
+        "performance": {
+          "average_wait_time_minutes": 30,
+          "processing_time_days": 60,
+          "service_success_rate_percent": 75,
+          "note": "Após aprovação técnica do projecto. Projectos com erros técnicos são devolvidos para correcção."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.8383,
+            "longitude": 13.2344,
+            "note": "IPGUL Sede, Luanda"
+          },
+          "service_centers_referenced": [
+            "IPGUL-SEDE-01"
+          ]
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "Gabinete Técnico Municipal",
+            "contact": "Presencial",
+            "type": "Presencial"
+          },
+          "last_reviewed": "2026-02-15",
+          "last_updated": "2026-02-15"
+        },
+        "legal_basis": {
+          "law_number": "Decreto Presidencial n.º 59/07",
+          "law_name": "Regulamento de Licenciamento de Obras",
+          "publication_date": "2007-07-13",
+          "article": "Art. 5.º a 20.º",
+          "url": "https://www.governo.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": 2,
+          "renewable": true,
+          "renewal_advance_months": 1,
+          "notes": "Licença válida 2 anos (prorrogável). Caduca se obra não iniciar."
+        },
+        "related_services": [
+          "AO-SER-HAB-001",
+          "AO-SER-HAB-004"
+        ]
+      },
+      {
+        "id": "AO-SER-HAB-003",
+        "service_id_external": "CRP-REGISTO-PREDIAL-2026",
+        "service_name": "Registo Predial (Escritura de Imóvel)",
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        },
+        "service_aliases": [
+          "escritura de imóvel",
+          "registo de propriedade",
+          "escritura pública",
+          "registar casa"
+        ],
+        "context": {
+          "service_purpose": "Inscrição de factos jurídicos relativos a imóveis na Conservatória de Registo Predial, conferindo publicidade e segurança jurídica à propriedade.",
+          "category": "Habitação",
+          "service_priority": "Alta",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Conservatória de Registo Predial",
+          "acronym": "CRP",
+          "ministry": "Ministério da Justiça e dos Direitos Humanos",
+          "institution_hours": "Segunda a Sexta: 08:00 - 15:30"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "presencial",
+            "notes": "Presencial obrigatório. Requer comparência do interessado ou procurador."
+          },
+          "jurisdiction": "Provincial",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Conservatórias de Registo Predial em cada província. Em Luanda funciona também nos SIAC."
+        },
+        "requirements": {
+          "eligibility_notes": "Proprietários, compradores ou seus procuradores legais com escritura pública de compra e venda ou outro título aquisitivo.",
+          "mandatory_documents": [
+            {
+              "name": "Escritura Pública de Compra e Venda",
+              "documents_format": "original",
+              "note": "Lavrada por notário público."
+            },
+            {
+              "name": "Bilhete de Identidade das partes",
+              "documents_format": "copia",
+              "note": "Comprador e vendedor."
+            },
+            {
+              "name": "NIF das partes",
+              "documents_format": "copia",
+              "note": "Número de Identificação Fiscal."
+            },
+            {
+              "name": "Certidão Predial anterior",
+              "documents_format": "original",
+              "note": "Se o imóvel já estiver registado."
+            },
+            {
+              "name": "Comprovativo de pagamento do SISA",
+              "documents_format": "original",
+              "note": "Imposto sobre transmissão de imóveis (2% do valor)."
+            }
+          ],
+          "optional_documents": [
+            {
+              "name": "Procuração",
+              "documents_format": "autenticado",
+              "note": "Se o pedido for feito por procurador."
+            }
+          ]
+        },
+        "process": {
+          "service_steps": [
+            "1. Obter escritura pública no cartório notarial.",
+            "2. Pagar o SISA na repartição fiscal.",
+            "3. Dirigir-se à Conservatória de Registo Predial com documentação.",
+            "4. Preencher requerimento de inscrição predial.",
+            "5. Pagamento da taxa de registo via RUPE.",
+            "6. Emissão da certidão de registo predial."
+          ],
+          "checklist_summary": [
+            "Escritura pública lavrada",
+            "SISA pago",
+            "BI e NIF de todas as partes",
+            "Taxa de registo disponível"
+          ]
+        },
+        "financials": {
+          "cost_kz": 15000.0,
+          "currency": "Kz",
+          "payment_method": "RUPE",
+          "cost_verified": false,
+          "cost_reference_year": 2026,
+          "notes": "Valor base de registo. Acresce o custo da escritura notarial e o SISA (2% sobre o valor do imóvel)."
+        },
+        "performance": {
+          "average_wait_time_minutes": 45,
+          "processing_time_days": 30,
+          "service_success_rate_percent": 80,
+          "note": "Prazo legal de 30 dias. Processos com documentação completa podem ser mais rápidos."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.8147,
+            "longitude": 13.2302,
+            "note": "Conservatória de Registo Predial de Luanda"
+          },
+          "service_centers_referenced": [
+            "CRP-LDA-01",
+            "SIAC-LUA-01"
+          ]
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "Balcão da Conservatória",
+            "contact": "Presencial",
+            "type": "Presencial"
+          },
+          "last_reviewed": "2026-02-15",
+          "last_updated": "2026-02-15"
+        },
+        "legal_basis": {
+          "law_number": "Código do Registo Predial",
+          "law_name": "Código do Registo Predial de Angola",
+          "publication_date": "2015-03-18",
+          "article": "Art. 1.º a 25.º",
+          "url": "https://www.governo.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": null,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Registo permanente."
+        },
+        "related_services": [
+          "AO-SER-HAB-001",
+          "AO-SER-HAB-006"
+        ]
+      },
+      {
+        "id": "AO-SER-HAB-004",
+        "service_id_external": "CRP-CERTIDAO-TEOR-2026",
+        "service_name": "Certidão de Teor / Matrícula Predial",
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        },
+        "service_aliases": [
+          "certidão predial",
+          "matrícula do imóvel",
+          "certidão de registo",
+          "teor predial"
+        ],
+        "context": {
+          "service_purpose": "Documento que reproduz integralmente os registos referentes a um imóvel, incluindo titularidade, ónus e encargos.",
+          "category": "Habitação",
+          "service_priority": "Média",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Conservatória de Registo Predial",
+          "acronym": "CRP",
+          "ministry": "Ministério da Justiça e dos Direitos Humanos",
+          "institution_hours": "Segunda a Sexta: 08:00 - 15:30"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "presencial",
+            "notes": "Requer pedido presencial na Conservatória."
+          },
+          "jurisdiction": "Provincial",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Conservatórias de Registo Predial da respectiva circunscrição."
+        },
+        "requirements": {
+          "eligibility_notes": "Qualquer pessoa pode solicitar. Não é necessário ser o proprietário.",
+          "mandatory_documents": [
+            {
+              "name": "Requerimento",
+              "documents_format": "original",
+              "note": "Indicando o número da descrição predial ou localização do imóvel."
+            },
+            {
+              "name": "Bilhete de Identidade do requerente",
+              "documents_format": "copia",
+              "note": ""
+            }
+          ],
+          "optional_documents": []
+        },
+        "process": {
+          "service_steps": [
+            "1. Dirigir-se à Conservatória de Registo Predial.",
+            "2. Preencher requerimento com dados do imóvel.",
+            "3. Pagamento da taxa via RUPE.",
+            "4. Emissão e entrega da certidão."
+          ],
+          "checklist_summary": [
+            "Número da descrição predial ou localização do imóvel",
+            "BI do requerente",
+            "Valor da taxa"
+          ]
+        },
+        "financials": {
+          "cost_kz": 5000.0,
+          "currency": "Kz",
+          "payment_method": "RUPE",
+          "cost_verified": false,
+          "cost_reference_year": 2026,
+          "notes": "Taxa base de emissão de certidão predial."
+        },
+        "performance": {
+          "average_wait_time_minutes": 30,
+          "processing_time_days": 5,
+          "service_success_rate_percent": 90,
+          "note": "Entrega em 3 a 5 dias úteis. Pode ser imediata em Conservatórias informatizadas."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.8147,
+            "longitude": 13.2302,
+            "note": "Conservatória de Registo Predial de Luanda"
+          },
+          "service_centers_referenced": [
+            "CRP-LDA-01"
+          ]
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "Balcão da Conservatória",
+            "contact": "Presencial",
+            "type": "Presencial"
+          },
+          "last_reviewed": "2026-02-15",
+          "last_updated": "2026-02-15"
+        },
+        "legal_basis": {
+          "law_number": "Decreto Presidencial n.º 59/07",
+          "law_name": "Regulamento de Licenciamento de Obras",
+          "publication_date": "2007-07-13",
+          "article": "Art. 25.º a 30.º",
+          "url": "https://www.governo.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": null,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Licença permanente para o imóvel."
+        },
+        "related_services": [
+          "AO-SER-HAB-002",
+          "AO-SER-HAB-010"
+        ]
+      },
+      {
+        "id": "AO-SER-HAB-005",
+        "service_id_external": "MINUH-HABITABILIDADE-2026",
+        "service_name": "Licença de Habitabilidade / Utilização",
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        },
+        "service_aliases": [
+          "licença de utilização",
+          "alvará de habitabilidade",
+          "autorização de ocupação",
+          "licença de uso"
+        ],
+        "context": {
+          "service_purpose": "Documento que atesta que uma edificação cumpre as condições técnicas e legais para ser habitada ou utilizada para o fim a que se destina.",
+          "category": "Habitação",
+          "service_priority": "Alta",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Administração Municipal / Gabinete Técnico Provincial",
+          "ministry": "Ministério do Urbanismo e Habitação",
+          "institution_hours": "Segunda a Sexta: 08:00 - 15:30"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "presencial",
+            "notes": "Requer vistoria técnica ao imóvel após conclusão da obra."
+          },
+          "jurisdiction": "Municipal",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Administração municipal da área onde se localiza o imóvel."
+        },
+        "requirements": {
+          "eligibility_notes": "Proprietários de edificações concluídas com licença de construção válida.",
+          "mandatory_documents": [
+            {
+              "name": "Licença de Construção",
+              "documents_format": "original",
+              "note": "Emitida previamente pela administração municipal."
+            },
+            {
+              "name": "Projecto de Arquitectura aprovado",
+              "documents_format": "original",
+              "note": "O projecto que serviu de base à licença."
+            },
+            {
+              "name": "Termo de Responsabilidade do Engenheiro",
+              "documents_format": "original",
+              "note": "Declaração do director de obra atestando conformidade."
+            },
+            {
+              "name": "Bilhete de Identidade do proprietário",
+              "documents_format": "copia",
+              "note": ""
+            },
+            {
+              "name": "Comprovativo de ligação à rede de água e energia",
+              "documents_format": "original",
+              "note": "EPAL e ENDE, quando aplicável."
+            }
+          ],
+          "optional_documents": []
+        },
+        "process": {
+          "service_steps": [
+            "1. Requerer a vistoria à administração municipal após conclusão da obra.",
+            "2. Agendar vistoria técnica com a equipa municipal.",
+            "3. Vistoria ao imóvel para verificação de conformidade com o projecto aprovado.",
+            "4. Pagamento da taxa de vistoria via RUPE.",
+            "5. Emissão da licença de habitabilidade / utilização."
+          ],
+          "checklist_summary": [
+            "Obra concluída conforme projecto aprovado",
+            "Licença de construção em mãos",
+            "Ligações a redes (água, electricidade) operacionais",
+            "Termo de responsabilidade do engenheiro"
+          ]
+        },
+        "financials": {
+          "cost_kz": 50000.0,
+          "currency": "Kz",
+          "payment_method": "RUPE",
+          "cost_verified": false,
+          "cost_reference_year": 2026,
+          "notes": "Valor varia conforme dimensão e tipo de edificação."
+        },
+        "performance": {
+          "average_wait_time_minutes": 30,
+          "processing_time_days": 30,
+          "service_success_rate_percent": 80,
+          "note": "Após vistoria aprovada. Obras com irregularidades necessitam correcção antes da emissão."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.8383,
+            "longitude": 13.2344,
+            "note": "Gabinete Técnico Municipal - referência Luanda"
+          },
+          "service_centers_referenced": [
+            "IPGUL-SEDE-01"
+          ]
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "Gabinete Técnico Municipal",
+            "contact": "Presencial",
+            "type": "Presencial"
+          },
+          "last_reviewed": "2026-02-15",
+          "last_updated": "2026-02-15"
+        },
+        "legal_basis": {
+          "law_number": "Código do Registo Predial",
+          "law_name": "Código do Registo Predial",
+          "publication_date": "2015-03-18",
+          "article": "Art. 60.º a 75.º",
+          "url": "https://www.governo.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": 0,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Certidão válida 6 meses para efeitos legais."
+        },
+        "related_services": [
+          "AO-SER-HAB-003",
+          "AO-SER-HAB-001"
+        ]
+      },
+      {
+        "id": "AO-SER-HAB-006",
+        "service_id_external": "ADMIN-ATESTADO-RES-2026",
+        "service_name": "Atestado de Residência",
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        },
+        "service_aliases": [
+          "comprovativo de morada",
+          "prova de residência",
+          "declaração de residência",
+          "atestado de morada"
+        ],
+        "context": {
+          "service_purpose": "Documento emitido pela administração local que comprova o local de residência do cidadão. Utilizado para passaporte, matrículas escolares, processos judiciais e outros.",
+          "category": "Habitação",
+          "service_priority": "Alta",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Administração do Bairro / Administração Municipal",
+          "ministry": "Ministério da Administração do Território",
+          "institution_hours": "Segunda a Sexta: 08:00 - 15:00"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "presencial",
+            "notes": "Emitido presencialmente pela administração do bairro ou coordenador do bairro."
+          },
+          "jurisdiction": "Municipal",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Administração do bairro onde o cidadão reside."
+        },
+        "requirements": {
+          "eligibility_notes": "Cidadãos residentes na área de jurisdição da administração local.",
+          "mandatory_documents": [
+            {
+              "name": "Bilhete de Identidade",
+              "documents_format": "original",
+              "note": "Válido."
+            },
+            {
+              "name": "Declaração de duas testemunhas",
+              "documents_format": "presencial",
+              "note": "Vizinhos ou pessoas que confirmem a residência, com BI válido."
+            }
+          ],
+          "optional_documents": [
+            {
+              "name": "Contrato de arrendamento",
+              "documents_format": "copia",
+              "note": "Para reforçar o pedido, quando disponível."
+            }
+          ]
+        },
+        "process": {
+          "service_steps": [
+            "1. Dirigir-se à administração do bairro com BI.",
+            "2. Apresentar as testemunhas.",
+            "3. Preenchimento do atestado pelo responsável do bairro.",
+            "4. Pagamento da taxa (quando aplicável).",
+            "5. Assinatura, carimbo e entrega imediata."
+          ],
+          "checklist_summary": [
+            "BI válido",
+            "Duas testemunhas com BI",
+            "Endereço completo"
+          ]
+        },
+        "financials": {
+          "cost_kz": 1000.0,
+          "currency": "Kz",
+          "payment_method": "Numerário",
+          "cost_verified": false,
+          "cost_reference_year": 2026,
+          "notes": "Valor simbólico cobrado por algumas administrações. Pode ser gratuito noutras."
+        },
+        "performance": {
+          "average_wait_time_minutes": 20,
+          "processing_time_days": 1,
+          "service_success_rate_percent": 95,
+          "note": "Entrega normalmente imediata ou no mesmo dia."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.8383,
+            "longitude": 13.2344,
+            "note": "Referência genérica - varia conforme bairro."
+          },
+          "service_centers_referenced": []
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "Administração do Bairro",
+            "contact": "Presencial",
+            "type": "Presencial"
+          },
+          "last_reviewed": "2026-02-15",
+          "last_updated": "2026-02-15"
+        },
+        "legal_basis": {
+          "law_number": "Código do Notariado",
+          "law_name": "Código do Notariado de Angola",
+          "publication_date": "2015-11-23",
+          "article": "Art. 80.º a 100.º",
+          "url": "https://www.governo.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": null,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Escritura permanente. Documento original guardado no cartório."
+        },
+        "related_services": [
+          "AO-SER-HAB-003",
+          "AO-SER-HAB-005",
+          "AO-SER-006"
+        ]
+      },
+      {
+        "id": "AO-SER-HAB-007",
+        "service_id_external": "IMOGESTIN-SOCIAL-2026",
+        "service_name": "Arrendamento Social / Habitação IMOGESTIN",
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        },
+        "service_aliases": [
+          "habitação social",
+          "casa imogestin",
+          "arrendamento público",
+          "centralidades habitacionais"
+        ],
+        "context": {
+          "service_purpose": "Programa estatal de arrendamento ou venda de habitações sociais nas centralidades (Kilamba, Sequele, Zango, etc.), gerido pela IMOGESTIN.",
+          "category": "Habitação",
+          "service_priority": "Alta",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "IMOGESTIN - Gestão Imobiliária, S.A.",
+          "acronym": "IMOGESTIN",
+          "ministry": "Ministério do Urbanismo e Habitação",
+          "institution_website": "https://www.imogestin.co.ao",
+          "institution_hours": "Segunda a Sexta: 08:00 - 15:30"
+        },
+        "availability": {
+          "online": {
+            "available": true,
+            "type": "parcial",
+            "notes": "Consulta de disponibilidade e pré-inscrição no portal. Assinatura de contrato presencial.",
+            "online_forms": [
+              "https://www.imogestin.co.ao"
+            ]
+          },
+          "jurisdiction": "Nacional",
+          "provinces_served": [
+            "Luanda",
+            "Benguela",
+            "Huíla",
+            "Huambo"
+          ],
+          "coverage_area_notes": "Centralidades habitacionais: Kilamba, Sequele, Zango III, KK 5000 e outras."
+        },
+        "requirements": {
+          "eligibility_notes": "Cidadãos angolanos maiores de 18 anos, que não possuam imóvel próprio registado. Prioridade para famílias de baixo rendimento.",
+          "mandatory_documents": [
+            {
+              "name": "Bilhete de Identidade",
+              "documents_format": "original",
+              "note": "Do requerente e cônjuge (se aplicável)."
+            },
+            {
+              "name": "NIF",
+              "documents_format": "copia",
+              "note": ""
+            },
+            {
+              "name": "Comprovativo de Rendimento",
+              "documents_format": "original",
+              "note": "Recibo de salário ou declaração de rendimentos."
+            },
+            {
+              "name": "Atestado de Residência",
+              "documents_format": "original",
+              "note": ""
+            },
+            {
+              "name": "Certidão de Casamento ou Declaração de União de Facto",
+              "documents_format": "original",
+              "note": "Quando aplicável."
+            }
+          ],
+          "optional_documents": [
+            {
+              "name": "Declaração de agregado familiar",
+              "documents_format": "original",
+              "note": "Para tipologias maiores (T3, T4)."
+            }
+          ]
+        },
+        "process": {
+          "service_steps": [
+            "1. Consultar disponibilidade no portal IMOGESTIN ou presencialmente.",
+            "2. Preencher formulário de candidatura.",
+            "3. Entrega da documentação exigida.",
+            "4. Análise socioeconómica do candidato.",
+            "5. Aprovação e assinatura do contrato.",
+            "6. Pagamento da renda inicial e levantamento das chaves."
+          ],
+          "checklist_summary": [
+            "BI e NIF válidos",
+            "Comprovativo de rendimento actualizado",
+            "Não possuir imóvel próprio",
+            "Atestado de residência"
+          ]
+        },
+        "financials": {
+          "cost_kz": 30000.0,
+          "currency": "Kz",
+          "payment_method": "Transferência Bancária / Multicaixa",
+          "cost_verified": false,
+          "cost_reference_year": 2026,
+          "notes": "Valor indicativo de renda mensal para T3. Varia conforme tipologia e localização. Regime de arrendamento com opção de compra disponível."
+        },
+        "performance": {
+          "average_wait_time_minutes": 60,
+          "processing_time_days": 45,
+          "service_success_rate_percent": 60,
+          "note": "Procura elevada. Lista de espera frequente nas centralidades mais procuradas."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.95,
+            "longitude": 13.18,
+            "note": "IMOGESTIN - Centralidade do Kilamba, Luanda"
+          },
+          "service_centers_referenced": [
+            "IMOGESTIN-KIL-01"
+          ]
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "Atendimento IMOGESTIN",
+            "contact": "923 166 166",
+            "type": "Voz / Presencial"
+          },
+          "last_reviewed": "2026-02-15",
+          "last_updated": "2026-02-15"
+        },
+        "legal_basis": {
+          "law_number": "Lei n.º 18/10",
+          "law_name": "Lei do Ordenamento do Território e do Urbanismo",
+          "publication_date": "2010-07-06",
+          "article": "Art. 45.º",
+          "url": "https://www.governo.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": 1,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Relatório de avaliação válido por 1 ano."
+        },
+        "related_services": {
+          "depends_on": [],
+          "related": [
+            "AO-SER-HAB-001",
+            "AO-SER-HAB-003"
+          ]
+        }
+      },
+      {
+        "id": "AO-SER-HAB-008",
+        "service_id_external": "ADMIN-TERRENO-URBANO-2026",
+        "service_name": "Pedido de Terreno Urbano",
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        },
+        "service_aliases": [
+          "concessão de terreno",
+          "talhão urbano",
+          "lote urbano",
+          "pedir terreno"
+        ],
+        "context": {
+          "service_purpose": "Pedido de concessão de terreno urbano ao Estado para fins de construção habitacional ou comercial, ao abrigo da Lei de Terras (Lei n.º 9/04) e Regulamento Geral de Concessão de Terrenos (Decreto n.º 58/07).",
+          "category": "Habitação",
+          "service_priority": "Alta",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Administração Municipal / Governo Provincial",
+          "ministry": "Ministério do Urbanismo e Habitação",
+          "institution_hours": "Segunda a Sexta: 08:00 - 15:30"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "presencial",
+            "notes": "Processo inteiramente presencial nas administrações municipais."
+          },
+          "jurisdiction": "Municipal / Provincial",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Administrações municipais para lotes até 1.000 m². Governos provinciais para áreas maiores."
+        },
+        "requirements": {
+          "eligibility_notes": "Cidadãos angolanos ou empresas nacionais. Estrangeiros com autorização especial. Conforme Lei de Terras n.º 9/04.",
+          "mandatory_documents": [
+            {
+              "name": "Requerimento dirigido ao Administrador Municipal",
+              "documents_format": "original",
+              "note": "Indicando finalidade e localização pretendida."
+            },
+            {
+              "name": "Bilhete de Identidade",
+              "documents_format": "copia",
+              "note": ""
+            },
+            {
+              "name": "NIF",
+              "documents_format": "copia",
+              "note": ""
+            },
+            {
+              "name": "Plano de aproveitamento do terreno",
+              "documents_format": "original",
+              "note": "Descrição do projecto a desenvolver no terreno."
+            }
+          ],
+          "optional_documents": [
+            {
+              "name": "Estatuto da empresa",
+              "documents_format": "autenticado",
+              "note": "Quando o requerente é pessoa colectiva."
+            }
+          ]
+        },
+        "process": {
+          "service_steps": [
+            "1. Apresentar requerimento na administração municipal.",
+            "2. Análise da disponibilidade do terreno e do plano urbanístico.",
+            "3. Vistoria técnica ao terreno solicitado.",
+            "4. Parecer da comissão de terras.",
+            "5. Despacho do Administrador Municipal ou Governador Provincial.",
+            "6. Pagamento das taxas de concessão.",
+            "7. Emissão do título de concessão."
+          ],
+          "checklist_summary": [
+            "BI e NIF",
+            "Requerimento formal",
+            "Plano de aproveitamento",
+            "Verificar disponibilidade no plano urbanístico"
+          ]
+        },
+        "financials": {
+          "cost_kz": 25000.0,
+          "currency": "Kz",
+          "payment_method": "RUPE",
+          "cost_verified": false,
+          "cost_reference_year": 2026,
+          "notes": "Valor base indicativo. Foro anual e taxa de concessão variam conforme dimensão, localização e zona."
+        },
+        "performance": {
+          "average_wait_time_minutes": 45,
+          "processing_time_days": 120,
+          "service_success_rate_percent": 50,
+          "note": "Processo demorado. Depende de disponibilidade de terrenos e aprovação da comissão de terras."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.8383,
+            "longitude": 13.2344,
+            "note": "Referência: Administração Municipal de Luanda"
+          },
+          "service_centers_referenced": []
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "Administração Municipal",
+            "contact": "Presencial",
+            "type": "Presencial"
+          },
+          "last_reviewed": "2026-02-15",
+          "last_updated": "2026-02-15"
+        },
+        "legal_basis": {
+          "law_number": "Decreto Presidencial n.º 236/11",
+          "law_name": "Regulamento do Programa de Habitação Social",
+          "publication_date": "2011-09-05",
+          "article": "Art. 1.º a 15.º",
+          "url": "https://www.governo.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": null,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Atribuição permanente conforme programa."
+        },
+        "related_services": [
+          "AO-SER-001",
+          "AO-SER-003"
+        ]
+      },
+      {
+        "id": "AO-SER-HAB-009",
+        "service_id_external": "MINUH-REGULARIZACAO-2026",
+        "service_name": "Regularização Fundiária (Reconversão Urbana)",
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        },
+        "service_aliases": [
+          "regularização de terreno",
+          "legalização de ocupação",
+          "reconversão urbana",
+          "PIIM habitação"
+        ],
+        "context": {
+          "service_purpose": "Programa de regularização fundiária para cidadãos que ocupam terrenos urbanos sem título formal, visando a legalização da posse. Enquadrado na política de reconversão urbana e no PIIM. Base legal: art. 39.º da Lei de Terras n.º 9/04.",
+          "category": "Habitação",
+          "service_priority": "Alta",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Administração Municipal / Ministério do Urbanismo e Habitação",
+          "ministry": "Ministério do Urbanismo e Habitação",
+          "institution_hours": "Segunda a Sexta: 08:00 - 15:30"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "presencial",
+            "notes": "Processo presencial. Campanhas de regularização em massa ocorrem periodicamente."
+          },
+          "jurisdiction": "Municipal",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Prioridade para zonas periurbanas e musseques. Programa activo nos 164 municípios."
+        },
+        "requirements": {
+          "eligibility_notes": "Cidadãos que ocupem terrenos urbanos ou periurbanos há pelo menos 3 anos, conforme art. 39.º da Lei de Terras (Lei n.º 9/04).",
+          "mandatory_documents": [
+            {
+              "name": "Bilhete de Identidade",
+              "documents_format": "original",
+              "note": ""
+            },
+            {
+              "name": "Declaração do Soba ou Coordenador do Bairro",
+              "documents_format": "original",
+              "note": "Atestando a ocupação pacífica e contínua."
+            },
+            {
+              "name": "Croquis ou planta de localização",
+              "documents_format": "original",
+              "note": "Identificação do terreno ocupado."
+            },
+            {
+              "name": "Fotografias do imóvel",
+              "documents_format": "digital",
+              "note": "Estado actual da construção."
+            }
+          ],
+          "optional_documents": [
+            {
+              "name": "Recibos de pagamento de serviços (água, luz)",
+              "documents_format": "copia",
+              "note": "Para comprovar ocupação contínua."
+            }
+          ]
+        },
+        "process": {
+          "service_steps": [
+            "1. Inscrição no programa de regularização (campanha ou pedido individual).",
+            "2. Levantamento topográfico da área ocupada.",
+            "3. Análise documental e verificação da ocupação.",
+            "4. Parecer da comissão de terras municipal.",
+            "5. Emissão do direito de superfície ou título provisório.",
+            "6. Registo do título na Conservatória de Registo Predial."
+          ],
+          "checklist_summary": [
+            "BI válido",
+            "Declaração do soba/coordenador do bairro",
+            "Comprovativo de ocupação (recibos, testemunhas)",
+            "Localização identificável do terreno"
+          ]
+        },
+        "financials": {
+          "cost_kz": 5000.0,
+          "currency": "Kz",
+          "payment_method": "RUPE / Numerário",
+          "cost_verified": false,
+          "cost_reference_year": 2026,
+          "notes": "Taxas reduzidas ou isenção nos programas de regularização massiva."
+        },
+        "performance": {
+          "average_wait_time_minutes": 60,
+          "processing_time_days": 180,
+          "service_success_rate_percent": 55,
+          "note": "Processo demorado. Depende de campanhas municipais e levantamentos topográficos."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.8383,
+            "longitude": 13.2344,
+            "note": "Referência: Administração Municipal"
+          },
+          "service_centers_referenced": []
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "Administração Municipal",
+            "contact": "Presencial",
+            "type": "Presencial"
+          },
+          "last_reviewed": "2026-02-15",
+          "last_updated": "2026-02-15"
+        },
+        "legal_basis": {
+          "law_number": "Decreto Presidencial n.º 59/07",
+          "law_name": "Regulamento de Licenciamento de Obras",
+          "publication_date": "2007-07-13",
+          "article": "Art. 35.º a 40.º",
+          "url": "https://www.governo.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": 1,
+          "renewable": true,
+          "renewal_advance_months": 1,
+          "notes": "Licença válida 1 ano. Caduca se demolição não iniciar."
+        },
+        "related_services": [
+          "AO-SER-HAB-002",
+          "AO-SER-HAB-001"
+        ]
+      },
+      {
+        "id": "AO-SER-HAB-010",
+        "service_id_external": "CRP-NAO-ONERACAO-2026",
+        "service_name": "Certidão de Não Oneração do Imóvel",
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        },
+        "service_aliases": [
+          "certidão negativa",
+          "certidão de ónus",
+          "imóvel livre de encargos",
+          "certidão sem hipoteca"
+        ],
+        "context": {
+          "service_purpose": "Documento que certifica que determinado imóvel se encontra livre de ónus, hipotecas, penhoras ou outros encargos. Essencial para transações imobiliárias e crédito à habitação.",
+          "category": "Habitação",
+          "service_priority": "Média",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Conservatória de Registo Predial",
+          "acronym": "CRP",
+          "ministry": "Ministério da Justiça e dos Direitos Humanos",
+          "institution_hours": "Segunda a Sexta: 08:00 - 15:30"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "presencial",
+            "notes": "Pedido presencial na Conservatória competente."
+          },
+          "jurisdiction": "Provincial",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Conservatória de Registo Predial onde o imóvel está registado."
+        },
+        "requirements": {
+          "eligibility_notes": "Proprietário do imóvel ou qualquer interessado com dados do registo predial.",
+          "mandatory_documents": [
+            {
+              "name": "Requerimento",
+              "documents_format": "original",
+              "note": "Com identificação do imóvel (número de descrição predial)."
+            },
+            {
+              "name": "Bilhete de Identidade do requerente",
+              "documents_format": "copia",
+              "note": ""
+            },
+            {
+              "name": "Certidão de Teor Predial",
+              "documents_format": "original",
+              "note": "Actualizada, para identificar o imóvel."
+            }
+          ],
+          "optional_documents": []
+        },
+        "process": {
+          "service_steps": [
+            "1. Dirigir-se à Conservatória de Registo Predial.",
+            "2. Apresentar requerimento com dados do imóvel.",
+            "3. Pagamento da taxa de emissão via RUPE.",
+            "4. Análise dos registos existentes sobre o imóvel.",
+            "5. Emissão e entrega da certidão."
+          ],
+          "checklist_summary": [
+            "Número de descrição predial do imóvel",
+            "BI do requerente",
+            "Taxa de emissão"
+          ]
+        },
+        "financials": {
+          "cost_kz": 5000.0,
+          "currency": "Kz",
+          "payment_method": "RUPE",
+          "cost_verified": false,
+          "cost_reference_year": 2026,
+          "notes": "Taxa de emissão de certidão."
+        },
+        "performance": {
+          "average_wait_time_minutes": 30,
+          "processing_time_days": 5,
+          "service_success_rate_percent": 90,
+          "note": "Entrega em 3 a 5 dias úteis."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.8147,
+            "longitude": 13.2302,
+            "note": "Conservatória de Registo Predial de Luanda"
+          },
+          "service_centers_referenced": [
+            "CRP-LDA-01"
+          ]
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "Balcão da Conservatória",
+            "contact": "Presencial",
+            "type": "Presencial"
+          },
+          "last_reviewed": "2026-02-15",
+          "last_updated": "2026-02-15"
+        },
+        "legal_basis": {
+          "law_number": "Decreto Presidencial n.º 59/07",
+          "law_name": "Regulamento de Licenciamento de Obras",
+          "publication_date": "2007-07-13",
+          "article": "Art. 28.º a 33.º",
+          "url": "https://www.governo.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": 0,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Relatório pontual. Validade definida caso a caso."
+        },
+        "related_services": [
+          "AO-SER-HAB-004",
+          "AO-SER-HAB-002"
+        ]
+      }
+    ]
+  }
+}
