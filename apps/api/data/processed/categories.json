@@ -1,0 +1,79 @@
+{
+  "generated_at": "2026-12-24T08:32:48.503Z",
+  "categories": [
+    {
+      "name": "Identificação e Registo Civil",
+      "subcategories": [
+        "Identificação Civil",
+        "Notariado",
+        "Registo Civil",
+        "Serviços Consulares"
+      ],
+      "total_services": 8,
+      "publishable_services": 8
+    },
+    {
+      "name": "Finanças e Banca",
+      "subcategories": [
+        "Fiscalidade",
+        "Segurança Social",
+        "Serviços Bancários"
+      ],
+      "total_services": 8,
+      "publishable_services": 8
+    },
+    {
+      "name": "Saúde",
+      "subcategories": [
+        "Perícias Médicas",
+        "Saúde Digital",
+        "Saúde Internacional",
+        "Saúde Pública"
+      ],
+      "total_services": 8,
+      "publishable_services": 7
+    },
+    {
+      "name": "Educação",
+      "subcategories": [
+        "Ensino e Formação"
+      ],
+      "total_services": 6,
+      "publishable_services": 6
+    },
+    {
+      "name": "Transportes e Trânsito",
+      "subcategories": [
+        "Registo Automóvel",
+        "Trânsito e Condução"
+      ],
+      "total_services": 8,
+      "publishable_services": 8
+    },
+    {
+      "name": "Habitação e Propriedade",
+      "subcategories": [
+        "Habitação e Propriedade"
+      ],
+      "total_services": 10,
+      "publishable_services": 10
+    },
+    {
+      "name": "Trabalho e Emprego",
+      "subcategories": [
+        "Trabalho e Emprego"
+      ],
+      "total_services": 11,
+      "publishable_services": 10
+    },
+    {
+      "name": "Migração e Fronteiras",
+      "subcategories": [
+        "Passaportes e Viagem",
+        "Serviços Migratórios"
+      ],
+      "total_services": 13,
+      "publishable_services": 12
+    }
+  ]
+}
