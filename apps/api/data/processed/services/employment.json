@@ -1,0 +1,2141 @@
+{
+  "domain": "employment",
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-24T08:32:48.503Z",
+  "source_version": "3.3.0",
+  "total_services": 11,
+  "publishable_services": 10,
+  "services": [
+    {
+      "id": "AO-SER-TRB-001",
+      "external_id": "MAPTSS-CARTEIRA-2026",
+      "domain": "employment",
+      "name": "Emissão de Carteira Profissional",
+      "aliases": [
+        "carteira de trabalho",
+        "documento profissional",
+        "registo de trabalhador"
+      ],
+      "description": "Documento que comprova a qualificação profissional do cidadão, conforme Lei Geral do Trabalho (Lei n.º 7/15).",
+      "category": "Trabalho e Emprego",
+      "subcategory": "Trabalho e Emprego",
+      "priority": "alta",
+      "languages": [
+        "pt-AO"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": true,
+        "completeness_score": 85,
+        "confidence_score": 20,
+        "criteria": {
+          "cost_verified": false,
+          "website_verified": false,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "coordinates_are_reference_only_not_verified",
+          "cost_not_verified",
+          "missing_official_website",
+          "missing_direct_contact"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "MAPTSS, INSS, IGT",
+        "source_file": "data/raw/services/employment.json",
+        "source_url": null,
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "needs_review",
+        "change_notes": [
+          "Lista provinces_served normalizada para nomenclatura canónica."
+        ]
+      },
+      "provider": {
+        "name": "Ministério da Administração Pública, Trabalho e Segurança Social",
+        "acronym": "MAPTSS",
+        "ministry": "MAPTSS",
+        "website": null,
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": null,
+        "channel_name": "Direcção Provincial do Trabalho",
+        "channel_type": "presencial"
+      },
+      "operating_hours": {
+        "raw": "Segunda a Sexta: 08:00 - 15:30",
+        "reliable": true,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": [
+          {
+            "days": [
+              "MON",
+              "TUE",
+              "WED",
+              "THU",
+              "FRI"
+            ],
+            "opens": "08:00",
+            "closes": "15:30"
+          }
+        ]
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "Centros de Emprego e Direcções Provinciais do MAPTSS.",
+        "coordinates": {
+          "latitude": -8.8294,
+          "longitude": 13.2306,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "MAPTSS Sede, Luanda"
+        },
+        "service_centers_referenced": [
+          "MAPTSS-SEDE-01"
+        ]
+      },
+      "availability": {
+        "online_available": false,
+        "online_mode": "none",
+        "online_urls": [],
+        "app_channels": [],
+        "notes": "Atendimento nas Direcções Provinciais do Trabalho."
+      },
+      "requirements": {
+        "eligibility": "Trabalhadores que necessitem comprovar qualificação profissional.",
+        "mandatory_documents": [
+          {
+            "name": "Bilhete de Identidade",
+            "format": "original",
+            "note": "Válido."
+          },
+          {
+            "name": "Certificado de Habilitações",
+            "format": "original",
+            "note": "Curso técnico ou superior."
+          },
+          {
+            "name": "Fotografias tipo passe",
+            "format": "physical",
+            "note": "2 unidades, fundo branco."
+          }
+        ],
+        "optional_documents": []
+      },
+      "process": {
+        "steps": [
+          "1. Dirigir-se à Direcção Provincial do Trabalho.",
+          "2. Preencher formulário de pedido de carteira profissional.",
+          "3. Entregar documentação e fotografias.",
+          "4. Pagamento da taxa via RUPE.",
+          "5. Levantamento da carteira no prazo indicado."
+        ],
+        "checklist": [
+          "BI válido",
+          "Certificado de habilitações original",
+          "2 fotografias tipo passe",
+          "Taxa disponível"
+        ]
+      },
+      "financials": {
+        "cost_kz": 5000,
+        "currency": "Kz",
+        "payment_method": "RUPE",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Valor estimado da taxa de emissão."
+      },
+      "performance": {
+        "average_wait_time_minutes": 40,
+        "processing_time_days": 15,
+        "success_rate_percent": 85,
+        "notes": "Prazo estimado. Pode variar conforme a província."
+      },
+      "legal_basis": {
+        "law_number": "Lei n.º 7/15",
+        "law_name": "Lei Geral do Trabalho",
+        "publication_date": "2015-06-15",
+        "article": "Art. 24.º a 30.º",
+        "url": "https://www.governo.gov.ao"
+      },
+      "validity_period": {
+        "duration_years": 5,
+        "renewable": true,
+        "renewal_advance_months": 1,
+        "notes": "Válida 5 anos. Renovação com documentação actualizada."
+      },
+      "related_services": [
+        "AO-SER-001",
+        "AO-SER-003",
+        "AO-SER-010"
+      ]
+    },
+    {
+      "id": "AO-SER-TRB-002",
+      "external_id": "SME-AUTORIZACAO-2026",
+      "domain": "employment",
+      "name": "Autorização de Trabalho para Estrangeiros",
+      "aliases": [
+        "visto de trabalho",
+        "permissão de trabalho",
+        "trabalho estrangeiro"
+      ],
+      "description": "Autorização para cidadãos estrangeiros exercerem actividade laboral em Angola, conforme Lei dos Estrangeiros (Lei n.º 2/07).",
+      "category": "Trabalho e Emprego",
+      "subcategory": "Trabalho e Emprego",
+      "priority": "alta",
+      "languages": [
+        "pt-AO"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": true,
+        "completeness_score": 100,
+        "confidence_score": 20,
+        "criteria": {
+          "cost_verified": false,
+          "website_verified": false,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "coordinates_are_reference_only_not_verified",
+          "cost_not_verified",
+          "website_not_verified",
+          "potential_semantic_overlap"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": [
+          "AO-SER-MIG-002"
+        ]
+      },
+      "provenance": {
+        "source_name": "MAPTSS, INSS, IGT",
+        "source_file": "data/raw/services/employment.json",
+        "source_url": "https://www.sme.gov.ao",
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "needs_review",
+        "change_notes": [
+          "Lista provinces_served normalizada para nomenclatura canónica."
+        ]
+      },
+      "provider": {
+        "name": "Serviço de Migração e Estrangeiros",
+        "acronym": "SME",
+        "ministry": "Ministério do Interior",
+        "website": "https://www.sme.gov.ao",
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": "https://www.sme.gov.ao/contactos",
+        "channel_name": "Portal SME",
+        "channel_type": "digital"
+      },
+      "operating_hours": {
+        "raw": "Segunda a Sexta: 08:00 - 15:30",
+        "reliable": true,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": [
+          {
+            "days": [
+              "MON",
+              "TUE",
+              "WED",
+              "THU",
+              "FRI"
+            ],
+            "opens": "08:00",
+            "closes": "15:30"
+          }
+        ]
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "SME sede e delegações provinciais.",
+        "coordinates": {
+          "latitude": -8.8294,
+          "longitude": 13.2306,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "SME Sede Maianga, Luanda"
+        },
+        "service_centers_referenced": [
+          "SME-MAI-01"
+        ]
+      },
+      "availability": {
+        "online_available": true,
+        "online_mode": "partial",
+        "online_urls": [
+          "https://www.sme.gov.ao"
+        ],
+        "app_channels": [],
+        "notes": "Pré-registo online, finalização presencial."
+      },
+      "requirements": {
+        "eligibility": "Estrangeiros com proposta de emprego em Angola. A entidade empregadora deve justificar a contratação.",
+        "mandatory_documents": [
+          {
+            "name": "Passaporte válido",
+            "format": "original",
+            "note": "Mínimo 6 meses de validade."
+          },
+          {
+            "name": "Contrato de Trabalho",
+            "format": "original",
+            "note": "Assinado pela entidade empregadora."
+          },
+          {
+            "name": "Certificado de Habilitações",
+            "format": "certified_copy",
+            "note": "Legalizado no país de origem."
+          },
+          {
+            "name": "Atestado Médico",
+            "format": "original",
+            "note": "Emitido nos últimos 3 meses."
+          },
+          {
+            "name": "Registo Criminal",
+            "format": "certified_copy",
+            "note": "Do país de origem, legalizado."
+          }
+        ],
+        "optional_documents": []
+      },
+      "process": {
+        "steps": [
+          "1. Entidade empregadora submete pedido de quota de trabalhador estrangeiro ao MAPTSS.",
+          "2. Aprovação da quota pelo MAPTSS.",
+          "3. Pré-registo online no portal do SME.",
+          "4. Submissão presencial da documentação.",
+          "5. Pagamento das taxas via RUPE.",
+          "6. Emissão da autorização de trabalho."
+        ],
+        "checklist": [
+          "Passaporte válido",
+          "Contrato de trabalho assinado",
+          "Certificado de habilitações legalizado",
+          "Atestado médico e registo criminal recentes"
+        ]
+      },
+      "financials": {
+        "cost_kz": 150000,
+        "currency": "Kz",
+        "payment_method": "RUPE",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Valor inclui taxa de autorização e emissão de visto. Pago pela entidade empregadora."
+      },
+      "performance": {
+        "average_wait_time_minutes": 60,
+        "processing_time_days": 30,
+        "success_rate_percent": 75,
+        "notes": "Prazo após submissão completa da documentação. Depende da aprovação de quota."
+      },
+      "legal_basis": {
+        "law_number": "Decreto Presidencial n.º 43/17",
+        "law_name": "Regulamento de Contratação de Trabalhadores Estrangeiros Não Residentes",
+        "publication_date": "2017-03-06",
+        "article": "Art. 3.º a 12.º",
+        "url": "https://www.governo.gov.ao"
+      },
+      "validity_period": {
+        "duration_years": 1,
+        "renewable": true,
+        "renewal_advance_months": 1,
+        "notes": "Validade 1 ano, renovável conforme contrato de trabalho."
+      },
+      "related_services": [
+        "AO-SER-MIG-002",
+        "AO-SER-003"
+      ]
+    },
+    {
+      "id": "AO-SER-TRB-003",
+      "external_id": "INSS-INSCRICAO-2026",
+      "domain": "employment",
+      "name": "Inscrição no INSS (Primeiro Emprego)",
+      "aliases": [
+        "inscrição segurança social",
+        "número INSS",
+        "cartão beneficiário",
+        "primeiro emprego INSS"
+      ],
+      "description": "Inscrição obrigatória do trabalhador no sistema de Segurança Social para efeitos de protecção social (doença, maternidade, velhice, morte). Conforme Lei de Bases da Protecção Social (Lei n.º 7/04).",
+      "category": "Trabalho e Emprego",
+      "subcategory": "Trabalho e Emprego",
+      "priority": "alta",
+      "languages": [
+        "pt-AO"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": false,
+        "completeness_score": 77,
+        "confidence_score": 45,
+        "criteria": {
+          "cost_verified": true,
+          "website_verified": false,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "coordinates_are_reference_only_not_verified",
+          "corrupted_validity_period_quarantined",
+          "missing_official_website",
+          "missing_direct_contact",
+          "duplicate_candidate"
+        ],
+        "duplicate_of": "AO-SER-005",
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "MAPTSS, INSS, IGT",
+        "source_file": "data/raw/services/employment.json",
+        "source_url": null,
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "quarantined",
+        "change_notes": [
+          "Lista provinces_served normalizada para nomenclatura canónica.",
+          "Período de validade desalinhado removido da publicação e movido para quarentena."
+        ]
+      },
+      "provider": {
+        "name": "Instituto Nacional de Segurança Social",
+        "acronym": "INSS",
+        "ministry": "MAPTSS",
+        "website": null,
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": null,
+        "channel_name": "Balcão INSS",
+        "channel_type": "presencial"
+      },
+      "operating_hours": {
+        "raw": "Segunda a Sexta: 08:00 - 15:30",
+        "reliable": true,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": [
+          {
+            "days": [
+              "MON",
+              "TUE",
+              "WED",
+              "THU",
+              "FRI"
+            ],
+            "opens": "08:00",
+            "closes": "15:30"
+          }
+        ]
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "Delegações do INSS em todas as províncias. Também disponível em alguns SIAC.",
+        "coordinates": {
+          "latitude": -8.835,
+          "longitude": 13.234,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "INSS Sede, Luanda"
+        },
+        "service_centers_referenced": [
+          "INSS-SEDE-01"
+        ]
+      },
+      "availability": {
+        "online_available": false,
+        "online_mode": "none",
+        "online_urls": [],
+        "app_channels": [],
+        "notes": "Inscrição presencial nas delegações do INSS. A entidade empregadora é responsável pela inscrição."
+      },
+      "requirements": {
+        "eligibility": "Todos os trabalhadores por conta de outrem. A inscrição é obrigação da entidade empregadora nos 15 dias após início do contrato.",
+        "mandatory_documents": [
+          {
+            "name": "Bilhete de Identidade",
+            "format": "copy",
+            "note": "Do trabalhador."
+          },
+          {
+            "name": "Contrato de Trabalho",
+            "format": "copy",
+            "note": "Ou declaração da entidade empregadora."
+          },
+          {
+            "name": "Formulário de Inscrição INSS",
+            "format": "original",
+            "note": "Preenchido pela entidade empregadora."
+          },
+          {
+            "name": "NIF do trabalhador",
+            "format": "copy",
+            "note": null
+          }
+        ],
+        "optional_documents": []
+      },
+      "process": {
+        "steps": [
+          "1. Entidade empregadora preenche formulário de inscrição do trabalhador.",
+          "2. Entrega da documentação na delegação do INSS.",
+          "3. Registo no sistema e atribuição de número de beneficiário.",
+          "4. Emissão do cartão de beneficiário INSS."
+        ],
+        "checklist": [
+          "BI e NIF do trabalhador",
+          "Contrato de trabalho",
+          "Formulário de inscrição preenchido",
+          "Dados da entidade empregadora"
+        ]
+      },
+      "financials": {
+        "cost_kz": 0,
+        "currency": "Kz",
+        "payment_method": "Gratuito",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Inscrição gratuita. As contribuições mensais são: 8% a cargo da entidade empregadora e 3% do trabalhador."
+      },
+      "performance": {
+        "average_wait_time_minutes": 45,
+        "processing_time_days": 15,
+        "success_rate_percent": 85,
+        "notes": "Cartão de beneficiário emitido em 10 a 15 dias úteis."
+      },
+      "legal_basis": {
+        "law_number": "Decreto Presidencial n.º 227/18",
+        "law_name": "Regulamento do Regime Jurídico da Protecção Social de Base",
+        "publication_date": "2018-09-27",
+        "article": "Art. 15.º a 22.º",
+        "url": "https://www.inss.gov.ao"
+      },
+      "validity_period": null,
+      "related_services": [
+        "AO-SER-005",
+        "AO-SER-TRB-001"
+      ]
+    },
+    {
+      "id": "AO-SER-TRB-004",
+      "external_id": "INSS-REFORMA-2026",
+      "domain": "employment",
+      "name": "Pedido de Reforma / Pensão INSS",
+      "aliases": [
+        "aposentadoria",
+        "pensão de velhice",
+        "reforma trabalhador"
+      ],
+      "description": "Solicitação de pensão de reforma por idade ou incapacidade, conforme Lei de Bases da Protecção Social.",
+      "category": "Trabalho e Emprego",
+      "subcategory": "Trabalho e Emprego",
+      "priority": "alta",
+      "languages": [
+        "pt-AO"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": true,
+        "completeness_score": 85,
+        "confidence_score": 45,
+        "criteria": {
+          "cost_verified": true,
+          "website_verified": false,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "coordinates_are_reference_only_not_verified",
+          "missing_official_website",
+          "missing_direct_contact"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "MAPTSS, INSS, IGT",
+        "source_file": "data/raw/services/employment.json",
+        "source_url": null,
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "needs_review",
+        "change_notes": [
+          "Lista provinces_served normalizada para nomenclatura canónica."
+        ]
+      },
+      "provider": {
+        "name": "Instituto Nacional de Segurança Social",
+        "acronym": "INSS",
+        "ministry": "MAPTSS",
+        "website": null,
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": null,
+        "channel_name": "Balcão INSS",
+        "channel_type": "presencial"
+      },
+      "operating_hours": {
+        "raw": "Segunda a Sexta: 08:00 - 15:30",
+        "reliable": true,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": [
+          {
+            "days": [
+              "MON",
+              "TUE",
+              "WED",
+              "THU",
+              "FRI"
+            ],
+            "opens": "08:00",
+            "closes": "15:30"
+          }
+        ]
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "Delegações do INSS em todas as províncias.",
+        "coordinates": {
+          "latitude": -8.835,
+          "longitude": 13.234,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "INSS Sede, Luanda"
+        },
+        "service_centers_referenced": [
+          "INSS-SEDE-01"
+        ]
+      },
+      "availability": {
+        "online_available": false,
+        "online_mode": "none",
+        "online_urls": [],
+        "app_channels": [],
+        "notes": "Atendimento nas delegações do INSS."
+      },
+      "requirements": {
+        "eligibility": "Trabalhadores com mínimo de 15 anos de contribuições e idade igual ou superior a 60 anos (homens) ou 55 anos (mulheres).",
+        "mandatory_documents": [
+          {
+            "name": "Bilhete de Identidade",
+            "format": "original",
+            "note": null
+          },
+          {
+            "name": "Cartão de Beneficiário INSS",
+            "format": "original",
+            "note": null
+          },
+          {
+            "name": "Histórico de Contribuições",
+            "format": "original",
+            "note": "Emitido pelo INSS."
+          },
+          {
+            "name": "Declaração da Entidade Empregadora",
+            "format": "original",
+            "note": "Do último emprego, confirmando cessação do contrato."
+          }
+        ],
+        "optional_documents": []
+      },
+      "process": {
+        "steps": [
+          "1. Dirigir-se à delegação do INSS com documentação completa.",
+          "2. Preencher requerimento de pedido de pensão.",
+          "3. Análise do histórico de contribuições pelo INSS.",
+          "4. Cálculo do valor da pensão.",
+          "5. Notificação e início do pagamento mensal."
+        ],
+        "checklist": [
+          "BI e cartão INSS",
+          "Histórico de contribuições",
+          "Declaração do último empregador",
+          "Idade mínima de reforma atingida"
+        ]
+      },
+      "financials": {
+        "cost_kz": 0,
+        "currency": "Kz",
+        "payment_method": "Gratuito",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Serviço gratuito. Valor da pensão calculado com base nos anos de contribuição e remuneração média."
+      },
+      "performance": {
+        "average_wait_time_minutes": 60,
+        "processing_time_days": 60,
+        "success_rate_percent": 70,
+        "notes": "Após análise do histórico de contribuições. Processos com contribuições irregulares podem demorar mais."
+      },
+      "legal_basis": {
+        "law_number": "Lei n.º 7/04",
+        "law_name": "Lei de Bases da Protecção Social",
+        "publication_date": "2004-10-15",
+        "article": "Art. 30.º a 42.º",
+        "url": "https://www.inss.gov.ao"
+      },
+      "validity_period": {
+        "duration_years": null,
+        "renewable": false,
+        "renewal_advance_months": null,
+        "notes": "Reforma é vitalícia após aprovação."
+      },
+      "related_services": [
+        "AO-SER-005",
+        "AO-SER-001"
+      ]
+    },
+    {
+      "id": "AO-SER-TRB-005",
+      "external_id": "INSS-DECLARACAO-CONTRIB-2026",
+      "domain": "employment",
+      "name": "Declaração de Situação Contributiva",
+      "aliases": [
+        "situação contributiva",
+        "declaração INSS",
+        "prova de contribuições",
+        "certidão contributiva"
+      ],
+      "description": "Documento que atesta a situação do trabalhador ou entidade empregadora perante o INSS, indicando se as contribuições estão em dia ou em dívida.",
+      "category": "Trabalho e Emprego",
+      "subcategory": "Trabalho e Emprego",
+      "priority": "media",
+      "languages": [
+        "pt-AO"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": true,
+        "completeness_score": 77,
+        "confidence_score": 20,
+        "criteria": {
+          "cost_verified": false,
+          "website_verified": false,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "coordinates_are_reference_only_not_verified",
+          "corrupted_validity_period_quarantined",
+          "cost_not_verified",
+          "missing_official_website",
+          "missing_direct_contact"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "MAPTSS, INSS, IGT",
+        "source_file": "data/raw/services/employment.json",
+        "source_url": null,
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "needs_review",
+        "change_notes": [
+          "Prioridade normalizada de 'Média' para 'media'.",
+          "Lista provinces_served normalizada para nomenclatura canónica.",
+          "Período de validade desalinhado removido da publicação e movido para quarentena."
+        ]
+      },
+      "provider": {
+        "name": "Instituto Nacional de Segurança Social",
+        "acronym": "INSS",
+        "ministry": "MAPTSS",
+        "website": null,
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": null,
+        "channel_name": "Balcão INSS",
+        "channel_type": "presencial"
+      },
+      "operating_hours": {
+        "raw": "Segunda a Sexta: 08:00 - 15:30",
+        "reliable": true,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": [
+          {
+            "days": [
+              "MON",
+              "TUE",
+              "WED",
+              "THU",
+              "FRI"
+            ],
+            "opens": "08:00",
+            "closes": "15:30"
+          }
+        ]
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "Delegações do INSS.",
+        "coordinates": {
+          "latitude": -8.835,
+          "longitude": 13.234,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "INSS Sede, Luanda"
+        },
+        "service_centers_referenced": [
+          "INSS-SEDE-01"
+        ]
+      },
+      "availability": {
+        "online_available": false,
+        "online_mode": "none",
+        "online_urls": [],
+        "app_channels": [],
+        "notes": "Pedido presencial nas delegações do INSS."
+      },
+      "requirements": {
+        "eligibility": "Trabalhadores inscritos no INSS ou entidades empregadoras. Exigida para concursos públicos, licitações e processos de reforma.",
+        "mandatory_documents": [
+          {
+            "name": "Bilhete de Identidade",
+            "format": "original",
+            "note": "Do requerente."
+          },
+          {
+            "name": "Cartão de Beneficiário INSS",
+            "format": "original",
+            "note": "Ou número de inscrição."
+          }
+        ],
+        "optional_documents": [
+          {
+            "name": "NIF da empresa",
+            "format": "copy",
+            "note": "Quando pedido por entidade empregadora."
+          }
+        ]
+      },
+      "process": {
+        "steps": [
+          "1. Dirigir-se à delegação do INSS.",
+          "2. Solicitar a declaração de situação contributiva.",
+          "3. Verificação no sistema do INSS.",
+          "4. Emissão e entrega da declaração."
+        ],
+        "checklist": [
+          "BI válido",
+          "Número de beneficiário INSS",
+          "Contribuições em dia (para declaração positiva)"
+        ]
+      },
+      "financials": {
+        "cost_kz": 2000,
+        "currency": "Kz",
+        "payment_method": "RUPE",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Taxa de emissão da declaração."
+      },
+      "performance": {
+        "average_wait_time_minutes": 30,
+        "processing_time_days": 3,
+        "success_rate_percent": 90,
+        "notes": "Entrega normalmente em 1 a 3 dias úteis."
+      },
+      "legal_basis": {
+        "law_number": "Lei n.º 7/04",
+        "law_name": "Lei de Bases da Protecção Social",
+        "publication_date": "2004-10-15",
+        "article": "Art. 18.º a 25.º",
+        "url": "https://www.inss.gov.ao"
+      },
+      "validity_period": null,
+      "related_services": [
+        "AO-SER-001",
+        "AO-SER-003"
+      ]
+    },
+    {
+      "id": "AO-SER-TRB-006",
+      "external_id": "INSS-SUBSIDIO-DESEMPREGO-2026",
+      "domain": "employment",
+      "name": "Subsídio de Desemprego",
+      "aliases": [
+        "prestação de desemprego",
+        "apoio desemprego",
+        "subsídio por cessação"
+      ],
+      "description": "Prestação pecuniária atribuída a trabalhadores que perderam involuntariamente o emprego e que possuam período mínimo de contribuições ao INSS.",
+      "category": "Trabalho e Emprego",
+      "subcategory": "Trabalho e Emprego",
+      "priority": "alta",
+      "languages": [
+        "pt-AO"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": true,
+        "completeness_score": 69,
+        "confidence_score": 35,
+        "criteria": {
+          "cost_verified": true,
+          "website_verified": false,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "coordinates_are_reference_only_not_verified",
+          "corrupted_legal_basis_quarantined",
+          "corrupted_validity_period_quarantined",
+          "missing_official_website",
+          "missing_direct_contact"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "MAPTSS, INSS, IGT",
+        "source_file": "data/raw/services/employment.json",
+        "source_url": null,
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "needs_review",
+        "change_notes": [
+          "Lista provinces_served normalizada para nomenclatura canónica.",
+          "Base legal desalinhada removida da publicação e movida para quarentena.",
+          "Período de validade desalinhado removido da publicação e movido para quarentena."
+        ]
+      },
+      "provider": {
+        "name": "Instituto Nacional de Segurança Social",
+        "acronym": "INSS",
+        "ministry": "MAPTSS",
+        "website": null,
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": null,
+        "channel_name": "Balcão INSS",
+        "channel_type": "presencial"
+      },
+      "operating_hours": {
+        "raw": "Segunda a Sexta: 08:00 - 15:30",
+        "reliable": true,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": [
+          {
+            "days": [
+              "MON",
+              "TUE",
+              "WED",
+              "THU",
+              "FRI"
+            ],
+            "opens": "08:00",
+            "closes": "15:30"
+          }
+        ]
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "Delegações do INSS.",
+        "coordinates": {
+          "latitude": -8.835,
+          "longitude": 13.234,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "INSS Sede, Luanda"
+        },
+        "service_centers_referenced": [
+          "INSS-SEDE-01"
+        ]
+      },
+      "availability": {
+        "online_available": false,
+        "online_mode": "none",
+        "online_urls": [],
+        "app_channels": [],
+        "notes": "Pedido presencial nas delegações do INSS."
+      },
+      "requirements": {
+        "eligibility": "Trabalhadores despedidos involuntariamente com mínimo de 12 meses de contribuições consecutivas nos últimos 24 meses. Deve estar inscrito no Centro de Emprego.",
+        "mandatory_documents": [
+          {
+            "name": "Bilhete de Identidade",
+            "format": "original",
+            "note": null
+          },
+          {
+            "name": "Cartão de Beneficiário INSS",
+            "format": "original",
+            "note": null
+          },
+          {
+            "name": "Carta de Despedimento",
+            "format": "original",
+            "note": "Ou documento comprovativo da cessação involuntária."
+          },
+          {
+            "name": "Comprovativo de Inscrição no Centro de Emprego",
+            "format": "original",
+            "note": "Inscrição obrigatória como candidato a emprego."
+          },
+          {
+            "name": "Últimos recibos de salário",
+            "format": "copy",
+            "note": "Dos últimos 3 meses."
+          }
+        ],
+        "optional_documents": []
+      },
+      "process": {
+        "steps": [
+          "1. Inscrever-se no Centro de Emprego como candidato a emprego.",
+          "2. Dirigir-se à delegação do INSS com documentação.",
+          "3. Preencher requerimento de subsídio de desemprego.",
+          "4. Análise do histórico de contribuições e motivo de cessação.",
+          "5. Aprovação e início do pagamento mensal."
+        ],
+        "checklist": [
+          "BI e cartão INSS",
+          "Carta de despedimento",
+          "Inscrição no Centro de Emprego",
+          "Mínimo 12 meses de contribuições"
+        ]
+      },
+      "financials": {
+        "cost_kz": 0,
+        "currency": "Kz",
+        "payment_method": "Gratuito",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Serviço gratuito. O subsídio corresponde a uma percentagem da remuneração média. Duração máxima variável conforme tempo de contribuição."
+      },
+      "performance": {
+        "average_wait_time_minutes": 60,
+        "processing_time_days": 30,
+        "success_rate_percent": 65,
+        "notes": "Processamento em 15 a 30 dias. Taxa de rejeição elevada por contribuições insuficientes ou despedimento voluntário."
+      },
+      "legal_basis": null,
+      "validity_period": null,
+      "related_services": [
+        "AO-SER-TRB-001",
+        "AO-SER-010"
+      ]
+    },
+    {
+      "id": "AO-SER-TRB-007",
+      "external_id": "INSS-MATERNIDADE-2026",
+      "domain": "employment",
+      "name": "Subsídio de Maternidade / Paternidade",
+      "aliases": [
+        "licença maternidade",
+        "subsídio parto",
+        "licença parental",
+        "licença paternidade"
+      ],
+      "description": "Prestação pecuniária durante o período de licença de maternidade (90 dias) ou paternidade, conforme Lei Geral do Trabalho (Lei n.º 7/15, art. 253.º).",
+      "category": "Trabalho e Emprego",
+      "subcategory": "Trabalho e Emprego",
+      "priority": "alta",
+      "languages": [
+        "pt-AO"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": true,
+        "completeness_score": 69,
+        "confidence_score": 35,
+        "criteria": {
+          "cost_verified": true,
+          "website_verified": false,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "coordinates_are_reference_only_not_verified",
+          "corrupted_legal_basis_quarantined",
+          "corrupted_validity_period_quarantined",
+          "missing_official_website",
+          "missing_direct_contact"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "MAPTSS, INSS, IGT",
+        "source_file": "data/raw/services/employment.json",
+        "source_url": null,
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "needs_review",
+        "change_notes": [
+          "Lista provinces_served normalizada para nomenclatura canónica.",
+          "Base legal desalinhada removida da publicação e movida para quarentena.",
+          "Período de validade desalinhado removido da publicação e movido para quarentena."
+        ]
+      },
+      "provider": {
+        "name": "Instituto Nacional de Segurança Social",
+        "acronym": "INSS",
+        "ministry": "MAPTSS",
+        "website": null,
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": null,
+        "channel_name": "Balcão INSS",
+        "channel_type": "presencial"
+      },
+      "operating_hours": {
+        "raw": "Segunda a Sexta: 08:00 - 15:30",
+        "reliable": true,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": [
+          {
+            "days": [
+              "MON",
+              "TUE",
+              "WED",
+              "THU",
+              "FRI"
+            ],
+            "opens": "08:00",
+            "closes": "15:30"
+          }
+        ]
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "Delegações do INSS.",
+        "coordinates": {
+          "latitude": -8.835,
+          "longitude": 13.234,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "INSS Sede, Luanda"
+        },
+        "service_centers_referenced": [
+          "INSS-SEDE-01"
+        ]
+      },
+      "availability": {
+        "online_available": false,
+        "online_mode": "none",
+        "online_urls": [],
+        "app_channels": [],
+        "notes": "Pedido presencial nas delegações do INSS."
+      },
+      "requirements": {
+        "eligibility": "Trabalhadoras com mínimo de 6 meses de contribuições ao INSS. Para paternidade, o pai tem direito a licença conforme a LGT.",
+        "mandatory_documents": [
+          {
+            "name": "Bilhete de Identidade",
+            "format": "original",
+            "note": "Da mãe ou pai."
+          },
+          {
+            "name": "Cartão de Beneficiário INSS",
+            "format": "original",
+            "note": null
+          },
+          {
+            "name": "Certidão de Nascimento da criança",
+            "format": "original",
+            "note": "Ou declaração hospitalar de nascimento."
+          },
+          {
+            "name": "Declaração da Entidade Empregadora",
+            "format": "original",
+            "note": "Confirmando o início da licença."
+          }
+        ],
+        "optional_documents": []
+      },
+      "process": {
+        "steps": [
+          "1. Comunicar à entidade empregadora o início da licença.",
+          "2. Obter declaração de nascimento ou certidão.",
+          "3. Dirigir-se à delegação do INSS com documentação.",
+          "4. Preencher requerimento de subsídio.",
+          "5. Análise e aprovação pelo INSS.",
+          "6. Pagamento do subsídio durante o período de licença."
+        ],
+        "checklist": [
+          "BI e cartão INSS",
+          "Certidão de nascimento da criança",
+          "Declaração do empregador",
+          "Mínimo 6 meses de contribuições"
+        ]
+      },
+      "financials": {
+        "cost_kz": 0,
+        "currency": "Kz",
+        "payment_method": "Gratuito",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Serviço gratuito. Subsídio corresponde a 100% da remuneração de referência durante 90 dias (maternidade)."
+      },
+      "performance": {
+        "average_wait_time_minutes": 45,
+        "processing_time_days": 15,
+        "success_rate_percent": 80,
+        "notes": "Processamento em 10 a 15 dias úteis."
+      },
+      "legal_basis": null,
+      "validity_period": null,
+      "related_services": [
+        "AO-SER-TRB-001"
+      ]
+    },
+    {
+      "id": "AO-SER-TRB-008",
+      "external_id": "MAPTSS-AMBULANTE-2026",
+      "domain": "employment",
+      "name": "Licença de Actividade Comercial Ambulante",
+      "aliases": [
+        "licença de vendedor ambulante",
+        "autorização comércio informal",
+        "licença zungueira",
+        "cartão de vendedor"
+      ],
+      "description": "Autorização para exercício de actividade comercial ambulante (comércio informal regulado), emitida pelas administrações municipais.",
+      "category": "Trabalho e Emprego",
+      "subcategory": "Trabalho e Emprego",
+      "priority": "media",
+      "languages": [
+        "pt-AO"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": true,
+        "completeness_score": 69,
+        "confidence_score": 10,
+        "criteria": {
+          "cost_verified": false,
+          "website_verified": false,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "coordinates_are_reference_only_not_verified",
+          "corrupted_legal_basis_quarantined",
+          "corrupted_validity_period_quarantined",
+          "cost_not_verified",
+          "missing_official_website",
+          "missing_direct_contact"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "MAPTSS, INSS, IGT",
+        "source_file": "data/raw/services/employment.json",
+        "source_url": null,
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "needs_review",
+        "change_notes": [
+          "Prioridade normalizada de 'Média' para 'media'.",
+          "Lista provinces_served normalizada para nomenclatura canónica.",
+          "Base legal desalinhada removida da publicação e movida para quarentena.",
+          "Período de validade desalinhado removido da publicação e movido para quarentena."
+        ]
+      },
+      "provider": {
+        "name": "Administração Municipal",
+        "acronym": null,
+        "ministry": "Ministério da Administração do Território",
+        "website": null,
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": null,
+        "channel_name": "Administração Municipal",
+        "channel_type": "presencial"
+      },
+      "operating_hours": {
+        "raw": "Segunda a Sexta: 08:00 - 15:00",
+        "reliable": true,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": [
+          {
+            "days": [
+              "MON",
+              "TUE",
+              "WED",
+              "THU",
+              "FRI"
+            ],
+            "opens": "08:00",
+            "closes": "15:00"
+          }
+        ]
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "Administração municipal da área onde se pretende exercer a actividade.",
+        "coordinates": {
+          "latitude": -8.8383,
+          "longitude": 13.2344,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "Referência: Administração Municipal"
+        },
+        "service_centers_referenced": []
+      },
+      "availability": {
+        "online_available": false,
+        "online_mode": "none",
+        "online_urls": [],
+        "app_channels": [],
+        "notes": "Pedido presencial na administração municipal."
+      },
+      "requirements": {
+        "eligibility": "Cidadãos maiores de 18 anos. Actividade deve ser exercida em zonas autorizadas pela administração municipal.",
+        "mandatory_documents": [
+          {
+            "name": "Bilhete de Identidade",
+            "format": "copy",
+            "note": null
+          },
+          {
+            "name": "Atestado de Residência",
+            "format": "original",
+            "note": null
+          },
+          {
+            "name": "Fotografias tipo passe",
+            "format": "physical",
+            "note": "2 unidades."
+          },
+          {
+            "name": "Atestado Médico",
+            "format": "original",
+            "note": "Para vendedores de alimentos."
+          }
+        ],
+        "optional_documents": []
+      },
+      "process": {
+        "steps": [
+          "1. Dirigir-se à administração municipal.",
+          "2. Preencher formulário de pedido de licença.",
+          "3. Entrega da documentação e fotografias.",
+          "4. Pagamento da taxa.",
+          "5. Emissão do cartão/licença de actividade ambulante."
+        ],
+        "checklist": [
+          "BI válido",
+          "Atestado de residência",
+          "Fotografias",
+          "Atestado médico (para alimentos)"
+        ]
+      },
+      "financials": {
+        "cost_kz": 3000,
+        "currency": "Kz",
+        "payment_method": "Numerário",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Valor varia conforme município. Taxa mensal ou trimestral."
+      },
+      "performance": {
+        "average_wait_time_minutes": 30,
+        "processing_time_days": 5,
+        "success_rate_percent": 85,
+        "notes": "Emissão normalmente em 3 a 5 dias úteis."
+      },
+      "legal_basis": null,
+      "validity_period": null,
+      "related_services": [
+        "AO-SER-TRB-007"
+      ]
+    },
+    {
+      "id": "AO-SER-TRB-009",
+      "external_id": "INEFOP-CERTIFICACAO-2026",
+      "domain": "employment",
+      "name": "Certificação de Competências Profissionais",
+      "aliases": [
+        "certificado profissional",
+        "validação de competências",
+        "reconhecimento profissional",
+        "INEFOP certificado"
+      ],
+      "description": "Reconhecimento e certificação formal de competências profissionais adquiridas por via formal, não-formal ou experiência profissional, emitido pelo INEFOP.",
+      "category": "Trabalho e Emprego",
+      "subcategory": "Trabalho e Emprego",
+      "priority": "media",
+      "languages": [
+        "pt-AO"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": true,
+        "completeness_score": 69,
+        "confidence_score": 10,
+        "criteria": {
+          "cost_verified": false,
+          "website_verified": false,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "coordinates_are_reference_only_not_verified",
+          "corrupted_legal_basis_quarantined",
+          "corrupted_validity_period_quarantined",
+          "cost_not_verified",
+          "missing_official_website",
+          "missing_direct_contact"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "MAPTSS, INSS, IGT",
+        "source_file": "data/raw/services/employment.json",
+        "source_url": null,
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "needs_review",
+        "change_notes": [
+          "Prioridade normalizada de 'Média' para 'media'.",
+          "Lista provinces_served normalizada para nomenclatura canónica.",
+          "Base legal desalinhada removida da publicação e movida para quarentena.",
+          "Período de validade desalinhado removido da publicação e movido para quarentena."
+        ]
+      },
+      "provider": {
+        "name": "Instituto Nacional de Emprego e Formação Profissional",
+        "acronym": "INEFOP",
+        "ministry": "MAPTSS",
+        "website": null,
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": null,
+        "channel_name": "INEFOP",
+        "channel_type": "presencial"
+      },
+      "operating_hours": {
+        "raw": "Segunda a Sexta: 08:00 - 15:30",
+        "reliable": true,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": [
+          {
+            "days": [
+              "MON",
+              "TUE",
+              "WED",
+              "THU",
+              "FRI"
+            ],
+            "opens": "08:00",
+            "closes": "15:30"
+          }
+        ]
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "Centros de Formação Profissional do INEFOP.",
+        "coordinates": {
+          "latitude": -8.84,
+          "longitude": 13.23,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "INEFOP Sede, Luanda"
+        },
+        "service_centers_referenced": [
+          "INEFOP-SEDE-01"
+        ]
+      },
+      "availability": {
+        "online_available": false,
+        "online_mode": "none",
+        "online_urls": [],
+        "app_channels": [],
+        "notes": "Processo presencial nos centros de formação do INEFOP."
+      },
+      "requirements": {
+        "eligibility": "Trabalhadores com experiência profissional comprovada ou que tenham concluído formação profissional.",
+        "mandatory_documents": [
+          {
+            "name": "Bilhete de Identidade",
+            "format": "copy",
+            "note": null
+          },
+          {
+            "name": "Comprovativo de experiência profissional",
+            "format": "original",
+            "note": "Declarações de empregadores anteriores ou actuais."
+          },
+          {
+            "name": "Certificados de formação",
+            "format": "original",
+            "note": "Cursos profissionais realizados, quando aplicável."
+          },
+          {
+            "name": "Fotografias tipo passe",
+            "format": "physical",
+            "note": "2 unidades."
+          }
+        ],
+        "optional_documents": [
+          {
+            "name": "Certificado de Habilitações Académicas",
+            "format": "copy",
+            "note": "Quando disponível."
+          }
+        ]
+      },
+      "process": {
+        "steps": [
+          "1. Inscrição no centro de formação do INEFOP.",
+          "2. Avaliação de competências (teórica e/ou prática).",
+          "3. Realização de provas de avaliação.",
+          "4. Análise e deliberação pelo júri de certificação.",
+          "5. Emissão do certificado de competências profissionais."
+        ],
+        "checklist": [
+          "BI válido",
+          "Comprovativos de experiência",
+          "Certificados de formação (se disponíveis)",
+          "Fotografias"
+        ]
+      },
+      "financials": {
+        "cost_kz": 5000,
+        "currency": "Kz",
+        "payment_method": "RUPE",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Taxa de inscrição e avaliação. Programas de formação do INEFOP podem ser gratuitos."
+      },
+      "performance": {
+        "average_wait_time_minutes": 30,
+        "processing_time_days": 30,
+        "success_rate_percent": 75,
+        "notes": "Depende da área profissional e disponibilidade de avaliadores."
+      },
+      "legal_basis": null,
+      "validity_period": null,
+      "related_services": [
+        "AO-SER-TRB-001",
+        "AO-SER-TRB-008"
+      ]
+    },
+    {
+      "id": "AO-SER-TRB-010",
+      "external_id": "INSS-REGISTO-EMPREGADOR-2026",
+      "domain": "employment",
+      "name": "Registo de Entidades Empregadoras",
+      "aliases": [
+        "inscrição de empresa INSS",
+        "registo patronal",
+        "número de contribuinte empregador"
+      ],
+      "description": "Inscrição obrigatória da entidade empregadora no INSS, para efeitos de contribuições à Segurança Social dos seus trabalhadores.",
+      "category": "Trabalho e Emprego",
+      "subcategory": "Trabalho e Emprego",
+      "priority": "alta",
+      "languages": [
+        "pt-AO"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": true,
+        "completeness_score": 69,
+        "confidence_score": 35,
+        "criteria": {
+          "cost_verified": true,
+          "website_verified": false,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "coordinates_are_reference_only_not_verified",
+          "corrupted_legal_basis_quarantined",
+          "corrupted_validity_period_quarantined",
+          "missing_official_website",
+          "missing_direct_contact"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "MAPTSS, INSS, IGT",
+        "source_file": "data/raw/services/employment.json",
+        "source_url": null,
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "needs_review",
+        "change_notes": [
+          "Lista provinces_served normalizada para nomenclatura canónica.",
+          "Base legal desalinhada removida da publicação e movida para quarentena.",
+          "Período de validade desalinhado removido da publicação e movido para quarentena."
+        ]
+      },
+      "provider": {
+        "name": "Instituto Nacional de Segurança Social",
+        "acronym": "INSS",
+        "ministry": "MAPTSS",
+        "website": null,
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": null,
+        "channel_name": "Balcão INSS",
+        "channel_type": "presencial"
+      },
+      "operating_hours": {
+        "raw": "Segunda a Sexta: 08:00 - 15:30",
+        "reliable": true,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": [
+          {
+            "days": [
+              "MON",
+              "TUE",
+              "WED",
+              "THU",
+              "FRI"
+            ],
+            "opens": "08:00",
+            "closes": "15:30"
+          }
+        ]
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "Delegações do INSS.",
+        "coordinates": {
+          "latitude": -8.835,
+          "longitude": 13.234,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "INSS Sede, Luanda"
+        },
+        "service_centers_referenced": [
+          "INSS-SEDE-01"
+        ]
+      },
+      "availability": {
+        "online_available": false,
+        "online_mode": "none",
+        "online_urls": [],
+        "app_channels": [],
+        "notes": "Registo presencial nas delegações do INSS."
+      },
+      "requirements": {
+        "eligibility": "Todas as entidades empregadoras (públicas, privadas, ONG) com pelo menos um trabalhador por conta de outrem. Inscrição obrigatória.",
+        "mandatory_documents": [
+          {
+            "name": "Certidão de Registo Comercial",
+            "format": "original",
+            "note": "Da empresa."
+          },
+          {
+            "name": "NIF da empresa",
+            "format": "copy",
+            "note": null
+          },
+          {
+            "name": "Bilhete de Identidade do representante legal",
+            "format": "copy",
+            "note": null
+          },
+          {
+            "name": "Alvará Comercial",
+            "format": "copy",
+            "note": "Ou licença de actividade."
+          },
+          {
+            "name": "Lista de trabalhadores",
+            "format": "original",
+            "note": "Com dados pessoais e salários."
+          }
+        ],
+        "optional_documents": []
+      },
+      "process": {
+        "steps": [
+          "1. Dirigir-se à delegação do INSS com documentação da empresa.",
+          "2. Preencher formulário de inscrição de entidade empregadora.",
+          "3. Entrega da documentação e lista de trabalhadores.",
+          "4. Atribuição de número de contribuinte empregador.",
+          "5. Início das contribuições mensais (8% empregador + 3% trabalhador)."
+        ],
+        "checklist": [
+          "Registo comercial da empresa",
+          "NIF da empresa",
+          "BI do representante legal",
+          "Lista de trabalhadores com salários"
+        ]
+      },
+      "financials": {
+        "cost_kz": 0,
+        "currency": "Kz",
+        "payment_method": "Gratuito",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Inscrição gratuita. Contribuições mensais: 8% a cargo do empregador e 3% do trabalhador sobre a remuneração bruta."
+      },
+      "performance": {
+        "average_wait_time_minutes": 45,
+        "processing_time_days": 10,
+        "success_rate_percent": 85,
+        "notes": "Processamento em 5 a 10 dias úteis."
+      },
+      "legal_basis": null,
+      "validity_period": null,
+      "related_services": [
+        "AO-SER-003",
+        "AO-SER-001"
+      ]
+    },
+    {
+      "id": "AO-SER-TRB-011",
+      "external_id": "IGT-DENUNCIA-2026",
+      "domain": "employment",
+      "name": "Inquérito Laboral / Denúncia de Violação Laboral",
+      "aliases": [
+        "denúncia trabalho",
+        "reclamação laboral",
+        "inspecção do trabalho",
+        "queixa laboral"
+      ],
+      "description": "Mecanismo de denúncia de violações à legislação laboral (salários em atraso, despedimento ilegal, condições de trabalho inseguras, etc.) junto à Inspecção Geral do Trabalho.",
+      "category": "Trabalho e Emprego",
+      "subcategory": "Trabalho e Emprego",
+      "priority": "alta",
+      "languages": [
+        "pt-AO"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": true,
+        "completeness_score": 69,
+        "confidence_score": 35,
+        "criteria": {
+          "cost_verified": true,
+          "website_verified": false,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "coordinates_are_reference_only_not_verified",
+          "corrupted_legal_basis_quarantined",
+          "corrupted_validity_period_quarantined",
+          "missing_official_website",
+          "missing_direct_contact"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "MAPTSS, INSS, IGT",
+        "source_file": "data/raw/services/employment.json",
+        "source_url": null,
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "needs_review",
+        "change_notes": [
+          "Lista provinces_served normalizada para nomenclatura canónica.",
+          "Base legal desalinhada removida da publicação e movida para quarentena.",
+          "Período de validade desalinhado removido da publicação e movido para quarentena."
+        ]
+      },
+      "provider": {
+        "name": "Inspecção Geral do Trabalho",
+        "acronym": "IGT",
+        "ministry": "MAPTSS",
+        "website": null,
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": null,
+        "channel_name": "IGT Delegação Provincial",
+        "channel_type": "presencial"
+      },
+      "operating_hours": {
+        "raw": "Segunda a Sexta: 08:00 - 15:30",
+        "reliable": true,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": [
+          {
+            "days": [
+              "MON",
+              "TUE",
+              "WED",
+              "THU",
+              "FRI"
+            ],
+            "opens": "08:00",
+            "closes": "15:30"
+          }
+        ]
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "Delegações provinciais da IGT.",
+        "coordinates": {
+          "latitude": -8.8294,
+          "longitude": 13.2306,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "IGT Sede, Luanda"
+        },
+        "service_centers_referenced": [
+          "IGT-SEDE-01"
+        ]
+      },
+      "availability": {
+        "online_available": false,
+        "online_mode": "none",
+        "online_urls": [],
+        "app_channels": [],
+        "notes": "Denúncia presencial nas delegações da IGT. Também aceite por carta."
+      },
+      "requirements": {
+        "eligibility": "Qualquer trabalhador ou cidadão pode apresentar denúncia. A identidade do denunciante é protegida.",
+        "mandatory_documents": [
+          {
+            "name": "Bilhete de Identidade",
+            "format": "original",
+            "note": "Do denunciante (confidencial)."
+          },
+          {
+            "name": "Descrição dos factos",
+            "format": "original",
+            "note": "Relato escrito da situação denunciada."
+          }
+        ],
+        "optional_documents": [
+          {
+            "name": "Contrato de Trabalho",
+            "format": "copy",
+            "note": "Se disponível, para comprovar relação laboral."
+          },
+          {
+            "name": "Recibos de salário",
+            "format": "copy",
+            "note": "Para comprovar incumprimento salarial."
+          },
+          {
+            "name": "Fotografias ou provas",
+            "format": "digital",
+            "note": "Quando disponíveis."
+          }
+        ]
+      },
+      "process": {
+        "steps": [
+          "1. Dirigir-se à delegação provincial da IGT.",
+          "2. Preencher formulário de denúncia ou apresentar relato escrito.",
+          "3. Registo da denúncia pela IGT.",
+          "4. Instauração de inquérito laboral.",
+          "5. Inspecção à entidade empregadora.",
+          "6. Notificação ao denunciante do resultado."
+        ],
+        "checklist": [
+          "BI válido",
+          "Descrição clara dos factos",
+          "Nome e endereço da entidade empregadora",
+          "Provas documentais (se disponíveis)"
+        ]
+      },
+      "financials": {
+        "cost_kz": 0,
+        "currency": "Kz",
+        "payment_method": "Gratuito",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Serviço totalmente gratuito. A IGT pode aplicar multas à entidade empregadora se forem comprovadas violações."
+      },
+      "performance": {
+        "average_wait_time_minutes": 30,
+        "processing_time_days": 30,
+        "success_rate_percent": 70,
+        "notes": "Inquérito em 15 a 30 dias. Depende da complexidade do caso e do volume de denúncias."
+      },
+      "legal_basis": null,
+      "validity_period": null,
+      "related_services": [
+        "AO-SER-001",
+        "AO-SER-010"
+      ]
+    }
+  ]
+}
