@@ -1,0 +1,935 @@
+{
+  "angola_public_services_api_registry": {
+    "metadata": {
+      "registry_name": "Módulo de Saúde Pública",
+      "version": "3.3.0",
+      "last_updated_global": "2026-02-15",
+      "reference_period": "2026",
+      "base_currency": "Kz (Kwanza)",
+      "language_default": "pt-AO",
+      "data_authority": "Ministério da Saúde (MINSA) e Rede SIAC",
+      "status": "api_ready",
+      "last_updated": "2026-02-15"
+    },
+    "services": [
+      {
+        "id": "AO-SER-HLT-001",
+        "service_id_external": "DPS-SANIDADE-2026",
+        "service_name": "Emissão de Cartão de Sanidade",
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        },
+        "service_aliases": [
+          "cartão de saúde",
+          "boletim de sanidade"
+        ],
+        "context": {
+          "service_purpose": "Certificação do estado de saúde física e mental do cidadão para efeitos laborais ou académicos.",
+          "category": "Saúde Pública",
+          "service_priority": "Média"
+        },
+        "provider": {
+          "entity_full_name": "Direcção Provincial da Saúde",
+          "ministry": "Ministério da Saúde",
+          "institution_hours": "Segunda a Sexta: 08:00 - 15:30",
+          "location_notes": "Secções de Saúde nos Postos SIAC ou Centros Municipais de Saúde."
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "presencial",
+            "notes": "Requer exames presenciais. Sem formulários online disponíveis."
+          },
+          "jurisdiction": "Provincial",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Serviço descentralizado."
+        },
+        "financials": {
+          "cost_kz": 2500.0,
+          "currency": "Kz",
+          "payment_method": "Depósito Bancário / RUPE",
+          "notes": "Valor do selo/emissão administrativo. Custos de exames clínicos não incluídos (variável)."
+        },
+        "requirements": {
+          "eligibility_notes": "Cidadãos que necessitem comprovar aptidão física/mental.",
+          "mandatory_documents": [
+            {
+              "name": "Bilhete de Identidade",
+              "documents_format": "original",
+              "note": "Acompanhado de cópia."
+            },
+            {
+              "name": "Fotografias tipo passe",
+              "documents_format": "fisico",
+              "note": "2 unidades, fundo branco."
+            },
+            {
+              "name": "Boletim de Vacinas",
+              "documents_format": "original",
+              "note": "Atualizado."
+            },
+            {
+              "name": "Resultados de Exames Clínicos",
+              "documents_format": "original",
+              "note": "Raio-X Tórax, Análises de Fezes e Urina (realizados previamente)."
+            }
+          ],
+          "optional_documents": []
+        },
+        "process": {
+          "service_steps": [
+            "1. Realizar exames em laboratório/hospital.",
+            "2. Dirigir-se ao posto de saúde/SIAC com os resultados.",
+            "3. Avaliação pelo médico de serviço.",
+            "4. Pagamento da taxa de emissão.",
+            "5. Emissão e carimbo do Cartão de Sanidade."
+          ],
+          "checklist_summary": [
+            "Exames Prontos",
+            "BI",
+            "Fotos"
+          ]
+        },
+        "performance": {
+          "average_wait_time_minutes": 30,
+          "processing_time_days": 3,
+          "note": "De 3 a 5 dias úteis (depende da disponibilidade do médico para assinar)."
+        },
+        "legal_basis": {
+          "law_number": "Decreto Executivo n.º 122/01",
+          "law_name": "Regulamento de Emissão de Cartões de Sanidade",
+          "publication_date": "2001-03-16",
+          "article": "Art. 1.º a 6.º",
+          "url": "https://www.minsa.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": 1,
+          "renewable": true,
+          "renewal_advance_months": 1,
+          "notes": "Válido por 1 ano. Renovação requer novos exames."
+        },
+        "related_services": [
+          "AO-SER-001",
+          "AO-SER-HLT-002"
+        ]
+      },
+      {
+        "id": "AO-SER-HLT-002",
+        "service_id_external": "DNSP-VAC-INT-2026",
+        "service_name": "Certificado Internacional de Vacinação",
+        "service_aliases": [
+          "cartão amarelo",
+          "vacina febre amarela",
+          "certificado de viagem"
+        ],
+        "context": {
+          "service_purpose": "Documento oficial que comprova a vacinação contra Febre Amarela, obrigatório para viagens internacionais.",
+          "category": "Saúde Pública Internacional",
+          "service_priority": "Alta"
+        },
+        "provider": {
+          "entity_full_name": "Direcção Nacional de Saúde Pública",
+          "ministry": "Ministério da Saúde",
+          "location_notes": "Departamentos de Saúde Pública Provinciais e Posto de Saúde do Aeroporto Internacional."
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "presencial",
+            "notes": "Administração da vacina é presencial."
+          },
+          "jurisdiction": "Nacional"
+        },
+        "financials": {
+          "cost_kz": 2000.0,
+          "currency": "Kz",
+          "payment_method": "RUPE / Numerário (dependendo do posto)",
+          "notes": "Custo referente à emissão do certificado. A vacina é gratuita."
+        },
+        "requirements": {
+          "eligibility_notes": "Qualquer cidadão que pretenda viajar para zonas endémicas ou que exijam o certificado.",
+          "mandatory_documents": [
+            {
+              "name": "Bilhete de Identidade ou Passaporte",
+              "documents_format": "original",
+              "note": ""
+            },
+            {
+              "name": "Comprovativo de Vacinação anterior",
+              "documents_format": "original",
+              "note": "Se apenas for solicitar a transcrição/segunda via."
+            }
+          ],
+          "optional_documents": []
+        },
+        "process": {
+          "service_steps": [
+            "1. Dirigir-se ao posto de vacinação internacional.",
+            "2. Apresentar documento de identificação.",
+            "3. Toma da vacina (se necessário).",
+            "4. Pagamento da taxa do cartão.",
+            "5. Registo e entrega do certificado."
+          ],
+          "checklist_summary": [
+            "Passaporte/BI",
+            "Dinheiro para taxa"
+          ]
+        },
+        "performance": {
+          "average_wait_time_minutes": 20,
+          "processing_time_days": 0,
+          "note": "Imediato."
+        },
+        "legal_basis": {
+          "law_number": "Regulamento Sanitário Internacional (RSI 2005)",
+          "law_name": "RSI da OMS, adoptado por Angola",
+          "publication_date": "2005-05-23",
+          "article": "Art. 36.º (Certificados de Vacinação)",
+          "url": "https://www.who.int"
+        },
+        "validity_period": {
+          "duration_years": 10,
+          "renewable": true,
+          "renewal_advance_months": 0,
+          "notes": "Validade vitalícia para a vacina. Certificado válido 10 anos (OMS)."
+        },
+        "related_services": [
+          "AO-SER-002",
+          "AO-SER-HLT-001"
+        ],
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        }
+      },
+      {
+        "id": "AO-SER-HLT-003",
+        "service_id_external": "MINSA-COVID-DIGITAL",
+        "service_name": "Certificado Digital COVID-19",
+        "service_aliases": [
+          "certificado vacina covid"
+        ],
+        "context": {
+          "service_purpose": "Emissão de comprovativo eletrónico de imunização contra o vírus SARS-CoV-2.",
+          "category": "Saúde Digital",
+          "service_priority": "Baixa",
+          "status_note": "Serviço pode estar descontinuado ou com disponibilidade reduzida pós-pandemia. Verificar junto ao MINSA."
+        },
+        "provider": {
+          "entity_full_name": "Ministério da Saúde",
+          "institution_website": "https://www.minsa.gov.ao",
+          "portal_note": "Portal vacina.gov.ao pode não estar operacional"
+        },
+        "availability": {
+          "online": {
+            "available": true,
+            "type": "total",
+            "url": "https://www.vacina.gov.ao",
+            "online_forms": [
+              "https://www.vacina.gov.ao"
+            ]
+          },
+          "jurisdiction": "Nacional"
+        },
+        "financials": {
+          "cost_kz": 0.0,
+          "currency": "Kz",
+          "notes": "Serviço Gratuito.",
+          "payment_method": "Gratuito"
+        },
+        "requirements": {
+          "mandatory_documents": [
+            {
+              "name": "Documento de Identificação",
+              "documents_format": "numero",
+              "note": "O mesmo usado no registo da vacina."
+            }
+          ]
+        },
+        "process": {
+          "service_steps": [
+            "1. Aceder ao portal vacina.gov.ao.",
+            "2. Inserir o número do documento.",
+            "3. Validar código SMS.",
+            "4. Descarregar PDF."
+          ],
+          "checklist_summary": [
+            "Número do BI"
+          ]
+        },
+        "performance": {
+          "processing_time_days": 0,
+          "note": "Imediato."
+        },
+        "legal_basis": {
+          "law_number": "Decreto Presidencial n.º 142/20",
+          "law_name": "Medidas de Prevenção e Controlo da COVID-19",
+          "publication_date": "2020-05-25",
+          "article": "Art. 3.º",
+          "url": "https://www.minsa.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": 1,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Validade variável conforme regulamentação vigente. Serviço pode estar descontinuado."
+        },
+        "related_services": [
+          "AO-SER-001",
+          "AO-SER-HLT-002"
+        ],
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        }
+      },
+      {
+        "id": "AO-SER-HLT-004",
+        "service_id_external": "JNS-JUNTA-MEDICA",
+        "service_name": "Homologação de Junta Médica Nacional",
+        "service_aliases": [
+          "junta médica",
+          "evacuação médica"
+        ],
+        "context": {
+          "service_purpose": "Avaliação clínica colegial para fins de reforma, licença prolongada ou tratamento no exterior.",
+          "category": "Medicina Legal e Perícias"
+        },
+        "provider": {
+          "entity_full_name": "Junta Nacional de Saúde",
+          "ministry": "Ministério da Saúde",
+          "institution_hours": "08:00 - 15:30"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "presencial"
+          },
+          "jurisdiction": "Nacional"
+        },
+        "financials": {
+          "cost_kz": 5000.0,
+          "currency": "Kz",
+          "payment_method": "RUPE",
+          "cost_verified": false,
+          "notes": "Valor de referência (estimado). Isento para evacuações de emergência aprovadas pelo estado. Confirmar valor atualizado junto à JNS."
+        },
+        "requirements": {
+          "mandatory_documents": [
+            {
+              "name": "Relatório Médico",
+              "documents_format": "original",
+              "note": "Detalhado, emitido pelo Hospital Assistente."
+            },
+            {
+              "name": "Requerimento",
+              "documents_format": "original",
+              "note": "Dirigido ao Presidente da JNS."
+            },
+            {
+              "name": "Bilhete de Identidade",
+              "documents_format": "original",
+              "note": ""
+            }
+          ]
+        },
+        "process": {
+          "service_steps": [
+            "1. Obter relatório clínico no hospital.",
+            "2. Submeter processo na Direcção Provincial ou JNS central.",
+            "3. Avaliação pela comissão médica.",
+            "4. Emissão do parecer/homologação."
+          ],
+          "checklist_summary": [
+            "Relatório Médico",
+            "Requerimento"
+          ]
+        },
+        "performance": {
+          "processing_time_days": 20,
+          "note": "15 a 30 dias para parecer regular."
+        },
+        "legal_basis": {
+          "law_number": "Decreto n.º 54/03",
+          "law_name": "Regulamento das Juntas de Saúde",
+          "publication_date": "2003-08-05",
+          "article": "Art. 2.º a 8.º",
+          "url": "https://www.minsa.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": 0,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Parecer pontual. Validade definida pela comissão médica."
+        },
+        "related_services": [
+          "AO-SER-001",
+          "AO-SER-HLT-001"
+        ],
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        }
+      },
+      {
+        "id": "AO-SER-HLT-005",
+        "service_id_external": "MINSA-ATESTADO-2026",
+        "service_name": "Emissão de Atestado Médico para Trabalho",
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        },
+        "service_aliases": [
+          "atestado médico",
+          "atestado para emprego",
+          "exame médico laboral",
+          "aptidão médica"
+        ],
+        "context": {
+          "service_purpose": "Certificação médica de aptidão física e mental para exercício de actividade profissional.",
+          "category": "Saúde Pública",
+          "service_priority": "Alta",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Centro de Saúde Municipal ou Hospital Provincial",
+          "ministry": "Ministério da Saúde",
+          "institution_hours": "Segunda a Sexta: 08:00 - 15:30",
+          "location_notes": "Centros de saúde municipais e hospitais provinciais."
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "presencial",
+            "notes": "Requer exame médico presencial."
+          },
+          "jurisdiction": "Provincial",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Serviço descentralizado."
+        },
+        "requirements": {
+          "eligibility_notes": "Trabalhadores ou candidatos a emprego que necessitem comprovar aptidão médica.",
+          "mandatory_documents": [
+            {
+              "name": "Bilhete de Identidade",
+              "documents_format": "original",
+              "note": "Válido."
+            },
+            {
+              "name": "Comprovativo de pagamento",
+              "documents_format": "original",
+              "note": "Taxa do atestado."
+            },
+            {
+              "name": "Fotografia tipo passe",
+              "documents_format": "fisico",
+              "note": "1 unidade."
+            }
+          ],
+          "optional_documents": [
+            {
+              "name": "Carta da entidade empregadora",
+              "note": "Especificando tipo de função pretendida."
+            }
+          ]
+        },
+        "process": {
+          "service_steps": [
+            "1. Dirigir-se ao centro de saúde.",
+            "2. Efectuar pagamento da taxa.",
+            "3. Exame médico geral (clínico).",
+            "4. Análises laboratoriais (sangue, urina) se necessário.",
+            "5. Emissão do atestado pelo médico."
+          ],
+          "checklist_summary": [
+            "BI válido",
+            "Taxa paga",
+            "1 fotografia"
+          ]
+        },
+        "financials": {
+          "cost_kz": 3500.0,
+          "currency": "Kz",
+          "payment_method": "Pagamento directo",
+          "cost_verified": false,
+          "cost_reference_year": 2026,
+          "notes": "Valor varia entre centros de saúde. Análises laboratoriais cobradas à parte."
+        },
+        "performance": {
+          "average_wait_time_minutes": 60,
+          "processing_time_days": 1,
+          "service_success_rate_percent": 95,
+          "note": "Emissão no próprio dia se análises não necessárias."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.839,
+            "longitude": 13.235,
+            "note": "Hospital Josina Machel (referência)"
+          },
+          "service_centers_referenced": [
+            "MINSA-LUANDA-01"
+          ]
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "Centro de Saúde",
+            "contact": "Presencial",
+            "type": "Presencial"
+          },
+          "last_reviewed": "2026-02-15",
+          "last_updated": "2026-02-15"
+        },
+        "legal_basis": {
+          "law_number": "Lei n.º 7/15",
+          "law_name": "Lei Geral do Trabalho (Exames Médicos Laborais)",
+          "publication_date": "2015-06-15",
+          "article": "Art. 85.º a 90.º",
+          "url": "https://www.governo.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": 0,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Validade de 90 dias para efeitos de contratação."
+        },
+        "related_services": [
+          "AO-SER-TRB-001",
+          "AO-SER-HLT-001",
+          "AO-SER-001"
+        ]
+      },
+      {
+        "id": "AO-SER-HLT-006",
+        "service_id_external": "MINSA-FARM-2026",
+        "service_name": "Licença de Abertura de Farmácia ou Posto Farmacêutico",
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        },
+        "service_aliases": [
+          "licença farmácia",
+          "abrir farmácia",
+          "alvará farmacêutico",
+          "licença posto farmacêutico"
+        ],
+        "context": {
+          "service_purpose": "Autorização para abertura e funcionamento de farmácias e postos farmacêuticos no território angolano.",
+          "category": "Saúde Pública",
+          "service_priority": "Média",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Direcção Nacional de Medicamentos e Equipamentos (DNME)",
+          "acronym": "DNME",
+          "ministry": "Ministério da Saúde",
+          "institution_hours": "Segunda a Sexta: 08:00 - 15:30"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "presencial",
+            "notes": "Requer vistoria presencial do espaço."
+          },
+          "jurisdiction": "Nacional",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Pedido na Direcção Provincial da Saúde; aprovação centralizada na DNME."
+        },
+        "requirements": {
+          "eligibility_notes": "Farmacêutico licenciado com cédula profissional válida.",
+          "mandatory_documents": [
+            {
+              "name": "Requerimento",
+              "documents_format": "original",
+              "note": "Dirigido ao Director Nacional."
+            },
+            {
+              "name": "Cédula profissional do farmacêutico",
+              "documents_format": "cópia autenticada",
+              "note": "Director técnico."
+            },
+            {
+              "name": "Planta do espaço",
+              "documents_format": "original",
+              "note": "Com parecer técnico."
+            },
+            {
+              "name": "Alvará comercial",
+              "documents_format": "cópia autenticada",
+              "note": "Da entidade promotora."
+            },
+            {
+              "name": "NIF",
+              "documents_format": "cópia",
+              "note": "Pessoa singular ou colectiva."
+            },
+            {
+              "name": "Registo Criminal",
+              "documents_format": "original",
+              "note": "Do requerente."
+            }
+          ],
+          "optional_documents": []
+        },
+        "process": {
+          "service_steps": [
+            "1. Submeter requerimento na Direcção Provincial da Saúde.",
+            "2. Vistoria do espaço pela comissão técnica.",
+            "3. Parecer técnico da DNME.",
+            "4. Emissão do alvará de funcionamento.",
+            "5. Registo na Ordem dos Farmacêuticos."
+          ],
+          "checklist_summary": [
+            "Cédula profissional",
+            "Planta aprovada",
+            "Alvará comercial",
+            "NIF",
+            "Registo criminal"
+          ]
+        },
+        "financials": {
+          "cost_kz": 80000.0,
+          "currency": "Kz",
+          "payment_method": "RUPE",
+          "cost_verified": false,
+          "cost_reference_year": 2026,
+          "notes": "Taxa varia conforme tipo (farmácia ou posto farmacêutico)."
+        },
+        "performance": {
+          "average_wait_time_minutes": 60,
+          "processing_time_days": 60,
+          "service_success_rate_percent": 70,
+          "note": "Processo inclui vistoria obrigatória."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.838,
+            "longitude": 13.235,
+            "note": "DNME Sede, Luanda"
+          },
+          "service_centers_referenced": [
+            "DNME-SEDE-01"
+          ]
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "DNME",
+            "contact": "Presencial",
+            "type": "Presencial"
+          },
+          "last_reviewed": "2026-02-15",
+          "last_updated": "2026-02-15"
+        },
+        "legal_basis": {
+          "law_number": "Decreto Executivo n.º 248/10",
+          "law_name": "Regulamento de Licenciamento de Estabelecimentos Farmacêuticos",
+          "publication_date": "2010-10-27",
+          "article": "Art. 3.º a 15.º",
+          "url": "https://www.minsa.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": 3,
+          "renewable": true,
+          "renewal_advance_months": 3,
+          "notes": "Alvará válido 3 anos, renovável com vistoria."
+        },
+        "related_services": [
+          "AO-SER-003",
+          "AO-SER-016"
+        ]
+      },
+      {
+        "id": "AO-SER-HLT-007",
+        "service_id_external": "MINSA-NASC-HOSP-2026",
+        "service_name": "Declaração de Nascimento Hospitalar",
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        },
+        "service_aliases": [
+          "declaração nascimento hospital",
+          "registo nascimento maternidade",
+          "declaração de nascido vivo"
+        ],
+        "context": {
+          "service_purpose": "Emissão de declaração de nascimento pela unidade hospitalar para efeitos de registo civil.",
+          "category": "Saúde Pública",
+          "service_priority": "Alta",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Maternidades e Hospitais com Serviço de Obstetrícia",
+          "ministry": "Ministério da Saúde",
+          "institution_hours": "24 horas (Urgência/Maternidade)"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "presencial",
+            "notes": "Emitida automaticamente na unidade hospitalar onde ocorre o parto."
+          },
+          "jurisdiction": "Nacional",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Todas as maternidades e hospitais públicos e privados."
+        },
+        "requirements": {
+          "eligibility_notes": "Progenitores de criança nascida em unidade hospitalar.",
+          "mandatory_documents": [
+            {
+              "name": "Bilhete de Identidade da mãe",
+              "documents_format": "original",
+              "note": "Ou outro documento de identificação."
+            },
+            {
+              "name": "Bilhete de Identidade do pai",
+              "documents_format": "original",
+              "note": "Se presente para reconhecimento de paternidade."
+            },
+            {
+              "name": "Boletim de saúde pré-natal",
+              "documents_format": "original",
+              "note": "Se disponível."
+            }
+          ],
+          "optional_documents": [
+            {
+              "name": "Certidão de casamento",
+              "note": "Se progenitores casados."
+            }
+          ]
+        },
+        "process": {
+          "service_steps": [
+            "1. Parto realizado na unidade hospitalar.",
+            "2. Equipa médica preenche declaração de nascido vivo.",
+            "3. Progenitores assinam a declaração.",
+            "4. Hospital emite duas vias (pais e conservatória).",
+            "5. Pais dirigem-se à Conservatória para registo civil no prazo de 30 dias."
+          ],
+          "checklist_summary": [
+            "BI da mãe",
+            "BI do pai (opcional)",
+            "Boletim pré-natal"
+          ]
+        },
+        "financials": {
+          "cost_kz": 0.0,
+          "currency": "Kz",
+          "payment_method": "N/A",
+          "cost_verified": true,
+          "cost_reference_year": 2026,
+          "notes": "Declaração gratuita em unidades públicas."
+        },
+        "performance": {
+          "average_wait_time_minutes": 30,
+          "processing_time_days": 0,
+          "service_success_rate_percent": 99,
+          "note": "Emissão imediata após o parto."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.832,
+            "longitude": 13.238,
+            "note": "Maternidade Lucrécia Paím (referência)"
+          },
+          "service_centers_referenced": [
+            "MINSA-LUANDA-02"
+          ]
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "Serviço de Obstetrícia",
+            "contact": "Presencial",
+            "type": "Presencial"
+          },
+          "last_reviewed": "2026-02-15",
+          "last_updated": "2026-02-15"
+        },
+        "legal_basis": {
+          "law_number": "Lei n.º 10/15",
+          "law_name": "Lei do Registo Civil (Obrigação Hospitalar)",
+          "publication_date": "2015-06-17",
+          "article": "Art. 13.º a 18.º",
+          "url": "https://www.governo.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": 0,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Declaração válida por 30 dias para efeitos de registo civil."
+        },
+        "related_services": [
+          "AO-SER-015",
+          "AO-SER-001"
+        ]
+      },
+      {
+        "id": "AO-SER-HLT-008",
+        "service_id_external": "MINSA-CARTEIRA-PROF-2026",
+        "service_name": "Emissão de Carteira Profissional de Saúde",
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        },
+        "service_aliases": [
+          "carteira profissional médico",
+          "cédula profissional saúde",
+          "licença exercício medicina",
+          "registo profissional saúde"
+        ],
+        "context": {
+          "service_purpose": "Emissão de documento que autoriza o exercício de profissão de saúde (médicos, enfermeiros, farmacêuticos, técnicos).",
+          "category": "Saúde Pública",
+          "service_priority": "Alta",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Ordem dos Médicos de Angola / Ordem dos Enfermeiros / Ordem dos Farmacêuticos",
+          "ministry": "Ministério da Saúde",
+          "institution_hours": "Segunda a Sexta: 08:00 - 15:30"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "presencial",
+            "notes": "Pedido presencial na respectiva Ordem Profissional."
+          },
+          "jurisdiction": "Nacional",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Sedes das Ordens em Luanda; delegações provinciais."
+        },
+        "requirements": {
+          "eligibility_notes": "Profissionais de saúde com formação reconhecida em Angola.",
+          "mandatory_documents": [
+            {
+              "name": "Bilhete de Identidade",
+              "documents_format": "original",
+              "note": "Válido."
+            },
+            {
+              "name": "Diploma académico",
+              "documents_format": "cópia autenticada",
+              "note": "Medicina, Enfermagem, Farmácia ou Técnico de Saúde."
+            },
+            {
+              "name": "Certificado de equivalência",
+              "documents_format": "original",
+              "note": "Se diploma estrangeiro (via INAAREES)."
+            },
+            {
+              "name": "Fotografias tipo passe",
+              "documents_format": "fisico",
+              "note": "3 unidades, fundo branco."
+            },
+            {
+              "name": "Registo criminal",
+              "documents_format": "original",
+              "note": "Emitido nos últimos 90 dias."
+            }
+          ],
+          "optional_documents": [
+            {
+              "name": "Carta de recomendação",
+              "note": "De instituição onde exerceu ou estagiou."
+            }
+          ]
+        },
+        "process": {
+          "service_steps": [
+            "1. Requerer inscrição na Ordem Profissional competente.",
+            "2. Entregar documentação completa.",
+            "3. Análise e validação de qualificações.",
+            "4. Pagamento de taxa de inscrição e quota.",
+            "5. Emissão da carteira profissional.",
+            "6. Juramento profissional (médicos)."
+          ],
+          "checklist_summary": [
+            "BI válido",
+            "Diploma autenticado",
+            "3 fotografias",
+            "Registo criminal",
+            "Taxa paga"
+          ]
+        },
+        "financials": {
+          "cost_kz": 25000.0,
+          "currency": "Kz",
+          "payment_method": "Depósito/Pagamento directo",
+          "cost_verified": false,
+          "cost_reference_year": 2026,
+          "notes": "Inclui inscrição e primeira quota anual. Valores variam por Ordem."
+        },
+        "performance": {
+          "average_wait_time_minutes": 45,
+          "processing_time_days": 30,
+          "service_success_rate_percent": 90,
+          "note": "Prazo pode ser superior para diplomas estrangeiros."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.837,
+            "longitude": 13.233,
+            "note": "Ordem dos Médicos, Luanda"
+          },
+          "service_centers_referenced": [
+            "OMA-SEDE-01"
+          ]
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "Ordem Profissional",
+            "contact": "Presencial",
+            "type": "Presencial"
+          },
+          "last_reviewed": "2026-02-15",
+          "last_updated": "2026-02-15"
+        },
+        "legal_basis": {
+          "law_number": "Lei n.º 21G/92",
+          "law_name": "Estatuto da Ordem dos Médicos de Angola",
+          "publication_date": "1992-08-28",
+          "article": "Art. 15.º a 28.º",
+          "url": "https://www.minsa.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": null,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Carteira permanente. Quota anual obrigatória para manter exercício."
+        },
+        "related_services": [
+          "AO-SER-001",
+          "AO-SER-016",
+          "AO-SER-EDU-002"
+        ]
+      }
+    ]
+  }
+}
