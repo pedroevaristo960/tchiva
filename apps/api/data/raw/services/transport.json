@@ -1,0 +1,992 @@
+{
+  "angola_public_services_api_registry": {
+    "metadata": {
+      "registry_name": "Módulo de Transportes e Segurança Rodoviária",
+      "version": "3.3.0",
+      "last_updated_global": "2026-02-15",
+      "reference_period": "2026",
+      "base_currency": "Kz (Kwanza)",
+      "language_default": "pt-AO",
+      "data_authority": "DTSER (Polícia Nacional) e Conservatórias (Ministério da Justiça)",
+      "status": "api_ready",
+      "last_updated": "2026-02-15"
+    },
+    "services": [
+      {
+        "id": "AO-SER-TRP-001",
+        "service_id_external": "DTSER-CARTA-RENOV-2026",
+        "service_name": "Renovação da Carta de Condução",
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        },
+        "service_aliases": [
+          "renovar carta",
+          "revalidação carta",
+          "renovação de carta"
+        ],
+        "context": {
+          "service_purpose": "Revalidação do título de habilitação para conduzir veículos a motor após expiração da validade.",
+          "category": "Trânsito",
+          "service_priority": "Alta"
+        },
+        "provider": {
+          "entity_full_name": "Direcção de Trânsito e Segurança Rodoviária",
+          "acronym": "DTSER",
+          "ministry": "Ministério do Interior",
+          "institution_hours": "Segunda a Sexta: 08:00 - 15:30",
+          "website_verified": false,
+          "note": "Atendimento presencial nos postos SIAC e Direcções Provinciais de Trânsito"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "presencial",
+            "notes": "Requer recolha de dados biométricos presenciais. Sem formulários online disponíveis."
+          },
+          "jurisdiction": "Nacional",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Disponível em todas as Direcções Provinciais de Trânsito e SIAC."
+        },
+        "financials": {
+          "cost_kz": 40052.0,
+          "currency": "Kz",
+          "payment_method": "RUPE (Multicaixa)",
+          "cost_verified": true,
+          "cost_reference_year": 2026,
+          "urgency_details": {
+            "normal": "40.052,00 Kz (15 dias)",
+            "urgente": "Taxa adicional aplicável (sujeito a confirmação local)"
+          },
+          "notes": "Valor verificado. Inclui taxas de emissão e impostos de selo."
+        },
+        "requirements": {
+          "eligibility_notes": "Condutores com carta caducada ou a caducar nos próximos 6 meses.",
+          "mandatory_documents": [
+            {
+              "name": "Carta de Condução Original",
+              "documents_format": "original",
+              "note": "Caducada ou a caducar."
+            },
+            {
+              "name": "Bilhete de Identidade",
+              "documents_format": "original",
+              "note": "Válido."
+            },
+            {
+              "name": "Atestado Médico (Modelo 2)",
+              "documents_format": "original",
+              "note": "Com selo da Ordem dos Médicos."
+            },
+            {
+              "name": "Talão de Recenseamento Militar",
+              "documents_format": "copia",
+              "note": "Apenas para homens em idade militar (se aplicável)."
+            }
+          ],
+          "optional_documents": [
+            {
+              "name": "Exame Psicotécnico",
+              "documents_format": "original",
+              "note": "Obrigatório apenas para condutores profissionais (Pesados/Passageiros)."
+            }
+          ]
+        },
+        "process": {
+          "service_steps": [
+            "1. Realizar Exame Médico em clínica credenciada.",
+            "2. Dirigir-se a um posto DTSER ou SIAC.",
+            "3. Apresentar documentação e realizar biometria (foto/assinatura).",
+            "4. Pagamento da taxa via RUPE.",
+            "5. Levantamento da Guia Provisória.",
+            "6. Recebimento da Carta Definitiva."
+          ],
+          "checklist_summary": [
+            "Carta Antiga",
+            "BI",
+            "Atestado Médico",
+            "Dinheiro/Cartão para RUPE"
+          ]
+        },
+        "performance": {
+          "average_wait_time_minutes": 60,
+          "processing_time_days": 15,
+          "note": "Emissão de guia provisória é imediata."
+        },
+        "legal_basis": {
+          "law_number": "Lei n.º 5/08",
+          "law_name": "Código de Estrada (e Decreto n.º 82/08)",
+          "publication_date": "2008-06-29",
+          "article": "Art. 119.º a 128.º",
+          "url": "https://www.governo.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": 10,
+          "renewable": true,
+          "renewal_advance_months": 6,
+          "notes": "10 anos para condutores <60 anos. 5 anos para >60 anos."
+        },
+        "related_services": [
+          "AO-SER-001",
+          "AO-SER-HLT-001",
+          "AO-SER-TRP-002"
+        ]
+      },
+      {
+        "id": "AO-SER-TRP-002",
+        "service_id_external": "DTSER-CARTA-2VIA",
+        "service_name": "Segunda Via da Carta de Condução",
+        "service_aliases": [
+          "carta perdida",
+          "duplicado carta"
+        ],
+        "context": {
+          "service_purpose": "Emissão de duplicado por motivo de extravio, furto, roubo ou deterioração.",
+          "category": "Trânsito",
+          "service_priority": "Média"
+        },
+        "provider": {
+          "entity_full_name": "Direcção de Trânsito e Segurança Rodoviária",
+          "acronym": "DTSER",
+          "ministry": "Ministério do Interior"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "presencial"
+          },
+          "jurisdiction": "Nacional"
+        },
+        "financials": {
+          "cost_kz": 40052.0,
+          "currency": "Kz",
+          "payment_method": "RUPE",
+          "notes": "Mesmo valor da renovação."
+        },
+        "requirements": {
+          "eligibility_notes": "Titulares de carta válida extraviada.",
+          "mandatory_documents": [
+            {
+              "name": "Participação Policial",
+              "documents_format": "original",
+              "note": "Para casos de Roubo ou Furto."
+            },
+            {
+              "name": "Declaração de Extravio",
+              "documents_format": "original",
+              "note": "Para casos de perda simples (emitida no local ou notário)."
+            },
+            {
+              "name": "Bilhete de Identidade",
+              "documents_format": "original",
+              "note": "Válido."
+            }
+          ],
+          "optional_documents": []
+        },
+        "process": {
+          "service_steps": [
+            "1. Participar ocorrência à polícia (se roubo).",
+            "2. Ir ao posto DTSER/SIAC.",
+            "3. Biometria e Pagamento.",
+            "4. Emissão de Guia."
+          ],
+          "checklist_summary": [
+            "Participação Policial",
+            "BI"
+          ]
+        },
+        "performance": {
+          "average_wait_time_minutes": 45,
+          "processing_time_days": 15
+        },
+        "legal_basis": {
+          "law_number": "Lei n.º 5/08",
+          "law_name": "Código de Estrada",
+          "publication_date": "2008-06-29",
+          "article": "Art. 127.º (2ª via)",
+          "url": "https://www.governo.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": 10,
+          "renewable": true,
+          "renewal_advance_months": 6,
+          "notes": "Mesma validade da carta original substituída."
+        },
+        "related_services": [
+          "AO-SER-TRP-001",
+          "AO-SER-001"
+        ],
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        }
+      },
+      {
+        "id": "AO-SER-TRP-003",
+        "service_id_external": "DTSER-REG-INICIAL",
+        "service_name": "Atribuição de Matrícula (Primeiro Registo)",
+        "service_aliases": [
+          "matricular carro",
+          "livrete inicial"
+        ],
+        "context": {
+          "service_purpose": "Registo legal de veículo novo ou importado para circulação em via pública.",
+          "category": "Registo Automóvel"
+        },
+        "provider": {
+          "entity_full_name": "DTSER",
+          "ministry": "Ministério do Interior"
+        },
+        "financials": {
+          "cost_kz": 25000.0,
+          "currency": "Kz",
+          "cost_verified": false,
+          "notes": "Valor estimado de referência. Varia conforme cilindrada, categoria e tipo de veículo. Consultar tabela de emolumentos atualizada.",
+          "payment_method": "RUPE"
+        },
+        "requirements": {
+          "mandatory_documents": [
+            {
+              "name": "Despacho Aduaneiro / Nota de Liquidação",
+              "documents_format": "original",
+              "note": "Alfândegas."
+            },
+            {
+              "name": "Fatura de Compra e Venda",
+              "documents_format": "original",
+              "note": ""
+            },
+            {
+              "name": "Bilhete de Identidade do Proprietário",
+              "documents_format": "copia",
+              "note": ""
+            },
+            {
+              "name": "NIF",
+              "documents_format": "copia",
+              "note": ""
+            }
+          ]
+        },
+        "process": {
+          "service_steps": [
+            "1. Desalfandegamento.",
+            "2. Vistoria (se usado).",
+            "3. Emissão de Matrícula e Livrete."
+          ],
+          "checklist_summary": [
+            "Documentos Aduaneiros",
+            "Fatura"
+          ]
+        },
+        "performance": {
+          "processing_time_days": 30
+        },
+        "legal_basis": {
+          "law_number": "Lei n.º 5/08 e Decreto n.º 82/08",
+          "law_name": "Código de Estrada e Regulamento de Matrícula",
+          "publication_date": "2008-06-29",
+          "article": "Art. 106.º a 118.º",
+          "url": "https://www.governo.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": null,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Registo permanente. Livrete e matrícula sem prazo."
+        },
+        "related_services": [
+          "AO-SER-001",
+          "AO-SER-003",
+          "AO-SER-009"
+        ],
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "presencial",
+            "notes": "Processo exclusivamente presencial na Direcção Nacional de Viação e Trânsito ou delegações provinciais."
+          },
+          "jurisdiction": "Nacional",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Disponível em todas as Direcções Provinciais de Viação e Trânsito."
+        }
+      },
+      {
+        "id": "AO-SER-TRP-004",
+        "service_id_external": "DTSER-MUDANCA-PROP",
+        "service_name": "Transferência de Propriedade Automóvel",
+        "service_aliases": [
+          "mudança de nome livrete",
+          "venda de veículo"
+        ],
+        "context": {
+          "service_purpose": "Alteração do titular do veículo no registo oficial (Conservatória e DTSER).",
+          "category": "Registo Automóvel"
+        },
+        "provider": {
+          "entity_full_name": "Conservatória do Registo de Propriedade Automóvel",
+          "ministry": "Ministério da Justiça",
+          "institution_hours": "08:00 - 15:30"
+        },
+        "financials": {
+          "cost_kz": 15000.0,
+          "currency": "Kz",
+          "cost_verified": false,
+          "notes": "Valor estimado de referência. Soma de emolumentos da Conservatória + Taxas DTSER. Confirmar valores atualizados."
+        },
+        "requirements": {
+          "mandatory_documents": [
+            {
+              "name": "Modelo Único",
+              "documents_format": "original",
+              "note": "Preenchido e com assinaturas reconhecidas."
+            },
+            {
+              "name": "Livrete Original / Título de Propriedade",
+              "documents_format": "original",
+              "note": ""
+            },
+            {
+              "name": "Cópia dos BIs (Vendedor e Comprador)",
+              "documents_format": "copia",
+              "note": ""
+            }
+          ]
+        },
+        "process": {
+          "service_steps": [
+            "1. Reconhecimento de assinaturas no notário.",
+            "2. Entrada na Conservatória.",
+            "3. Emissão do Título.",
+            "4. Averbamento no Livrete (DTSER)."
+          ],
+          "checklist_summary": [
+            "Modelo Único",
+            "Livrete",
+            "BIs"
+          ]
+        },
+        "performance": {
+          "processing_time_days": 45
+        },
+        "legal_basis": {
+          "law_number": "Código do Registo Automóvel",
+          "law_name": "Código do Registo de Propriedade Automóvel",
+          "publication_date": "2003-02-11",
+          "article": "Art. 20.º a 35.º",
+          "url": "https://www.governo.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": null,
+          "renewable": false,
+          "renewal_advance_months": null,
+          "notes": "Transferência permanente. Novo título emitido."
+        },
+        "related_services": [
+          "AO-SER-006",
+          "AO-SER-001",
+          "AO-SER-TRP-003"
+        ],
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "presencial",
+            "notes": "Requer presença de ambas as partes (vendedor e comprador) ou representantes com procuração."
+          },
+          "jurisdiction": "Nacional",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Disponível em todas as Direcções Provinciais de Viação e Trânsito e Conservatórias."
+        }
+      },
+      {
+        "id": "AO-SER-TRP-005",
+        "service_id_external": "DTSER-EXAME-2026",
+        "service_name": "Exame de Condução para 1.ª Habilitação",
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        },
+        "service_aliases": [
+          "exame de condução",
+          "tirar carta",
+          "primeira carta",
+          "habilitação condução"
+        ],
+        "context": {
+          "service_purpose": "Realização de exame teórico e prático para obtenção de carta de condução pela primeira vez.",
+          "category": "Trânsito",
+          "service_priority": "Alta",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Direcção de Trânsito e Segurança Rodoviária",
+          "acronym": "DTSER",
+          "ministry": "Ministério do Interior",
+          "institution_hours": "Segunda a Sexta: 08:00 - 15:30",
+          "website_verified": false
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "presencial",
+            "notes": "Exames teórico e prático presenciais."
+          },
+          "jurisdiction": "Nacional",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Direcções Provinciais de Trânsito e postos SIAC habilitados."
+        },
+        "requirements": {
+          "eligibility_notes": "Cidadãos com idade mínima de 18 anos (Cat. B) ou 21 anos (Cat. C/D). Aprovação em escola de condução credenciada.",
+          "mandatory_documents": [
+            {
+              "name": "Bilhete de Identidade",
+              "documents_format": "original",
+              "note": "Válido."
+            },
+            {
+              "name": "Certificado de conclusão de escola de condução",
+              "documents_format": "original",
+              "note": "Escola credenciada pela DTSER."
+            },
+            {
+              "name": "Atestado médico",
+              "documents_format": "original",
+              "note": "Aptidão física e mental para condução."
+            },
+            {
+              "name": "Fotografias tipo passe",
+              "documents_format": "fisico",
+              "note": "4 unidades, fundo branco."
+            },
+            {
+              "name": "Comprovativo de pagamento",
+              "documents_format": "original",
+              "note": "Taxa de exame via RUPE."
+            }
+          ],
+          "optional_documents": []
+        },
+        "process": {
+          "service_steps": [
+            "1. Frequentar e concluir escola de condução credenciada.",
+            "2. Obter atestado médico de aptidão.",
+            "3. Inscrever-se para exame na DTSER.",
+            "4. Realizar exame teórico (código de estrada).",
+            "5. Se aprovado, realizar exame prático de condução.",
+            "6. Recolha de dados biométricos.",
+            "7. Levantamento da carta de condução provisória."
+          ],
+          "checklist_summary": [
+            "BI válido",
+            "Certificado escola de condução",
+            "Atestado médico",
+            "4 fotografias",
+            "Taxa paga"
+          ]
+        },
+        "financials": {
+          "cost_kz": 55000.0,
+          "currency": "Kz",
+          "payment_method": "RUPE",
+          "cost_verified": false,
+          "cost_reference_year": 2026,
+          "notes": "Taxa de exame. Custos de escola de condução não incluídos (variam entre 80.000-200.000 Kz)."
+        },
+        "performance": {
+          "average_wait_time_minutes": 120,
+          "processing_time_days": 30,
+          "service_success_rate_percent": 60,
+          "note": "Taxa de aprovação ~60% na 1.ª tentativa. Reprovados podem reagendar."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.837,
+            "longitude": 13.231,
+            "note": "DTSER Central, Luanda"
+          },
+          "service_centers_referenced": [
+            "SIAC-LUA-01"
+          ]
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "DTSER",
+            "contact": "Presencial",
+            "type": "Presencial"
+          },
+          "last_reviewed": "2026-02-15",
+          "last_updated": "2026-02-15"
+        },
+        "legal_basis": {
+          "law_number": "Lei n.º 5/08 e Decreto n.º 82/08",
+          "law_name": "Código de Estrada e Regulamento de Habilitação",
+          "publication_date": "2008-06-29",
+          "article": "Art. 119.º a 135.º",
+          "url": "https://www.governo.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": 10,
+          "renewable": true,
+          "renewal_advance_months": 6,
+          "notes": "Carta provisória 2 anos. Definitiva 10 anos (<60 anos) ou 5 anos (>60 anos)."
+        },
+        "related_services": [
+          "AO-SER-TRP-001",
+          "AO-SER-HLT-005",
+          "AO-SER-001"
+        ]
+      },
+      {
+        "id": "AO-SER-TRP-006",
+        "service_id_external": "DTSER-TAXI-2026",
+        "service_name": "Licença de Táxi / Transporte de Passageiros",
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        },
+        "service_aliases": [
+          "licença táxi",
+          "alvará táxi",
+          "transporte público passageiros",
+          "licença TCOV"
+        ],
+        "context": {
+          "service_purpose": "Obtenção de licença para prestação de serviço de transporte público de passageiros (táxi ou TCOV).",
+          "category": "Trânsito",
+          "service_priority": "Média",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Instituto Nacional dos Transportes Rodoviários",
+          "acronym": "INTR",
+          "ministry": "Ministério dos Transportes",
+          "institution_hours": "Segunda a Sexta: 08:00 - 15:30"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "presencial",
+            "notes": "Pedido presencial no INTR ou Direcção Provincial dos Transportes."
+          },
+          "jurisdiction": "Provincial",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Licença emitida pela autoridade de transportes da província de operação."
+        },
+        "requirements": {
+          "eligibility_notes": "Proprietário de veículo com carta de condução Cat. D e veículo inspeccionado.",
+          "mandatory_documents": [
+            {
+              "name": "Bilhete de Identidade",
+              "documents_format": "original",
+              "note": "Válido."
+            },
+            {
+              "name": "Carta de Condução Cat. D",
+              "documents_format": "cópia autenticada",
+              "note": "Válida."
+            },
+            {
+              "name": "Livrete do veículo",
+              "documents_format": "original",
+              "note": "Em nome do requerente."
+            },
+            {
+              "name": "Certificado de IPO",
+              "documents_format": "original",
+              "note": "Inspecção periódica obrigatória válida."
+            },
+            {
+              "name": "Seguro de responsabilidade civil",
+              "documents_format": "original",
+              "note": "Cobertura de passageiros."
+            },
+            {
+              "name": "NIF",
+              "documents_format": "cópia",
+              "note": "Pessoa singular ou colectiva."
+            }
+          ],
+          "optional_documents": [
+            {
+              "name": "Alvará comercial",
+              "note": "Se empresa de transportes."
+            }
+          ]
+        },
+        "process": {
+          "service_steps": [
+            "1. Dirigir-se ao INTR ou Direcção Provincial dos Transportes.",
+            "2. Entregar requerimento e documentação.",
+            "3. Vistoria do veículo.",
+            "4. Pagamento da taxa de licença.",
+            "5. Emissão do alvará de exploração.",
+            "6. Aplicação de dísticos e marcação do veículo."
+          ],
+          "checklist_summary": [
+            "BI válido",
+            "Carta Cat. D",
+            "Livrete",
+            "IPO válido",
+            "Seguro",
+            "NIF"
+          ]
+        },
+        "financials": {
+          "cost_kz": 35000.0,
+          "currency": "Kz",
+          "payment_method": "RUPE",
+          "cost_verified": false,
+          "cost_reference_year": 2026,
+          "notes": "Taxa anual. Valor varia conforme província e tipo de veículo."
+        },
+        "performance": {
+          "average_wait_time_minutes": 60,
+          "processing_time_days": 15,
+          "service_success_rate_percent": 80,
+          "note": "Depende de vistoria ao veículo."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.836,
+            "longitude": 13.233,
+            "note": "INTR Sede, Luanda"
+          },
+          "service_centers_referenced": [
+            "INTR-SEDE-01"
+          ]
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "INTR",
+            "contact": "Presencial",
+            "type": "Presencial"
+          },
+          "last_reviewed": "2026-02-15",
+          "last_updated": "2026-02-15"
+        },
+        "legal_basis": {
+          "law_number": "Lei n.º 14/10",
+          "law_name": "Lei dos Transportes Rodoviários",
+          "publication_date": "2010-07-14",
+          "article": "Art. 18.º a 30.º",
+          "url": "https://www.governo.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": 1,
+          "renewable": true,
+          "renewal_advance_months": 1,
+          "notes": "Licença anual, renovável com IPO válido."
+        },
+        "related_services": [
+          "AO-SER-TRP-003",
+          "AO-SER-TRP-005",
+          "AO-SER-009"
+        ]
+      },
+      {
+        "id": "AO-SER-TRP-007",
+        "service_id_external": "DTSER-IPO-2026",
+        "service_name": "Inspecção Periódica Obrigatória (IPO)",
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        },
+        "service_aliases": [
+          "inspecção veículo",
+          "IPO",
+          "revisão obrigatória",
+          "inspecção automóvel"
+        ],
+        "context": {
+          "service_purpose": "Inspecção técnica periódica obrigatória para verificação do estado de segurança e conformidade ambiental dos veículos.",
+          "category": "Trânsito",
+          "service_priority": "Alta",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Centros de Inspecção Automóvel (autorizados)",
+          "ministry": "Ministério dos Transportes",
+          "institution_hours": "Segunda a Sexta: 08:00 - 16:00"
+        },
+        "availability": {
+          "online": {
+            "available": false,
+            "type": "presencial",
+            "notes": "Inspecção presencial obrigatória."
+          },
+          "jurisdiction": "Nacional",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Centros de inspecção autorizados nas principais cidades."
+        },
+        "requirements": {
+          "eligibility_notes": "Veículos com mais de 4 anos de idade (ligeiros) ou todos os veículos pesados/transporte público.",
+          "mandatory_documents": [
+            {
+              "name": "Livrete do veículo",
+              "documents_format": "original",
+              "note": "Em nome do proprietário actual."
+            },
+            {
+              "name": "Seguro automóvel válido",
+              "documents_format": "original",
+              "note": "No mínimo responsabilidade civil."
+            },
+            {
+              "name": "Título de registo de propriedade",
+              "documents_format": "original",
+              "note": "Se diferente do livrete."
+            },
+            {
+              "name": "IVM pago",
+              "documents_format": "comprovativo",
+              "note": "Imposto sobre Veículos Motorizados do ano corrente."
+            }
+          ],
+          "optional_documents": []
+        },
+        "process": {
+          "service_steps": [
+            "1. Agendar inspecção no centro autorizado.",
+            "2. Apresentar veículo e documentação.",
+            "3. Inspecção visual e funcional (travões, luzes, emissões, etc.).",
+            "4. Emissão de relatório de inspecção.",
+            "5. Se aprovado: emissão de vinheta IPO. Se reprovado: prazo de 30 dias para reparação e reinspecção."
+          ],
+          "checklist_summary": [
+            "Livrete original",
+            "Seguro válido",
+            "IVM pago",
+            "Veículo em condições"
+          ]
+        },
+        "financials": {
+          "cost_kz": 8000.0,
+          "currency": "Kz",
+          "payment_method": "Pagamento directo",
+          "cost_verified": false,
+          "cost_reference_year": 2026,
+          "notes": "Valor para veículos ligeiros. Pesados: ~15.000 Kz. Reinspecção: ~4.000 Kz."
+        },
+        "performance": {
+          "average_wait_time_minutes": 45,
+          "processing_time_days": 0,
+          "service_success_rate_percent": 70,
+          "note": "Inspecção e resultado no próprio dia. ~30% reprovam na 1.ª vez."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.84,
+            "longitude": 13.228,
+            "note": "Centro de Inspecção de Viana (referência)"
+          },
+          "service_centers_referenced": [
+            "INTR-IPO-01"
+          ]
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "Centro de Inspecção",
+            "contact": "Presencial",
+            "type": "Presencial"
+          },
+          "last_reviewed": "2026-02-15",
+          "last_updated": "2026-02-15"
+        },
+        "legal_basis": {
+          "law_number": "Decreto n.º 82/08",
+          "law_name": "Regulamento do Código de Estrada (Inspecções)",
+          "publication_date": "2008-09-22",
+          "article": "Art. 140.º a 155.º",
+          "url": "https://www.governo.gov.ao"
+        },
+        "validity_period": {
+          "duration_years": 1,
+          "renewable": true,
+          "renewal_advance_months": 1,
+          "notes": "Inspecção anual para veículos com >4 anos. Bianual para veículos com 2-4 anos."
+        },
+        "related_services": [
+          "AO-SER-TRP-003",
+          "AO-SER-TRP-006",
+          "AO-SER-009"
+        ]
+      },
+      {
+        "id": "AO-SER-TRP-008",
+        "service_id_external": "ENSA-SEGURO-2026",
+        "service_name": "Seguro Automóvel Obrigatório (Responsabilidade Civil)",
+        "service_status": {
+          "active": true,
+          "suspended_until": null,
+          "deprecation_date": null
+        },
+        "service_aliases": [
+          "seguro carro",
+          "seguro obrigatório",
+          "seguro responsabilidade civil",
+          "seguro auto"
+        ],
+        "context": {
+          "service_purpose": "Contratação de seguro de responsabilidade civil automóvel, obrigatório por lei para todos os veículos em circulação.",
+          "category": "Trânsito",
+          "service_priority": "Alta",
+          "language_options": [
+            "Português"
+          ]
+        },
+        "provider": {
+          "entity_full_name": "Seguradoras autorizadas pela ARSEG",
+          "ministry": "Ministério das Finanças (via ARSEG)",
+          "institution_hours": "Segunda a Sexta: 08:00 - 17:00",
+          "note": "ENSA, AAA, Fidélidade Angola, Nossa Seguros, entre outras."
+        },
+        "availability": {
+          "online": {
+            "available": true,
+            "type": "mista",
+            "notes": "Algumas seguradoras permitem contratação online."
+          },
+          "jurisdiction": "Nacional",
+          "provinces_served": [
+            "Todas"
+          ],
+          "coverage_area_notes": "Balcões de seguradoras, mediadores e postos SIAC."
+        },
+        "requirements": {
+          "eligibility_notes": "Proprietário de veículo matriculado em Angola.",
+          "mandatory_documents": [
+            {
+              "name": "Bilhete de Identidade",
+              "documents_format": "original",
+              "note": "Do proprietário."
+            },
+            {
+              "name": "Livrete do veículo",
+              "documents_format": "original",
+              "note": "Com matrícula válida."
+            },
+            {
+              "name": "Carta de condução",
+              "documents_format": "cópia",
+              "note": "Do condutor habitual."
+            },
+            {
+              "name": "NIF",
+              "documents_format": "cópia",
+              "note": "Para emissão da apólice."
+            }
+          ],
+          "optional_documents": [
+            {
+              "name": "Apólice anterior",
+              "note": "Para transferência de bónus/desconto."
+            }
+          ]
+        },
+        "process": {
+          "service_steps": [
+            "1. Dirigir-se a seguradora autorizada ou mediador.",
+            "2. Apresentar documentação do veículo.",
+            "3. Escolher cobertura (obrigatória ou alargada).",
+            "4. Pagamento do prémio.",
+            "5. Emissão da apólice e carta verde.",
+            "6. Aplicação da vinheta de seguro no vidro."
+          ],
+          "checklist_summary": [
+            "BI do proprietário",
+            "Livrete",
+            "Carta de condução",
+            "NIF",
+            "Prémio disponível"
+          ]
+        },
+        "financials": {
+          "cost_kz": 15000.0,
+          "currency": "Kz",
+          "payment_method": "Multibanco / Depósito / Numerário",
+          "cost_verified": false,
+          "cost_reference_year": 2026,
+          "notes": "Prémio anual mínimo para ligeiros. Varia conforme cilindrada, uso e historial."
+        },
+        "performance": {
+          "average_wait_time_minutes": 30,
+          "processing_time_days": 0,
+          "service_success_rate_percent": 99,
+          "note": "Emissão imediata na maioria das seguradoras."
+        },
+        "logistics": {
+          "gps": {
+            "latitude": -8.838,
+            "longitude": 13.234,
+            "note": "ENSA Sede, Luanda"
+          },
+          "service_centers_referenced": [
+            "ENSA-SEDE-01",
+            "SIAC-LUA-01"
+          ]
+        },
+        "feedback_and_updates": {
+          "feedback": {
+            "channel_name": "Seguradora",
+            "contact": "Linha de apoio ao cliente",
+            "type": "Telefone / Email"
+          },
+          "last_reviewed": "2026-02-15",
+          "last_updated": "2026-02-15"
+        },
+        "legal_basis": {
+          "law_number": "Lei n.º 1/00",
+          "law_name": "Lei da Actividade Seguradora (Seguro Obrigatório)",
+          "publication_date": "2000-02-03",
+          "article": "Art. 92.º a 105.º",
+          "url": "https://www.arseg.ao"
+        },
+        "validity_period": {
+          "duration_years": 1,
+          "renewable": true,
+          "renewal_advance_months": 0,
+          "notes": "Apólice anual. Renovação automática se não cancelada."
+        },
+        "related_services": [
+          "AO-SER-TRP-003",
+          "AO-SER-TRP-007",
+          "AO-SER-009"
+        ]
+      }
+    ]
+  }
+}
