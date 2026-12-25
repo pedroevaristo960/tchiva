@@ -1,0 +1,2521 @@
+{
+  "domain": "migration",
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-24T08:32:48.503Z",
+  "source_version": "3.3.0",
+  "total_services": 12,
+  "publishable_services": 11,
+  "services": [
+    {
+      "id": "AO-SER-MIG-001",
+      "external_id": "SME-VISTO-TURISMO-2026",
+      "domain": "migration",
+      "name": "Visto de Turismo",
+      "aliases": [
+        "visto turístico",
+        "visto entrada",
+        "visto visitante",
+        "visto curta duração"
+      ],
+      "description": "Autorização de entrada e permanência temporária em Angola para fins turísticos, com duração máxima de 30 dias, prorrogável. Conforme Lei dos Estrangeiros (Lei n.º 2/07) e Decreto n.º 108/11.",
+      "category": "Migração e Fronteiras",
+      "subcategory": "Serviços Migratórios",
+      "priority": "alta",
+      "languages": [
+        "pt-AO",
+        "en"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": true,
+        "completeness_score": 100,
+        "confidence_score": 20,
+        "criteria": {
+          "cost_verified": false,
+          "website_verified": false,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "coordinates_are_reference_only_not_verified",
+          "cost_not_verified",
+          "website_not_verified"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "SME - Serviço de Migração e Estrangeiros",
+        "source_file": "data/raw/services/migration.json",
+        "source_url": "https://www.sme.gov.ao",
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "needs_review",
+        "change_notes": [
+          "Lista provinces_served normalizada para nomenclatura canónica."
+        ]
+      },
+      "provider": {
+        "name": "Serviço de Migração e Estrangeiros",
+        "acronym": "SME",
+        "ministry": "Ministério do Interior",
+        "website": "https://www.sme.gov.ao",
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": "https://www.sme.gov.ao/contactos",
+        "channel_name": "Portal SME",
+        "channel_type": "digital"
+      },
+      "operating_hours": {
+        "raw": "Segunda a Sexta: 08:00 - 15:30",
+        "reliable": true,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": [
+          {
+            "days": [
+              "MON",
+              "TUE",
+              "WED",
+              "THU",
+              "FRI"
+            ],
+            "opens": "08:00",
+            "closes": "15:30"
+          }
+        ]
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "SME sede, delegações provinciais e embaixadas/consulados de Angola no estrangeiro.",
+        "coordinates": {
+          "latitude": -8.8294,
+          "longitude": 13.2306,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "SME Sede Maianga, Luanda"
+        },
+        "service_centers_referenced": [
+          "SME-MAI-01"
+        ]
+      },
+      "availability": {
+        "online_available": true,
+        "online_mode": "partial",
+        "online_urls": [
+          "https://www.sme.gov.ao/vistos"
+        ],
+        "app_channels": [],
+        "notes": "Pedido de visto online no portal do SME. Recolha presencial ou em representação consular."
+      },
+      "requirements": {
+        "eligibility": "Cidadãos estrangeiros que pretendam visitar Angola para fins turísticos. Alguns países beneficiam de isenção de visto ou visto à chegada.",
+        "mandatory_documents": [
+          {
+            "name": "Passaporte válido",
+            "format": "original",
+            "note": "Mínimo 6 meses de validade e 2 páginas em branco."
+          },
+          {
+            "name": "Formulário de pedido de visto",
+            "format": "original",
+            "note": "Preenchido online ou em formulário físico."
+          },
+          {
+            "name": "Fotografias tipo passe",
+            "format": "physical",
+            "note": "2 unidades, fundo branco, recentes."
+          },
+          {
+            "name": "Comprovativo de meios de subsistência",
+            "format": "original",
+            "note": "Extracto bancário dos últimos 3 meses."
+          },
+          {
+            "name": "Reserva de hotel ou carta-convite",
+            "format": "original",
+            "note": "Carta-convite deve ser reconhecida notarialmente."
+          },
+          {
+            "name": "Bilhete de avião (ida e volta)",
+            "format": "copy",
+            "note": null
+          },
+          {
+            "name": "Certificado Internacional de Vacinação",
+            "format": "original",
+            "note": "Febre Amarela obrigatória."
+          }
+        ],
+        "optional_documents": [
+          {
+            "name": "Seguro de viagem",
+            "format": "copy",
+            "note": "Recomendado."
+          }
+        ]
+      },
+      "process": {
+        "steps": [
+          "1. Preencher formulário de pedido de visto online ou presencialmente.",
+          "2. Reunir documentação exigida.",
+          "3. Submeter pedido na embaixada/consulado ou portal SME.",
+          "4. Pagamento da taxa de visto.",
+          "5. Aguardar análise e aprovação (5 a 15 dias úteis).",
+          "6. Recolha do visto no passaporte."
+        ],
+        "checklist": [
+          "Passaporte válido (+6 meses)",
+          "Fotografias tipo passe",
+          "Comprovativo financeiro",
+          "Reserva de hotel ou carta-convite",
+          "Certificado de vacinação (Febre Amarela)"
+        ]
+      },
+      "financials": {
+        "cost_kz": 30000,
+        "currency": "Kz",
+        "payment_method": "RUPE / Pagamento consular (USD)",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Valor equivalente a ~120 USD. Pode variar conforme o país de origem. Taxa não reembolsável."
+      },
+      "performance": {
+        "average_wait_time_minutes": 30,
+        "processing_time_days": 10,
+        "success_rate_percent": 80,
+        "notes": "Prazo de 5 a 15 dias úteis. Pedidos urgentes podem ter taxa adicional."
+      },
+      "legal_basis": {
+        "law_number": "Lei n.º 2/07",
+        "law_name": "Regime Jurídico dos Estrangeiros em Angola",
+        "publication_date": "2007-08-31",
+        "article": "Art. 22.º a 30.º (Visto de Turismo)",
+        "url": "https://www.sme.gov.ao"
+      },
+      "validity_period": {
+        "duration_years": 0,
+        "renewable": true,
+        "renewal_advance_months": 0,
+        "notes": "30 dias, prorrogável por mais 30 dias (uma vez)."
+      },
+      "related_services": [
+        "AO-SER-HLT-002",
+        "AO-SER-MIG-004"
+      ]
+    },
+    {
+      "id": "AO-SER-MIG-002",
+      "external_id": "SME-VISTO-TRABALHO-2026",
+      "domain": "migration",
+      "name": "Visto de Trabalho",
+      "aliases": [
+        "visto laboral",
+        "visto profissional",
+        "work permit visa"
+      ],
+      "description": "Autorização de entrada e permanência para exercício de actividade laboral em Angola, com validade de 12 meses renováveis. Conforme Lei dos Estrangeiros (Lei n.º 2/07, art. 26.º).",
+      "category": "Migração e Fronteiras",
+      "subcategory": "Serviços Migratórios",
+      "priority": "alta",
+      "languages": [
+        "pt-AO",
+        "en"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": true,
+        "completeness_score": 100,
+        "confidence_score": 20,
+        "criteria": {
+          "cost_verified": false,
+          "website_verified": false,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "coordinates_are_reference_only_not_verified",
+          "cost_not_verified",
+          "website_not_verified",
+          "potential_semantic_overlap"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": [
+          "AO-SER-TRB-002"
+        ]
+      },
+      "provenance": {
+        "source_name": "SME - Serviço de Migração e Estrangeiros",
+        "source_file": "data/raw/services/migration.json",
+        "source_url": "https://www.sme.gov.ao",
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "needs_review",
+        "change_notes": [
+          "Lista provinces_served normalizada para nomenclatura canónica."
+        ]
+      },
+      "provider": {
+        "name": "Serviço de Migração e Estrangeiros",
+        "acronym": "SME",
+        "ministry": "Ministério do Interior",
+        "website": "https://www.sme.gov.ao",
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": "https://www.sme.gov.ao/contactos",
+        "channel_name": "Portal SME",
+        "channel_type": "digital"
+      },
+      "operating_hours": {
+        "raw": "Segunda a Sexta: 08:00 - 15:30",
+        "reliable": true,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": [
+          {
+            "days": [
+              "MON",
+              "TUE",
+              "WED",
+              "THU",
+              "FRI"
+            ],
+            "opens": "08:00",
+            "closes": "15:30"
+          }
+        ]
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "SME sede, delegações e representações consulares.",
+        "coordinates": {
+          "latitude": -8.8294,
+          "longitude": 13.2306,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "SME Sede Maianga, Luanda"
+        },
+        "service_centers_referenced": [
+          "SME-MAI-01"
+        ]
+      },
+      "availability": {
+        "online_available": true,
+        "online_mode": "partial",
+        "online_urls": [
+          "https://www.sme.gov.ao/vistos"
+        ],
+        "app_channels": [],
+        "notes": "Pré-registo online. Processo requer aprovação prévia de quota pelo MAPTSS."
+      },
+      "requirements": {
+        "eligibility": "Cidadãos estrangeiros com contrato de trabalho aprovado em Angola. Requer aprovação prévia de quota de trabalhador estrangeiro pelo MAPTSS.",
+        "mandatory_documents": [
+          {
+            "name": "Passaporte válido",
+            "format": "original",
+            "note": "Mínimo 6 meses de validade."
+          },
+          {
+            "name": "Contrato de Trabalho",
+            "format": "certified_copy",
+            "note": "Assinado pela entidade empregadora angolana."
+          },
+          {
+            "name": "Aprovação de quota MAPTSS",
+            "format": "original",
+            "note": "Documento de autorização de quota de trabalhador estrangeiro."
+          },
+          {
+            "name": "Certificado de Habilitações",
+            "format": "certified_copy",
+            "note": "Legalizado e apostilado no país de origem."
+          },
+          {
+            "name": "Registo Criminal",
+            "format": "certified_copy",
+            "note": "Do país de origem, legalizado."
+          },
+          {
+            "name": "Atestado Médico",
+            "format": "original",
+            "note": "Emitido nos últimos 3 meses."
+          },
+          {
+            "name": "Certificado Internacional de Vacinação",
+            "format": "original",
+            "note": "Febre Amarela."
+          },
+          {
+            "name": "Fotografias tipo passe",
+            "format": "physical",
+            "note": "2 unidades."
+          }
+        ],
+        "optional_documents": []
+      },
+      "process": {
+        "steps": [
+          "1. Entidade empregadora solicita quota de trabalhador estrangeiro ao MAPTSS.",
+          "2. Após aprovação da quota, pré-registo online no SME.",
+          "3. Submissão presencial da documentação na embaixada/consulado.",
+          "4. Pagamento das taxas.",
+          "5. Análise e emissão do visto (15 a 30 dias).",
+          "6. Aposição do visto no passaporte."
+        ],
+        "checklist": [
+          "Quota MAPTSS aprovada",
+          "Passaporte válido",
+          "Contrato de trabalho autenticado",
+          "Habilitações legalizadas",
+          "Registo criminal e atestado médico"
+        ]
+      },
+      "financials": {
+        "cost_kz": 150000,
+        "currency": "Kz",
+        "payment_method": "RUPE / Pagamento consular (USD)",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Valor aproximado. Inclui taxa de visto e emolumentos. Pago normalmente pela entidade empregadora."
+      },
+      "performance": {
+        "average_wait_time_minutes": 60,
+        "processing_time_days": 30,
+        "success_rate_percent": 70,
+        "notes": "Depende da aprovação de quota pelo MAPTSS. Processo total pode levar 30 a 60 dias."
+      },
+      "legal_basis": {
+        "law_number": "Lei n.º 2/07 e Decreto n.º 108/11",
+        "law_name": "Regime Jurídico dos Estrangeiros e Regulamento de Vistos",
+        "publication_date": "2007-08-31",
+        "article": "Art. 31.º a 38.º (Visto de Trabalho)",
+        "url": "https://www.sme.gov.ao"
+      },
+      "validity_period": {
+        "duration_years": 1,
+        "renewable": true,
+        "renewal_advance_months": 1,
+        "notes": "Validade conforme contrato de trabalho (máx. 1 ano, renovável)."
+      },
+      "related_services": [
+        "AO-SER-MIG-001",
+        "AO-SER-TRB-002",
+        "AO-SER-MIG-003"
+      ]
+    },
+    {
+      "id": "AO-SER-MIG-003",
+      "external_id": "SME-CARTAO-RESIDENTE-2026",
+      "domain": "migration",
+      "name": "Cartão de Residente",
+      "aliases": [
+        "título de residência",
+        "cartão de estrangeiro residente",
+        "CIRE",
+        "autorização de residência"
+      ],
+      "description": "Documento de identificação do cidadão estrangeiro com autorização de residência em Angola. Conforme Lei dos Estrangeiros (Lei n.º 2/07, art. 41.º) e regulamento.",
+      "category": "Migração e Fronteiras",
+      "subcategory": "Serviços Migratórios",
+      "priority": "alta",
+      "languages": [
+        "pt-AO"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": true,
+        "completeness_score": 100,
+        "confidence_score": 20,
+        "criteria": {
+          "cost_verified": false,
+          "website_verified": false,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "coordinates_are_reference_only_not_verified",
+          "cost_not_verified",
+          "website_not_verified"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "SME - Serviço de Migração e Estrangeiros",
+        "source_file": "data/raw/services/migration.json",
+        "source_url": "https://www.sme.gov.ao",
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "needs_review",
+        "change_notes": [
+          "Lista provinces_served normalizada para nomenclatura canónica."
+        ]
+      },
+      "provider": {
+        "name": "Serviço de Migração e Estrangeiros",
+        "acronym": "SME",
+        "ministry": "Ministério do Interior",
+        "website": "https://www.sme.gov.ao",
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": "https://www.sme.gov.ao/contactos",
+        "channel_name": "Portal SME",
+        "channel_type": "digital"
+      },
+      "operating_hours": {
+        "raw": "Segunda a Sexta: 08:00 - 15:30",
+        "reliable": true,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": [
+          {
+            "days": [
+              "MON",
+              "TUE",
+              "WED",
+              "THU",
+              "FRI"
+            ],
+            "opens": "08:00",
+            "closes": "15:30"
+          }
+        ]
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "SME sede e delegações provinciais.",
+        "coordinates": {
+          "latitude": -8.8294,
+          "longitude": 13.2306,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "SME Sede Maianga, Luanda"
+        },
+        "service_centers_referenced": [
+          "SME-MAI-01"
+        ]
+      },
+      "availability": {
+        "online_available": true,
+        "online_mode": "partial",
+        "online_urls": [
+          "https://www.sme.gov.ao"
+        ],
+        "app_channels": [],
+        "notes": "Agendamento online. Recolha biométrica presencial obrigatória."
+      },
+      "requirements": {
+        "eligibility": "Estrangeiros com visto de residência válido ou que preencham os requisitos legais de residência (vínculo laboral, familiar ou investimento).",
+        "mandatory_documents": [
+          {
+            "name": "Passaporte válido",
+            "format": "original",
+            "note": "Com visto de entrada válido."
+          },
+          {
+            "name": "Visto de residência",
+            "format": "original",
+            "note": "Averbado no passaporte."
+          },
+          {
+            "name": "Atestado Médico",
+            "format": "original",
+            "note": "Emitido em Angola, nos últimos 3 meses."
+          },
+          {
+            "name": "Registo Criminal angolano",
+            "format": "original",
+            "note": "Emitido pela PGR."
+          },
+          {
+            "name": "Comprovativo de meios de subsistência",
+            "format": "original",
+            "note": "Contrato de trabalho, declaração de empresa ou extracto bancário."
+          },
+          {
+            "name": "Fotografias tipo passe",
+            "format": "physical",
+            "note": "4 unidades, fundo branco."
+          },
+          {
+            "name": "Formulário de pedido",
+            "format": "original",
+            "note": "Preenchido."
+          }
+        ],
+        "optional_documents": []
+      },
+      "process": {
+        "steps": [
+          "1. Agendar atendimento no SME (online ou presencial).",
+          "2. Apresentar documentação completa.",
+          "3. Recolha de dados biométricos (impressões digitais e fotografia).",
+          "4. Pagamento das taxas via RUPE.",
+          "5. Análise do pedido pelo SME.",
+          "6. Emissão e entrega do cartão de residente."
+        ],
+        "checklist": [
+          "Passaporte com visto válido",
+          "Atestado médico e registo criminal angolano",
+          "Comprovativo de subsistência",
+          "Fotografias e formulário preenchido"
+        ]
+      },
+      "financials": {
+        "cost_kz": 50000,
+        "currency": "Kz",
+        "payment_method": "RUPE",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Taxa de emissão do cartão. Renovação tem custo similar."
+      },
+      "performance": {
+        "average_wait_time_minutes": 60,
+        "processing_time_days": 30,
+        "success_rate_percent": 75,
+        "notes": "Emissão em 15 a 30 dias úteis após recolha biométrica."
+      },
+      "legal_basis": {
+        "law_number": "Lei n.º 2/07",
+        "law_name": "Regime Jurídico dos Estrangeiros",
+        "publication_date": "2007-08-31",
+        "article": "Art. 40.º a 55.º (Autorização de Residência)",
+        "url": "https://www.sme.gov.ao"
+      },
+      "validity_period": {
+        "duration_years": 2,
+        "renewable": true,
+        "renewal_advance_months": 2,
+        "notes": "Autorização de residência temporária: 2 anos, renovável. Permanente: 5 anos após residência temporária."
+      },
+      "related_services": [
+        "AO-SER-MIG-002",
+        "AO-SER-MIG-001"
+      ]
+    },
+    {
+      "id": "AO-SER-MIG-004",
+      "external_id": "SME-PRORROGACAO-2026",
+      "domain": "migration",
+      "name": "Prorrogação de Permanência",
+      "aliases": [
+        "extensão de visto",
+        "prorrogação de visto",
+        "renovação de permanência",
+        "extensão de estadia"
+      ],
+      "description": "Extensão do período de permanência autorizado em Angola, para estrangeiros que necessitem ficar além do prazo inicial do visto. Conforme Lei dos Estrangeiros (Lei n.º 2/07).",
+      "category": "Migração e Fronteiras",
+      "subcategory": "Serviços Migratórios",
+      "priority": "media",
+      "languages": [
+        "pt-AO"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": true,
+        "completeness_score": 100,
+        "confidence_score": 20,
+        "criteria": {
+          "cost_verified": false,
+          "website_verified": false,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "coordinates_are_reference_only_not_verified",
+          "cost_not_verified",
+          "website_not_verified"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "SME - Serviço de Migração e Estrangeiros",
+        "source_file": "data/raw/services/migration.json",
+        "source_url": "https://www.sme.gov.ao",
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "needs_review",
+        "change_notes": [
+          "Prioridade normalizada de 'Média' para 'media'.",
+          "Lista provinces_served normalizada para nomenclatura canónica."
+        ]
+      },
+      "provider": {
+        "name": "Serviço de Migração e Estrangeiros",
+        "acronym": "SME",
+        "ministry": "Ministério do Interior",
+        "website": "https://www.sme.gov.ao",
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": "https://www.sme.gov.ao/contactos",
+        "channel_name": "Portal SME",
+        "channel_type": "digital"
+      },
+      "operating_hours": {
+        "raw": "Segunda a Sexta: 08:00 - 15:30",
+        "reliable": true,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": [
+          {
+            "days": [
+              "MON",
+              "TUE",
+              "WED",
+              "THU",
+              "FRI"
+            ],
+            "opens": "08:00",
+            "closes": "15:30"
+          }
+        ]
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "SME sede e delegações provinciais.",
+        "coordinates": {
+          "latitude": -8.8294,
+          "longitude": 13.2306,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "SME Sede Maianga, Luanda"
+        },
+        "service_centers_referenced": [
+          "SME-MAI-01"
+        ]
+      },
+      "availability": {
+        "online_available": false,
+        "online_mode": "none",
+        "online_urls": [],
+        "app_channels": [],
+        "notes": "Pedido presencial obrigatório nas delegações do SME."
+      },
+      "requirements": {
+        "eligibility": "Estrangeiros com visto válido que necessitem permanecer além do prazo autorizado. O pedido deve ser feito antes do vencimento do visto.",
+        "mandatory_documents": [
+          {
+            "name": "Passaporte válido",
+            "format": "original",
+            "note": "Com visto de entrada válido."
+          },
+          {
+            "name": "Formulário de pedido de prorrogação",
+            "format": "original",
+            "note": "Preenchido."
+          },
+          {
+            "name": "Justificação da prorrogação",
+            "format": "original",
+            "note": "Carta explicando o motivo da extensão."
+          },
+          {
+            "name": "Comprovativo de meios de subsistência",
+            "format": "original",
+            "note": "Extracto bancário ou carta do anfitrião."
+          },
+          {
+            "name": "Comprovativo de alojamento",
+            "format": "original",
+            "note": "Reserva de hotel ou declaração de acolhimento."
+          }
+        ],
+        "optional_documents": [
+          {
+            "name": "Bilhete de avião de regresso",
+            "format": "copy",
+            "note": "Com nova data de partida."
+          }
+        ]
+      },
+      "process": {
+        "steps": [
+          "1. Dirigir-se à delegação do SME antes do vencimento do visto.",
+          "2. Preencher formulário de pedido de prorrogação.",
+          "3. Apresentar documentação e justificação.",
+          "4. Pagamento da taxa de prorrogação via RUPE.",
+          "5. Análise e decisão pelo SME.",
+          "6. Averbamento da prorrogação no passaporte."
+        ],
+        "checklist": [
+          "Passaporte com visto ainda válido",
+          "Justificação escrita",
+          "Comprovativo financeiro e de alojamento",
+          "Pedido antes do vencimento do visto"
+        ]
+      },
+      "financials": {
+        "cost_kz": 20000,
+        "currency": "Kz",
+        "payment_method": "RUPE",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Taxa por período de prorrogação (normalmente 30 dias adicionais). Multa por estadia irregular se o visto já estiver expirado."
+      },
+      "performance": {
+        "average_wait_time_minutes": 45,
+        "processing_time_days": 5,
+        "success_rate_percent": 80,
+        "notes": "Processamento em 3 a 5 dias úteis."
+      },
+      "legal_basis": {
+        "law_number": "Lei n.º 2/07",
+        "law_name": "Regime Jurídico dos Estrangeiros",
+        "publication_date": "2007-08-31",
+        "article": "Art. 56.º a 60.º (Prorrogação)",
+        "url": "https://www.sme.gov.ao"
+      },
+      "validity_period": {
+        "duration_years": 0,
+        "renewable": false,
+        "renewal_advance_months": null,
+        "notes": "Prorrogação única de 30 dias (visto turismo) ou conforme tipo de visto."
+      },
+      "related_services": [
+        "AO-SER-MIG-001",
+        "AO-SER-MIG-003"
+      ]
+    },
+    {
+      "id": "AO-SER-MIG-005",
+      "external_id": "SME-VISTO-ESTUDO-2026",
+      "domain": "migration",
+      "name": "Visto de Estudo",
+      "aliases": [
+        "visto estudante",
+        "visto académico",
+        "student visa",
+        "visto de estudos"
+      ],
+      "description": "Autorização de entrada e permanência em Angola para fins de estudo em instituição de ensino reconhecida. Conforme Lei dos Estrangeiros (Lei n.º 2/07, art. 24.º).",
+      "category": "Migração e Fronteiras",
+      "subcategory": "Serviços Migratórios",
+      "priority": "media",
+      "languages": [
+        "pt-AO",
+        "en"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": true,
+        "completeness_score": 85,
+        "confidence_score": 10,
+        "criteria": {
+          "cost_verified": false,
+          "website_verified": false,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "coordinates_are_reference_only_not_verified",
+          "corrupted_legal_basis_quarantined",
+          "corrupted_validity_period_quarantined",
+          "cost_not_verified",
+          "website_not_verified"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "SME - Serviço de Migração e Estrangeiros",
+        "source_file": "data/raw/services/migration.json",
+        "source_url": "https://www.sme.gov.ao",
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "needs_review",
+        "change_notes": [
+          "Prioridade normalizada de 'Média' para 'media'.",
+          "Lista provinces_served normalizada para nomenclatura canónica.",
+          "Base legal desalinhada removida da publicação e movida para quarentena.",
+          "Período de validade desalinhado removido da publicação e movido para quarentena."
+        ]
+      },
+      "provider": {
+        "name": "Serviço de Migração e Estrangeiros",
+        "acronym": "SME",
+        "ministry": "Ministério do Interior",
+        "website": "https://www.sme.gov.ao",
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": "https://www.sme.gov.ao/contactos",
+        "channel_name": "Portal SME",
+        "channel_type": "digital"
+      },
+      "operating_hours": {
+        "raw": "Segunda a Sexta: 08:00 - 15:30",
+        "reliable": true,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": [
+          {
+            "days": [
+              "MON",
+              "TUE",
+              "WED",
+              "THU",
+              "FRI"
+            ],
+            "opens": "08:00",
+            "closes": "15:30"
+          }
+        ]
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "SME e representações consulares.",
+        "coordinates": {
+          "latitude": -8.8294,
+          "longitude": 13.2306,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "SME Sede Maianga, Luanda"
+        },
+        "service_centers_referenced": [
+          "SME-MAI-01"
+        ]
+      },
+      "availability": {
+        "online_available": true,
+        "online_mode": "partial",
+        "online_urls": [
+          "https://www.sme.gov.ao/vistos"
+        ],
+        "app_channels": [],
+        "notes": "Pré-registo online. Submissão em embaixada/consulado ou SME."
+      },
+      "requirements": {
+        "eligibility": "Cidadãos estrangeiros aceites em instituição de ensino angolana reconhecida pelo MES (Ministério do Ensino Superior).",
+        "mandatory_documents": [
+          {
+            "name": "Passaporte válido",
+            "format": "original",
+            "note": "Mínimo 6 meses de validade."
+          },
+          {
+            "name": "Carta de aceitação da instituição de ensino",
+            "format": "original",
+            "note": "Instituição reconhecida pelo MES."
+          },
+          {
+            "name": "Certificado de Habilitações",
+            "format": "certified_copy",
+            "note": "Do nível anterior de ensino, legalizado."
+          },
+          {
+            "name": "Comprovativo de meios de subsistência",
+            "format": "original",
+            "note": "Bolsa de estudo ou extracto bancário do patrocinador."
+          },
+          {
+            "name": "Registo Criminal",
+            "format": "certified_copy",
+            "note": "Do país de origem."
+          },
+          {
+            "name": "Atestado Médico",
+            "format": "original",
+            "note": "Incluindo teste de HIV."
+          },
+          {
+            "name": "Certificado Internacional de Vacinação",
+            "format": "original",
+            "note": "Febre Amarela."
+          },
+          {
+            "name": "Fotografias tipo passe",
+            "format": "physical",
+            "note": "2 unidades."
+          }
+        ],
+        "optional_documents": [
+          {
+            "name": "Comprovativo de alojamento",
+            "format": "original",
+            "note": "Residência universitária ou contrato de arrendamento."
+          }
+        ]
+      },
+      "process": {
+        "steps": [
+          "1. Obter carta de aceitação da instituição de ensino angolana.",
+          "2. Pré-registo online no portal do SME.",
+          "3. Submissão da documentação na embaixada/consulado.",
+          "4. Pagamento da taxa de visto.",
+          "5. Análise e emissão do visto (10 a 20 dias).",
+          "6. Após chegada, registo no SME para obtenção de título de residência de estudante."
+        ],
+        "checklist": [
+          "Carta de aceitação de instituição reconhecida",
+          "Passaporte válido",
+          "Comprovativos financeiros",
+          "Registo criminal e atestado médico",
+          "Certificado de vacinação"
+        ]
+      },
+      "financials": {
+        "cost_kz": 40000,
+        "currency": "Kz",
+        "payment_method": "RUPE / Pagamento consular (USD)",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Valor aproximado. Pode variar conforme representação consular."
+      },
+      "performance": {
+        "average_wait_time_minutes": 45,
+        "processing_time_days": 20,
+        "success_rate_percent": 75,
+        "notes": "10 a 20 dias úteis. Recomenda-se iniciar o processo com 2 meses de antecedência."
+      },
+      "legal_basis": null,
+      "validity_period": null,
+      "related_services": [
+        "AO-SER-MIG-003"
+      ]
+    },
+    {
+      "id": "AO-SER-MIG-006",
+      "external_id": "SME-VISTO-NEGOCIOS-2026",
+      "domain": "migration",
+      "name": "Visto de Negócios",
+      "aliases": [
+        "visto comercial",
+        "visto de negócio",
+        "business visa",
+        "visto empresarial"
+      ],
+      "description": "Autorização de entrada para actividades comerciais, reuniões empresariais, conferências ou prospecção de mercado em Angola, sem exercício de actividade laboral. Conforme Lei dos Estrangeiros (Lei n.º 2/07).",
+      "category": "Migração e Fronteiras",
+      "subcategory": "Serviços Migratórios",
+      "priority": "media",
+      "languages": [
+        "pt-AO",
+        "en"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": true,
+        "completeness_score": 85,
+        "confidence_score": 10,
+        "criteria": {
+          "cost_verified": false,
+          "website_verified": false,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "coordinates_are_reference_only_not_verified",
+          "corrupted_legal_basis_quarantined",
+          "corrupted_validity_period_quarantined",
+          "cost_not_verified",
+          "website_not_verified"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "SME - Serviço de Migração e Estrangeiros",
+        "source_file": "data/raw/services/migration.json",
+        "source_url": "https://www.sme.gov.ao",
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "needs_review",
+        "change_notes": [
+          "Prioridade normalizada de 'Média' para 'media'.",
+          "Lista provinces_served normalizada para nomenclatura canónica.",
+          "Base legal desalinhada removida da publicação e movida para quarentena.",
+          "Período de validade desalinhado removido da publicação e movido para quarentena."
+        ]
+      },
+      "provider": {
+        "name": "Serviço de Migração e Estrangeiros",
+        "acronym": "SME",
+        "ministry": "Ministério do Interior",
+        "website": "https://www.sme.gov.ao",
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": "https://www.sme.gov.ao/contactos",
+        "channel_name": "Portal SME",
+        "channel_type": "digital"
+      },
+      "operating_hours": {
+        "raw": "Segunda a Sexta: 08:00 - 15:30",
+        "reliable": true,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": [
+          {
+            "days": [
+              "MON",
+              "TUE",
+              "WED",
+              "THU",
+              "FRI"
+            ],
+            "opens": "08:00",
+            "closes": "15:30"
+          }
+        ]
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "Embaixadas e consulados de Angola no estrangeiro.",
+        "coordinates": {
+          "latitude": -8.8294,
+          "longitude": 13.2306,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "SME Sede Maianga, Luanda"
+        },
+        "service_centers_referenced": [
+          "SME-MAI-01"
+        ]
+      },
+      "availability": {
+        "online_available": true,
+        "online_mode": "partial",
+        "online_urls": [
+          "https://www.sme.gov.ao/vistos"
+        ],
+        "app_channels": [],
+        "notes": "Pré-registo online. Submissão em embaixada/consulado."
+      },
+      "requirements": {
+        "eligibility": "Cidadãos estrangeiros que pretendam realizar actividades comerciais de curta duração em Angola (até 30 dias).",
+        "mandatory_documents": [
+          {
+            "name": "Passaporte válido",
+            "format": "original",
+            "note": "Mínimo 6 meses de validade."
+          },
+          {
+            "name": "Carta-convite de empresa angolana",
+            "format": "original",
+            "note": "Com reconhecimento notarial, indicando motivo e duração da visita."
+          },
+          {
+            "name": "Comprovativo da actividade empresarial",
+            "format": "copy",
+            "note": "Registo comercial ou carta da empresa de origem."
+          },
+          {
+            "name": "Comprovativo de meios de subsistência",
+            "format": "original",
+            "note": "Extracto bancário."
+          },
+          {
+            "name": "Certificado Internacional de Vacinação",
+            "format": "original",
+            "note": "Febre Amarela."
+          },
+          {
+            "name": "Fotografias tipo passe",
+            "format": "physical",
+            "note": "2 unidades."
+          }
+        ],
+        "optional_documents": [
+          {
+            "name": "Bilhete de avião",
+            "format": "copy",
+            "note": "Ida e volta."
+          }
+        ]
+      },
+      "process": {
+        "steps": [
+          "1. Obter carta-convite de empresa angolana.",
+          "2. Pré-registo online no portal do SME.",
+          "3. Submissão da documentação na embaixada/consulado.",
+          "4. Pagamento da taxa de visto.",
+          "5. Análise e emissão (5 a 10 dias úteis).",
+          "6. Recolha do visto."
+        ],
+        "checklist": [
+          "Passaporte válido",
+          "Carta-convite notarial de empresa angolana",
+          "Comprovativo de actividade comercial",
+          "Meios de subsistência",
+          "Vacinação (Febre Amarela)"
+        ]
+      },
+      "financials": {
+        "cost_kz": 35000,
+        "currency": "Kz",
+        "payment_method": "RUPE / Pagamento consular (USD)",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Valor aproximado (~140 USD). Entradas múltiplas têm custo superior."
+      },
+      "performance": {
+        "average_wait_time_minutes": 30,
+        "processing_time_days": 10,
+        "success_rate_percent": 80,
+        "notes": "5 a 10 dias úteis."
+      },
+      "legal_basis": null,
+      "validity_period": null,
+      "related_services": [
+        "AO-SER-001",
+        "AO-SER-002"
+      ]
+    },
+    {
+      "id": "AO-SER-MIG-007",
+      "external_id": "SME-VISTO-MEDICO-2026",
+      "domain": "migration",
+      "name": "Visto de Tratamento Médico",
+      "aliases": [
+        "visto médico",
+        "visto saúde",
+        "visto tratamento",
+        "medical visa"
+      ],
+      "description": "Autorização de entrada em Angola para receber tratamento médico em unidade de saúde angolana. Conforme Lei dos Estrangeiros (Lei n.º 2/07).",
+      "category": "Migração e Fronteiras",
+      "subcategory": "Serviços Migratórios",
+      "priority": "media",
+      "languages": [
+        "pt-AO"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": true,
+        "completeness_score": 85,
+        "confidence_score": 10,
+        "criteria": {
+          "cost_verified": false,
+          "website_verified": false,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "coordinates_are_reference_only_not_verified",
+          "corrupted_legal_basis_quarantined",
+          "corrupted_validity_period_quarantined",
+          "cost_not_verified",
+          "website_not_verified"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "SME - Serviço de Migração e Estrangeiros",
+        "source_file": "data/raw/services/migration.json",
+        "source_url": "https://www.sme.gov.ao",
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "needs_review",
+        "change_notes": [
+          "Prioridade normalizada de 'Média' para 'media'.",
+          "Lista provinces_served normalizada para nomenclatura canónica.",
+          "Base legal desalinhada removida da publicação e movida para quarentena.",
+          "Período de validade desalinhado removido da publicação e movido para quarentena."
+        ]
+      },
+      "provider": {
+        "name": "Serviço de Migração e Estrangeiros",
+        "acronym": "SME",
+        "ministry": "Ministério do Interior",
+        "website": "https://www.sme.gov.ao",
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": "https://www.sme.gov.ao/contactos",
+        "channel_name": "Portal SME",
+        "channel_type": "digital"
+      },
+      "operating_hours": {
+        "raw": "Segunda a Sexta: 08:00 - 15:30",
+        "reliable": true,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": [
+          {
+            "days": [
+              "MON",
+              "TUE",
+              "WED",
+              "THU",
+              "FRI"
+            ],
+            "opens": "08:00",
+            "closes": "15:30"
+          }
+        ]
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "SME e representações consulares.",
+        "coordinates": {
+          "latitude": -8.8294,
+          "longitude": 13.2306,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "SME Sede Maianga, Luanda"
+        },
+        "service_centers_referenced": [
+          "SME-MAI-01"
+        ]
+      },
+      "availability": {
+        "online_available": true,
+        "online_mode": "partial",
+        "online_urls": [
+          "https://www.sme.gov.ao/vistos"
+        ],
+        "app_channels": [],
+        "notes": "Pré-registo online."
+      },
+      "requirements": {
+        "eligibility": "Cidadãos estrangeiros que necessitem de tratamento médico em Angola, com aceitação de unidade hospitalar angolana.",
+        "mandatory_documents": [
+          {
+            "name": "Passaporte válido",
+            "format": "original",
+            "note": "Mínimo 6 meses de validade."
+          },
+          {
+            "name": "Relatório médico do país de origem",
+            "format": "original",
+            "note": "Indicando diagnóstico e necessidade de tratamento."
+          },
+          {
+            "name": "Carta de aceitação de unidade hospitalar angolana",
+            "format": "original",
+            "note": "Confirmando a disponibilidade de tratamento."
+          },
+          {
+            "name": "Comprovativo de meios de subsistência",
+            "format": "original",
+            "note": "Para cobrir custos de tratamento e estadia."
+          },
+          {
+            "name": "Fotografias tipo passe",
+            "format": "physical",
+            "note": "2 unidades."
+          }
+        ],
+        "optional_documents": [
+          {
+            "name": "Seguro de saúde internacional",
+            "format": "copy",
+            "note": "Recomendado."
+          }
+        ]
+      },
+      "process": {
+        "steps": [
+          "1. Obter relatório médico e carta de aceitação hospitalar.",
+          "2. Pré-registo online no portal do SME.",
+          "3. Submissão na embaixada/consulado.",
+          "4. Pagamento da taxa de visto.",
+          "5. Análise e emissão.",
+          "6. Recolha do visto."
+        ],
+        "checklist": [
+          "Passaporte válido",
+          "Relatório médico do país de origem",
+          "Carta de aceitação hospitalar em Angola",
+          "Meios de subsistência comprovados"
+        ]
+      },
+      "financials": {
+        "cost_kz": 30000,
+        "currency": "Kz",
+        "payment_method": "RUPE / Pagamento consular (USD)",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Valor aproximado. Pode beneficiar de isenção em casos humanitários."
+      },
+      "performance": {
+        "average_wait_time_minutes": 30,
+        "processing_time_days": 10,
+        "success_rate_percent": 85,
+        "notes": "5 a 10 dias úteis. Casos urgentes podem ser tratados de forma prioritária."
+      },
+      "legal_basis": null,
+      "validity_period": null,
+      "related_services": [
+        "AO-SER-MIG-012"
+      ]
+    },
+    {
+      "id": "AO-SER-MIG-008",
+      "external_id": "SME-REAGRUPAMENTO-2026",
+      "domain": "migration",
+      "name": "Reagrupamento Familiar",
+      "aliases": [
+        "reunificação familiar",
+        "visto familiar",
+        "junção de família",
+        "family reunification"
+      ],
+      "description": "Autorização para familiares directos de cidadão estrangeiro residente em Angola reunirem-se no território nacional. Conforme Lei dos Estrangeiros (Lei n.º 2/07, art. 55.º a 59.º).",
+      "category": "Migração e Fronteiras",
+      "subcategory": "Serviços Migratórios",
+      "priority": "alta",
+      "languages": [
+        "pt-AO"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": true,
+        "completeness_score": 92,
+        "confidence_score": 20,
+        "criteria": {
+          "cost_verified": false,
+          "website_verified": false,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "coordinates_are_reference_only_not_verified",
+          "cost_not_verified",
+          "website_not_verified",
+          "missing_direct_contact"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "SME - Serviço de Migração e Estrangeiros",
+        "source_file": "data/raw/services/migration.json",
+        "source_url": "https://www.sme.gov.ao",
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "needs_review",
+        "change_notes": [
+          "Lista provinces_served normalizada para nomenclatura canónica."
+        ]
+      },
+      "provider": {
+        "name": "Serviço de Migração e Estrangeiros",
+        "acronym": "SME",
+        "ministry": "Ministério do Interior",
+        "website": "https://www.sme.gov.ao",
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": null,
+        "channel_name": "SME Balcão",
+        "channel_type": "presencial"
+      },
+      "operating_hours": {
+        "raw": "Segunda a Sexta: 08:00 - 15:30",
+        "reliable": true,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": [
+          {
+            "days": [
+              "MON",
+              "TUE",
+              "WED",
+              "THU",
+              "FRI"
+            ],
+            "opens": "08:00",
+            "closes": "15:30"
+          }
+        ]
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "SME sede e delegações provinciais.",
+        "coordinates": {
+          "latitude": -8.8294,
+          "longitude": 13.2306,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "SME Sede Maianga, Luanda"
+        },
+        "service_centers_referenced": [
+          "SME-MAI-01"
+        ]
+      },
+      "availability": {
+        "online_available": false,
+        "online_mode": "none",
+        "online_urls": [],
+        "app_channels": [],
+        "notes": "Pedido presencial no SME pelo residente em Angola."
+      },
+      "requirements": {
+        "eligibility": "Estrangeiro com autorização de residência válida em Angola há pelo menos 1 ano. Familiares elegíveis: cônjuge, filhos menores, dependentes directos.",
+        "mandatory_documents": [
+          {
+            "name": "Cartão de Residente do requerente",
+            "format": "copy",
+            "note": "Válido."
+          },
+          {
+            "name": "Passaporte do familiar",
+            "format": "copy",
+            "note": "Mínimo 6 meses de validade."
+          },
+          {
+            "name": "Certidão de casamento ou nascimento",
+            "format": "certified_copy",
+            "note": "Que comprove o vínculo familiar, legalizada."
+          },
+          {
+            "name": "Comprovativo de meios de subsistência",
+            "format": "original",
+            "note": "Para manter o agregado familiar."
+          },
+          {
+            "name": "Comprovativo de alojamento",
+            "format": "original",
+            "note": "Contrato de arrendamento ou escritura."
+          },
+          {
+            "name": "Registo Criminal do familiar",
+            "format": "certified_copy",
+            "note": "Do país de origem, legalizado."
+          },
+          {
+            "name": "Fotografias tipo passe",
+            "format": "physical",
+            "note": "2 unidades do familiar."
+          }
+        ],
+        "optional_documents": []
+      },
+      "process": {
+        "steps": [
+          "1. Residente submete pedido de reagrupamento no SME.",
+          "2. Apresentação da documentação completa.",
+          "3. Análise do pedido pelo SME.",
+          "4. Aprovação e notificação ao consulado/embaixada.",
+          "5. Familiar solicita visto de reagrupamento no consulado.",
+          "6. Após entrada, registo e obtenção de título de residência."
+        ],
+        "checklist": [
+          "Cartão de residente válido (mín. 1 ano)",
+          "Prova de vínculo familiar (certidão)",
+          "Meios de subsistência e alojamento",
+          "Registo criminal do familiar"
+        ]
+      },
+      "financials": {
+        "cost_kz": 40000,
+        "currency": "Kz",
+        "payment_method": "RUPE",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Taxa por cada familiar. Acresce o custo do visto e do cartão de residente do familiar."
+      },
+      "performance": {
+        "average_wait_time_minutes": 60,
+        "processing_time_days": 45,
+        "success_rate_percent": 70,
+        "notes": "30 a 45 dias úteis. Depende da verificação documental."
+      },
+      "legal_basis": {
+        "law_number": "Lei n.º 2/07",
+        "law_name": "Regime Jurídico dos Estrangeiros",
+        "publication_date": "2007-08-31",
+        "article": "Art. 68.º a 75.º (Reagrupamento)",
+        "url": "https://www.sme.gov.ao"
+      },
+      "validity_period": {
+        "duration_years": 2,
+        "renewable": true,
+        "renewal_advance_months": 2,
+        "notes": "Autorização de residência para familiares: 2 anos, renovável."
+      },
+      "related_services": [
+        "AO-SER-MIG-003",
+        "AO-SER-015"
+      ]
+    },
+    {
+      "id": "AO-SER-MIG-009",
+      "external_id": "MJ-NATURALIZACAO-2026",
+      "domain": "migration",
+      "name": "Pedido de Naturalização",
+      "aliases": [
+        "aquisição de nacionalidade",
+        "cidadania angolana",
+        "naturalização estrangeiro",
+        "pedido de nacionalidade"
+      ],
+      "description": "Aquisição da nacionalidade angolana por cidadãos estrangeiros que preencham os requisitos legais de residência e integração. Conforme Lei da Nacionalidade (Lei n.º 1/05).",
+      "category": "Migração e Fronteiras",
+      "subcategory": "Serviços Migratórios",
+      "priority": "media",
+      "languages": [
+        "pt-AO"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": true,
+        "completeness_score": 69,
+        "confidence_score": 10,
+        "criteria": {
+          "cost_verified": false,
+          "website_verified": false,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "coordinates_are_reference_only_not_verified",
+          "corrupted_legal_basis_quarantined",
+          "corrupted_validity_period_quarantined",
+          "cost_not_verified",
+          "missing_official_website",
+          "missing_direct_contact"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "SME - Serviço de Migração e Estrangeiros",
+        "source_file": "data/raw/services/migration.json",
+        "source_url": null,
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "needs_review",
+        "change_notes": [
+          "Prioridade normalizada de 'Média' para 'media'.",
+          "Lista provinces_served normalizada para nomenclatura canónica.",
+          "Base legal desalinhada removida da publicação e movida para quarentena.",
+          "Período de validade desalinhado removido da publicação e movido para quarentena."
+        ]
+      },
+      "provider": {
+        "name": "Ministério da Justiça e dos Direitos Humanos",
+        "acronym": "MJDH",
+        "ministry": "Ministério da Justiça e dos Direitos Humanos",
+        "website": null,
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": null,
+        "channel_name": "Procuradoria-Geral da República",
+        "channel_type": "presencial"
+      },
+      "operating_hours": {
+        "raw": "Segunda a Sexta: 08:00 - 15:30",
+        "reliable": true,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": [
+          {
+            "days": [
+              "MON",
+              "TUE",
+              "WED",
+              "THU",
+              "FRI"
+            ],
+            "opens": "08:00",
+            "closes": "15:30"
+          }
+        ]
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "Procuradoria-Geral da República, Luanda.",
+        "coordinates": {
+          "latitude": -8.8147,
+          "longitude": 13.2302,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "Procuradoria-Geral da República, Luanda"
+        },
+        "service_centers_referenced": []
+      },
+      "availability": {
+        "online_available": false,
+        "online_mode": "none",
+        "online_urls": [],
+        "app_channels": [],
+        "notes": "Pedido presencial através da Procuradoria-Geral da República."
+      },
+      "requirements": {
+        "eligibility": "Estrangeiros maiores de idade, residentes em Angola há pelo menos 10 anos consecutivos, com idoneidade moral e cívica, sem condenação penal, com conhecimento da língua portuguesa e meios de subsistência.",
+        "mandatory_documents": [
+          {
+            "name": "Requerimento dirigido ao Presidente da República",
+            "format": "original",
+            "note": "Através da PGR."
+          },
+          {
+            "name": "Certidão de Nascimento",
+            "format": "certified_copy",
+            "note": "Do país de origem, legalizada."
+          },
+          {
+            "name": "Passaporte válido",
+            "format": "copy",
+            "note": null
+          },
+          {
+            "name": "Cartão de Residente",
+            "format": "copy",
+            "note": "Comprovando 10 anos de residência."
+          },
+          {
+            "name": "Registo Criminal angolano e do país de origem",
+            "format": "original",
+            "note": null
+          },
+          {
+            "name": "Atestado de Residência",
+            "format": "original",
+            "note": "Emitido pela administração local."
+          },
+          {
+            "name": "Comprovativo de meios de subsistência",
+            "format": "original",
+            "note": null
+          },
+          {
+            "name": "Declaração de renúncia à nacionalidade anterior",
+            "format": "original",
+            "note": "Quando aplicável (Angola não permite dupla nacionalidade adquirida)."
+          }
+        ],
+        "optional_documents": [
+          {
+            "name": "Certidão de Casamento",
+            "format": "certified_copy",
+            "note": "Quando casado com cidadão angolano (prazo de residência reduzido para 5 anos)."
+          }
+        ]
+      },
+      "process": {
+        "steps": [
+          "1. Reunir toda a documentação exigida.",
+          "2. Submeter requerimento na Procuradoria-Geral da República.",
+          "3. Instrução do processo pela PGR.",
+          "4. Parecer do SME e outras entidades.",
+          "5. Decisão pelo Presidente da República (Decreto Presidencial).",
+          "6. Publicação em Diário da República e emissão de documentos."
+        ],
+        "checklist": [
+          "10 anos de residência legal em Angola",
+          "Registo criminal limpo",
+          "Meios de subsistência",
+          "Conhecimento de língua portuguesa",
+          "Renúncia à nacionalidade anterior (quando aplicável)"
+        ]
+      },
+      "financials": {
+        "cost_kz": 100000,
+        "currency": "Kz",
+        "payment_method": "RUPE",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Valor estimado inclui emolumentos e custos de instrução do processo."
+      },
+      "performance": {
+        "average_wait_time_minutes": 60,
+        "processing_time_days": 365,
+        "success_rate_percent": 50,
+        "notes": "Processo pode demorar 1 a 3 anos. Taxa de aprovação depende do preenchimento rigoroso dos requisitos."
+      },
+      "legal_basis": null,
+      "validity_period": null,
+      "related_services": [
+        "AO-SER-MIG-001",
+        "AO-SER-010"
+      ]
+    },
+    {
+      "id": "AO-SER-MIG-010",
+      "external_id": "SME-DECLARACAO-ENTRADA-SAIDA-2026",
+      "domain": "migration",
+      "name": "Declaração de Entrada e Saída",
+      "aliases": [
+        "boletim de entrada",
+        "cartão de embarque/desembarque",
+        "registo migratório",
+        "declaration form"
+      ],
+      "description": "Documento obrigatório preenchido por todos os viajantes na entrada e saída do território angolano, para controlo migratório nos postos de fronteira.",
+      "category": "Migração e Fronteiras",
+      "subcategory": "Serviços Migratórios",
+      "priority": "alta",
+      "languages": [
+        "pt-AO",
+        "en"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": true,
+        "completeness_score": 69,
+        "confidence_score": 35,
+        "criteria": {
+          "cost_verified": true,
+          "website_verified": false,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "coordinates_are_reference_only_not_verified",
+          "corrupted_legal_basis_quarantined",
+          "corrupted_validity_period_quarantined",
+          "missing_official_website",
+          "missing_direct_contact"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "SME - Serviço de Migração e Estrangeiros",
+        "source_file": "data/raw/services/migration.json",
+        "source_url": null,
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "needs_review",
+        "change_notes": [
+          "Lista provinces_served normalizada para nomenclatura canónica.",
+          "Base legal desalinhada removida da publicação e movida para quarentena.",
+          "Período de validade desalinhado removido da publicação e movido para quarentena."
+        ]
+      },
+      "provider": {
+        "name": "Serviço de Migração e Estrangeiros",
+        "acronym": "SME",
+        "ministry": "Ministério do Interior",
+        "website": null,
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": null,
+        "channel_name": "Posto Fronteiriço SME",
+        "channel_type": "presencial"
+      },
+      "operating_hours": {
+        "raw": "24 horas (postos fronteiriços)",
+        "reliable": true,
+        "is_24h": true,
+        "timezone": "Africa/Luanda",
+        "schedule": [
+          {
+            "days": [
+              "MON",
+              "TUE",
+              "WED",
+              "THU",
+              "FRI",
+              "SAT",
+              "SUN"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ]
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "Aeroporto Internacional 4 de Fevereiro (Luanda), Aeroporto de Catumbela, fronteiras terrestres e portos.",
+        "coordinates": {
+          "latitude": -8.8537,
+          "longitude": 13.2312,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "Aeroporto Internacional 4 de Fevereiro, Luanda"
+        },
+        "service_centers_referenced": [
+          "SME-AERO-01"
+        ]
+      },
+      "availability": {
+        "online_available": false,
+        "online_mode": "none",
+        "online_urls": [],
+        "app_channels": [],
+        "notes": "Preenchimento nos postos fronteiriços (aeroportos, portos e fronteiras terrestres)."
+      },
+      "requirements": {
+        "eligibility": "Obrigatório para todos os viajantes (nacionais e estrangeiros) na entrada e saída de Angola.",
+        "mandatory_documents": [
+          {
+            "name": "Passaporte ou documento de viagem",
+            "format": "original",
+            "note": "Válido."
+          },
+          {
+            "name": "Formulário de declaração de entrada/saída",
+            "format": "original",
+            "note": "Fornecido gratuitamente no posto fronteiriço ou a bordo da aeronave."
+          }
+        ],
+        "optional_documents": []
+      },
+      "process": {
+        "steps": [
+          "1. Obter o formulário de declaração (distribuído a bordo ou no posto fronteiriço).",
+          "2. Preencher com dados pessoais, motivo da viagem e endereço em Angola.",
+          "3. Apresentar na fila do controlo migratório junto com o passaporte.",
+          "4. Carimbo de entrada/saída pelo agente do SME."
+        ],
+        "checklist": [
+          "Passaporte válido",
+          "Formulário preenchido",
+          "Visto válido (para estrangeiros de países com exigência de visto)"
+        ]
+      },
+      "financials": {
+        "cost_kz": 0,
+        "currency": "Kz",
+        "payment_method": "Gratuito",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Serviço gratuito. Formulário distribuído sem custo."
+      },
+      "performance": {
+        "average_wait_time_minutes": 30,
+        "processing_time_days": 0,
+        "success_rate_percent": 99,
+        "notes": "Processamento imediato. Tempo de espera depende do volume de passageiros."
+      },
+      "legal_basis": null,
+      "validity_period": null,
+      "related_services": [
+        "AO-SER-MIG-001",
+        "AO-SER-003"
+      ]
+    },
+    {
+      "id": "AO-SER-MIG-011",
+      "external_id": "MIREX-REGISTO-CONSULAR-2026",
+      "domain": "migration",
+      "name": "Certificado de Registo Consular",
+      "aliases": [
+        "registo consular",
+        "inscrição consular",
+        "matrícula consular",
+        "registo na embaixada"
+      ],
+      "description": "Inscrição de cidadão angolano no consulado/embaixada do país onde reside, para efeitos de protecção e assistência consular. Regulamentado pelo Decreto n.º 36/00.",
+      "category": "Migração e Fronteiras",
+      "subcategory": "Serviços Migratórios",
+      "priority": "media",
+      "languages": [
+        "pt-AO"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": false,
+        "completeness_score": 62,
+        "confidence_score": 0,
+        "criteria": {
+          "cost_verified": false,
+          "website_verified": false,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "operating_hours_unstructured_or_ambiguous",
+          "coordinates_are_reference_only_not_verified",
+          "corrupted_legal_basis_quarantined",
+          "corrupted_validity_period_quarantined",
+          "cost_not_verified",
+          "missing_official_website",
+          "missing_direct_contact",
+          "duplicate_candidate"
+        ],
+        "duplicate_of": "AO-SER-020",
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "SME - Serviço de Migração e Estrangeiros",
+        "source_file": "data/raw/services/migration.json",
+        "source_url": null,
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "quarantined",
+        "change_notes": [
+          "Prioridade normalizada de 'Média' para 'media'.",
+          "Base legal desalinhada removida da publicação e movida para quarentena.",
+          "Período de validade desalinhado removido da publicação e movido para quarentena."
+        ]
+      },
+      "provider": {
+        "name": "Ministério das Relações Exteriores",
+        "acronym": "MIREX",
+        "ministry": "MIREX",
+        "website": null,
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": null,
+        "channel_name": "Embaixada/Consulado",
+        "channel_type": "presencial"
+      },
+      "operating_hours": {
+        "raw": "Conforme horário do consulado/embaixada",
+        "reliable": false,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": []
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "international",
+        "provinces": [],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "Embaixadas e consulados de Angola no estrangeiro.",
+        "coordinates": {
+          "latitude": -8.8147,
+          "longitude": 13.2302,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "MIREX Sede, Luanda (referência central)"
+        },
+        "service_centers_referenced": []
+      },
+      "availability": {
+        "online_available": false,
+        "online_mode": "none",
+        "online_urls": [],
+        "app_channels": [],
+        "notes": "Registo presencial na embaixada ou consulado angolano do país de residência."
+      },
+      "requirements": {
+        "eligibility": "Cidadãos angolanos residentes no estrangeiro. Recomendado para acesso a serviços consulares e assistência.",
+        "mandatory_documents": [
+          {
+            "name": "Passaporte angolano",
+            "format": "original",
+            "note": "Válido."
+          },
+          {
+            "name": "Bilhete de Identidade",
+            "format": "copy",
+            "note": null
+          },
+          {
+            "name": "Comprovativo de residência no estrangeiro",
+            "format": "original",
+            "note": "Autorização de residência ou contrato de arrendamento."
+          },
+          {
+            "name": "Fotografias tipo passe",
+            "format": "physical",
+            "note": "2 unidades."
+          }
+        ],
+        "optional_documents": [
+          {
+            "name": "Certidão de nascimento",
+            "format": "copy",
+            "note": "Para registo de filhos nascidos no estrangeiro."
+          }
+        ]
+      },
+      "process": {
+        "steps": [
+          "1. Dirigir-se à embaixada ou consulado angolano.",
+          "2. Preencher ficha de inscrição consular.",
+          "3. Entregar documentação e fotografias.",
+          "4. Pagamento da taxa consular.",
+          "5. Emissão do certificado de registo consular."
+        ],
+        "checklist": [
+          "Passaporte angolano válido",
+          "BI (cópia)",
+          "Prova de residência no estrangeiro",
+          "Fotografias"
+        ]
+      },
+      "financials": {
+        "cost_kz": 15000,
+        "currency": "Kz",
+        "payment_method": "Pagamento consular (moeda local ou USD)",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Equivalente a ~50-60 USD. Valor pode variar conforme o consulado."
+      },
+      "performance": {
+        "average_wait_time_minutes": 30,
+        "processing_time_days": 5,
+        "success_rate_percent": 90,
+        "notes": "Emissão em 3 a 5 dias úteis na maioria dos consulados."
+      },
+      "legal_basis": null,
+      "validity_period": null,
+      "related_services": [
+        "AO-SER-001",
+        "AO-SER-015",
+        "AO-SER-016"
+      ]
+    },
+    {
+      "id": "AO-SER-MIG-012",
+      "external_id": "AIPEX-VISTO-INVESTIDOR-2026",
+      "domain": "migration",
+      "name": "Visto de Investidor (AIPEX)",
+      "aliases": [
+        "visto de investimento",
+        "visto empresário",
+        "investor visa",
+        "visto AIPEX"
+      ],
+      "description": "Autorização de entrada e residência para investidores estrangeiros que pretendam realizar investimento privado em Angola, ao abrigo da Lei do Investimento Privado (Lei n.º 10/18).",
+      "category": "Migração e Fronteiras",
+      "subcategory": "Serviços Migratórios",
+      "priority": "alta",
+      "languages": [
+        "pt-AO",
+        "en"
+      ],
+      "activity_status": "active",
+      "status_details": {
+        "suspended_until": null,
+        "deprecation_date": null,
+        "note": null
+      },
+      "verification": {
+        "status": "needs_review",
+        "publishable": true,
+        "completeness_score": 85,
+        "confidence_score": 10,
+        "criteria": {
+          "cost_verified": false,
+          "website_verified": false,
+          "email_verified": false,
+          "phone_verified": false,
+          "hours_verified": false,
+          "location_verified": false,
+          "legal_basis_verified": false
+        },
+        "verified_at": null,
+        "review_reasons": [
+          "coordinates_are_reference_only_not_verified",
+          "corrupted_legal_basis_quarantined",
+          "corrupted_validity_period_quarantined",
+          "cost_not_verified",
+          "website_not_verified"
+        ],
+        "duplicate_of": null,
+        "potential_overlap_with": []
+      },
+      "provenance": {
+        "source_name": "SME - Serviço de Migração e Estrangeiros",
+        "source_file": "data/raw/services/migration.json",
+        "source_url": "https://www.aipex.gov.ao",
+        "collection_method": "curated_raw_json_import",
+        "collected_at": "2026-02-15",
+        "last_updated_at": "2026-02-15",
+        "last_reviewed_raw": "2026-02-15",
+        "last_verified_at": null,
+        "validation_status": "needs_review",
+        "change_notes": [
+          "Lista provinces_served normalizada para nomenclatura canónica.",
+          "Base legal desalinhada removida da publicação e movida para quarentena.",
+          "Período de validade desalinhado removido da publicação e movido para quarentena."
+        ]
+      },
+      "provider": {
+        "name": "Agência de Investimento Privado e Promoção das Exportações de Angola",
+        "acronym": "AIPEX",
+        "ministry": "Ministério da Economia e Planeamento",
+        "website": "https://www.aipex.gov.ao",
+        "notes": null
+      },
+      "contacts": {
+        "phone": null,
+        "email": null,
+        "support_url": "https://www.aipex.gov.ao/contactos",
+        "channel_name": "Portal AIPEX",
+        "channel_type": "digital"
+      },
+      "operating_hours": {
+        "raw": "Segunda a Sexta: 08:00 - 15:30",
+        "reliable": true,
+        "is_24h": false,
+        "timezone": "Africa/Luanda",
+        "schedule": [
+          {
+            "days": [
+              "MON",
+              "TUE",
+              "WED",
+              "THU",
+              "FRI"
+            ],
+            "opens": "08:00",
+            "closes": "15:30"
+          }
+        ]
+      },
+      "location": {
+        "country": "AO",
+        "coverage_scope": "national",
+        "provinces": [
+          "ALL"
+        ],
+        "province": null,
+        "municipality": null,
+        "district": null,
+        "address": null,
+        "coverage_notes": "AIPEX sede (Luanda), GUUE (Guichet Único do Utente e da Empresa) e representações consulares.",
+        "coordinates": {
+          "latitude": -8.812,
+          "longitude": 13.234,
+          "precision": "reference_only",
+          "verified": false,
+          "note": "AIPEX Sede, Luanda"
+        },
+        "service_centers_referenced": [
+          "AIPEX-SEDE-01"
+        ]
+      },
+      "availability": {
+        "online_available": true,
+        "online_mode": "partial",
+        "online_urls": [
+          "https://www.aipex.gov.ao"
+        ],
+        "app_channels": [],
+        "notes": "Pré-registo e informações no portal AIPEX. Submissão presencial."
+      },
+      "requirements": {
+        "eligibility": "Investidores estrangeiros com projecto de investimento aprovado pela AIPEX. Valor mínimo de investimento conforme a Lei n.º 10/18.",
+        "mandatory_documents": [
+          {
+            "name": "Passaporte válido",
+            "format": "original",
+            "note": "Mínimo 12 meses de validade."
+          },
+          {
+            "name": "Projecto de Investimento aprovado",
+            "format": "original",
+            "note": "Aprovação da AIPEX (CRIP - Certificado de Registo de Investimento Privado)."
+          },
+          {
+            "name": "Comprovativo de capital disponível",
+            "format": "original",
+            "note": "Extracto bancário ou carta de banco demonstrando capacidade financeira."
+          },
+          {
+            "name": "Plano de negócios",
+            "format": "original",
+            "note": "Resumido."
+          },
+          {
+            "name": "Registo Criminal",
+            "format": "certified_copy",
+            "note": "Do país de origem."
+          },
+          {
+            "name": "Certificado Internacional de Vacinação",
+            "format": "original",
+            "note": "Febre Amarela."
+          },
+          {
+            "name": "Fotografias tipo passe",
+            "format": "physical",
+            "note": "2 unidades."
+          }
+        ],
+        "optional_documents": [
+          {
+            "name": "Carta de recomendação bancária",
+            "format": "original",
+            "note": "Do banco do investidor."
+          }
+        ]
+      },
+      "process": {
+        "steps": [
+          "1. Submeter projecto de investimento à AIPEX.",
+          "2. Obtenção do CRIP (Certificado de Registo de Investimento Privado).",
+          "3. AIPEX comunica ao SME a aprovação.",
+          "4. Pedido de visto de investidor na embaixada/consulado.",
+          "5. Pagamento das taxas.",
+          "6. Emissão do visto e entrada em Angola.",
+          "7. Registo no SME para obtenção de título de residência."
+        ],
+        "checklist": [
+          "Projecto aprovado pela AIPEX (CRIP)",
+          "Passaporte válido (+12 meses)",
+          "Comprovativo de capital",
+          "Registo criminal limpo",
+          "Vacinação (Febre Amarela)"
+        ]
+      },
+      "financials": {
+        "cost_kz": 200000,
+        "currency": "Kz",
+        "payment_method": "RUPE / Pagamento consular (USD)",
+        "cost_reference_year": 2026,
+        "urgency_details": null,
+        "notes": "Valor aproximado. Inclui taxas de visto e emolumentos AIPEX. Investimento mínimo definido pela Lei n.º 10/18."
+      },
+      "performance": {
+        "average_wait_time_minutes": 60,
+        "processing_time_days": 45,
+        "success_rate_percent": 65,
+        "notes": "30 a 45 dias após aprovação do CRIP. Processo total (com análise de projecto) pode levar 60 a 90 dias."
+      },
+      "legal_basis": null,
+      "validity_period": null,
+      "related_services": [
+        "AO-SER-MIG-007"
+      ]
+    }
+  ]
+}
