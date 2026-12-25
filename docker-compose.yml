@@ -1,0 +1,69 @@
+# Stack completa do Tchiva: PostgreSQL + Tchiva API + Tchiva Web.
+# Uso a partir da raiz do repositório:
+#   docker compose up --build -d --wait
+#   docker compose logs -f
+#   docker compose down
+name: tchiva
+
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-tchiva}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-tchiva-local}
+      POSTGRES_DB: ${POSTGRES_DB:-tchiva}
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-tchiva} -d ${POSTGRES_DB:-tchiva}"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: api
+    image: tchiva-api:local
+    environment:
+      # Valores por omissão apenas para desenvolvimento local.
+      # Em produção defina segredos fortes via .env ou gestor de segredos.
+      NODE_ENV: ${NODE_ENV:-development}
+      PORT: 4000
+      JWT_SECRET: ${JWT_SECRET:-tchiva-local-docker-secret-not-for-production}
+      DATABASE_URL: postgresql://${POSTGRES_USER:-tchiva}:${POSTGRES_PASSWORD:-tchiva-local}@db:5432/${POSTGRES_DB:-tchiva}
+      DIRECT_URL: postgresql://${POSTGRES_USER:-tchiva}:${POSTGRES_PASSWORD:-tchiva-local}@db:5432/${POSTGRES_DB:-tchiva}
+      FRONTEND_ORIGINS: ${FRONTEND_ORIGINS:-http://localhost:3000}
+      API_KEY_EXPOSURE_MODE: ${API_KEY_EXPOSURE_MODE:-proxy}
+      # Leitura pública do catálogo por conveniência local; em produção prefira "either" ou "both".
+      SERVICE_AUTH_MODE: ${SERVICE_AUTH_MODE:-public}
+      TRUST_PROXY: ${TRUST_PROXY:-false}
+    ports:
+      - "127.0.0.1:${TCHIVA_API_HOST_PORT:-4000}:4000"
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: web
+      args:
+        NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-http://localhost:3000}
+    image: tchiva-web:local
+    environment:
+      TCHIVA_API_URL: http://api:4000
+      TCHIVA_API_KEY: ${TCHIVA_API_KEY:-}
+    ports:
+      - "127.0.0.1:${TCHIVA_WEB_HOST_PORT:-3000}:3000"
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  db-data:
