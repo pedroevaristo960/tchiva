@@ -1,0 +1,455 @@
+{
+  "generated_at": "2026-12-24T08:32:48.503Z",
+  "total": 28,
+  "locations": [
+    {
+      "id": "AGT-CENTRO-01",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-003"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "AIPEX-SEDE-01",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-MIG-012"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "CRP-LDA-01",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-HAB-003",
+        "AO-SER-HAB-004",
+        "AO-SER-HAB-010"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "DNIRN-SEDE",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-016"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "DNME-SEDE-01",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-HLT-006"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "ENSA-SEDE-01",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-TRP-008"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "IGT-SEDE-01",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-TRB-011"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "IMOGESTIN-KIL-01",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-HAB-007"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "INAAREES-SEDE-01",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-EDU-002"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "INAGBE-SEDE-01",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-EDU-003"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "INEFOP-SEDE-01",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-TRB-009"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "INSS-AGENCIA",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-005"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "INSS-SEDE-01",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-TRB-003",
+        "AO-SER-TRB-004",
+        "AO-SER-TRB-005",
+        "AO-SER-TRB-006",
+        "AO-SER-TRB-007",
+        "AO-SER-TRB-010"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "INTR-IPO-01",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-TRP-007"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "INTR-SEDE-01",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-TRP-006"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "IPGUL-SEDE-01",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-HAB-001",
+        "AO-SER-HAB-002",
+        "AO-SER-HAB-005"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "MAPTSS-SEDE-01",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-TRB-001"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "MATERNIDADE-LC",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-015"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "MED-SEDE-01",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-EDU-005",
+        "AO-SER-EDU-006"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "MINSA-LUANDA-01",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-HLT-005"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "MINSA-LUANDA-02",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-HLT-007"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "OMA-SEDE-01",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-HLT-008"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "SIAC-LUA-01",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-001",
+        "AO-SER-002",
+        "AO-SER-003",
+        "AO-SER-005",
+        "AO-SER-008",
+        "AO-SER-015",
+        "AO-SER-016",
+        "AO-SER-HAB-003",
+        "AO-SER-TRP-005",
+        "AO-SER-TRP-008"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "SIAC-LUA-02",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-001"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "SIAC-LUA-03",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-001",
+        "AO-SER-006"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "SME-AERO-01",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-MIG-010"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "SME-MAI-01",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-002",
+        "AO-SER-MIG-001",
+        "AO-SER-MIG-002",
+        "AO-SER-MIG-003",
+        "AO-SER-MIG-004",
+        "AO-SER-MIG-005",
+        "AO-SER-MIG-006",
+        "AO-SER-MIG-007",
+        "AO-SER-MIG-008",
+        "AO-SER-TRB-002"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    },
+    {
+      "id": "UAN-SEDE-01",
+      "name": null,
+      "country": "AO",
+      "province": null,
+      "municipality": null,
+      "district": null,
+      "address": null,
+      "coordinates": null,
+      "verification_status": "unverified_reference",
+      "referenced_by_services": [
+        "AO-SER-EDU-004"
+      ],
+      "notes": "ID referenciado nos registos originais sem ficheiro mestre de infraestrutura ou endereço verificado disponível."
+    }
+  ]
+}
